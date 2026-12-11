@@ -13,25 +13,25 @@
       "SP500",
       "VIX"
     ],
-    "generated_from": "2005-02-15 ~ 2026-12-09"
+    "generated_from": "2005-02-15 ~ 2026-12-10"
   },
   "metrics": {
     "naive": {
-      "rmse": 245.2459716796875,
-      "mae": 177.32334899902344
+      "rmse": 245.44972229003906,
+      "mae": 177.55679321289062
     },
     "lstm_single": {
-      "rmse": 275.5083312988281,
-      "mae": 198.7427978515625,
-      "decline_acc": 0.3621013133208255,
-      "auc": 0.5658335873209387
+      "rmse": 260.399658203125,
+      "mae": 190.49853515625,
+      "decline_acc": 0.3626991565135895,
+      "auc": 0.5648578811369509
     },
     "lstm_multi": {
-      "rmse": 259.3111877441406,
-      "mae": 185.82838439941406,
-      "decline_acc": 0.40150093808630394,
-      "auc": 0.588473407497714,
-      "base_rate_acc": 0.6378986835479736
+      "rmse": 256.96575927734375,
+      "mae": 184.3697052001953,
+      "decline_acc": 0.39737582005623245,
+      "auc": 0.5860009119927041,
+      "base_rate_acc": 0.6373008489608765
     }
   },
   "history": [
@@ -21953,6439 +21953,6449 @@
     },
     {
       "date": "2026-12-09",
-      "price": 3850.6
+      "price": 3801.8
+    },
+    {
+      "date": "2026-12-10",
+      "price": 3674.0
     }
   ],
   "test_predictions": [
     {
       "date": "2022-07-29",
       "actual": 1740.6,
-      "predicted": 1757.592,
-      "prob_down": 0.6563
+      "predicted": 1755.38,
+      "prob_down": 0.7067
     },
     {
       "date": "2022-08-01",
       "actual": 1717.4,
-      "predicted": 1782.194,
-      "prob_down": 0.658
+      "predicted": 1779.868,
+      "prob_down": 0.7081
     },
     {
       "date": "2022-08-02",
       "actual": 1709.1,
-      "predicted": 1783.979,
-      "prob_down": 0.6598
+      "predicted": 1781.618,
+      "prob_down": 0.7097
     },
     {
       "date": "2022-08-03",
       "actual": 1677.3,
-      "predicted": 1770.452,
-      "prob_down": 0.6619
+      "predicted": 1768.129,
+      "prob_down": 0.7115
     },
     {
       "date": "2022-08-04",
       "actual": 1683.5,
-      "predicted": 1800.508,
-      "prob_down": 0.6642
+      "predicted": 1798.188,
+      "prob_down": 0.7136
     },
     {
       "date": "2022-08-05",
       "actual": 1678.2,
-      "predicted": 1784.502,
-      "prob_down": 0.6667
+      "predicted": 1782.273,
+      "prob_down": 0.7157
     },
     {
       "date": "2022-08-08",
       "actual": 1671.1,
-      "predicted": 1798.064,
-      "prob_down": 0.6692
+      "predicted": 1795.912,
+      "prob_down": 0.7178
     },
     {
       "date": "2022-08-09",
       "actual": 1675.7,
-      "predicted": 1804.731,
-      "prob_down": 0.6717
+      "predicted": 1802.693,
+      "prob_down": 0.7199
     },
     {
       "date": "2022-08-10",
       "actual": 1681.1,
-      "predicted": 1805.689,
-      "prob_down": 0.6744
+      "predicted": 1803.793,
+      "prob_down": 0.7221
     },
     {
       "date": "2022-08-11",
       "actual": 1655.6,
-      "predicted": 1798.778,
-      "prob_down": 0.677
+      "predicted": 1797.044,
+      "prob_down": 0.7242
     },
     {
       "date": "2022-08-12",
       "actual": 1633.4,
-      "predicted": 1806.59,
-      "prob_down": 0.6797
+      "predicted": 1805.023,
+      "prob_down": 0.7264
     },
     {
       "date": "2022-08-15",
       "actual": 1636.2,
-      "predicted": 1788.846,
-      "prob_down": 0.6823
+      "predicted": 1787.495,
+      "prob_down": 0.7285
     },
     {
       "date": "2022-08-16",
       "actual": 1670.0,
-      "predicted": 1780.112,
-      "prob_down": 0.6844
+      "predicted": 1778.95,
+      "prob_down": 0.7304
     },
     {
       "date": "2022-08-17",
       "actual": 1668.6,
-      "predicted": 1766.871,
-      "prob_down": 0.6861
+      "predicted": 1765.871,
+      "prob_down": 0.7321
     },
     {
       "date": "2022-08-18",
       "actual": 1672.0,
-      "predicted": 1761.13,
-      "prob_down": 0.6875
+      "predicted": 1760.297,
+      "prob_down": 0.7335
     },
     {
       "date": "2022-08-19",
       "actual": 1702.0,
-      "predicted": 1752.661,
-      "prob_down": 0.6886
+      "predicted": 1751.998,
+      "prob_down": 0.7344
     },
     {
       "date": "2022-08-22",
       "actual": 1730.5,
-      "predicted": 1738.103,
-      "prob_down": 0.689
+      "predicted": 1737.62,
+      "prob_down": 0.7348
     },
     {
       "date": "2022-08-23",
       "actual": 1720.8,
-      "predicted": 1750.744,
-      "prob_down": 0.689
+      "predicted": 1750.428,
+      "prob_down": 0.7347
     },
     {
       "date": "2022-08-24",
       "actual": 1720.8,
-      "predicted": 1751.02,
-      "prob_down": 0.6886
+      "predicted": 1750.855,
+      "prob_down": 0.7342
     },
     {
       "date": "2022-08-25",
       "actual": 1709.3,
-      "predicted": 1760.877,
-      "prob_down": 0.688
+      "predicted": 1760.839,
+      "prob_down": 0.7336
     },
     {
       "date": "2022-08-26",
       "actual": 1675.2,
-      "predicted": 1739.482,
-      "prob_down": 0.6871
+      "predicted": 1739.557,
+      "prob_down": 0.7326
     },
     {
       "date": "2022-08-29",
       "actual": 1686.0,
-      "predicted": 1739.512,
-      "prob_down": 0.6858
+      "predicted": 1739.679,
+      "prob_down": 0.7312
     },
     {
       "date": "2022-08-30",
       "actual": 1677.5,
-      "predicted": 1726.373,
-      "prob_down": 0.6842
+      "predicted": 1726.61,
+      "prob_down": 0.7296
     },
     {
       "date": "2022-08-31",
       "actual": 1677.0,
-      "predicted": 1716.565,
-      "prob_down": 0.6822
+      "predicted": 1716.843,
+      "prob_down": 0.7276
     },
     {
       "date": "2022-09-01",
       "actual": 1648.9,
-      "predicted": 1700.058,
-      "prob_down": 0.6799
+      "predicted": 1700.347,
+      "prob_down": 0.7251
     },
     {
       "date": "2022-09-02",
       "actual": 1664.0,
-      "predicted": 1713.68,
-      "prob_down": 0.6771
+      "predicted": 1713.906,
+      "prob_down": 0.7225
     },
     {
       "date": "2022-09-06",
       "actual": 1655.8,
-      "predicted": 1704.501,
-      "prob_down": 0.6737
+      "predicted": 1704.616,
+      "prob_down": 0.7194
     },
     {
       "date": "2022-09-07",
       "actual": 1634.2,
-      "predicted": 1719.837,
-      "prob_down": 0.6702
+      "predicted": 1719.814,
+      "prob_down": 0.7162
     },
     {
       "date": "2022-09-08",
       "actual": 1636.8,
-      "predicted": 1712.798,
-      "prob_down": 0.6667
+      "predicted": 1712.617,
+      "prob_down": 0.713
     },
     {
       "date": "2022-09-09",
       "actual": 1656.3,
-      "predicted": 1721.696,
-      "prob_down": 0.6632
+      "predicted": 1721.33,
+      "prob_down": 0.7098
     },
     {
       "date": "2022-09-12",
       "actual": 1654.1,
-      "predicted": 1734.161,
-      "prob_down": 0.6597
+      "predicted": 1733.611,
+      "prob_down": 0.7066
     },
     {
       "date": "2022-09-13",
       "actual": 1658.0,
-      "predicted": 1711.561,
-      "prob_down": 0.6557
+      "predicted": 1710.878,
+      "prob_down": 0.7031
     },
     {
       "date": "2022-09-14",
       "actual": 1669.2,
-      "predicted": 1703.826,
-      "prob_down": 0.6514
+      "predicted": 1703.011,
+      "prob_down": 0.6995
     },
     {
       "date": "2022-09-15",
       "actual": 1665.6,
-      "predicted": 1672.699,
-      "prob_down": 0.6467
+      "predicted": 1671.752,
+      "prob_down": 0.6955
     },
     {
       "date": "2022-09-16",
       "actual": 1644.8,
-      "predicted": 1679.496,
-      "prob_down": 0.6418
+      "predicted": 1678.34,
+      "prob_down": 0.6912
     },
     {
       "date": "2022-09-19",
       "actual": 1640.7,
-      "predicted": 1674.859,
-      "prob_down": 0.6366
+      "predicted": 1673.481,
+      "prob_down": 0.6866
     },
     {
       "date": "2022-09-20",
       "actual": 1649.7,
-      "predicted": 1668.465,
-      "prob_down": 0.631
+      "predicted": 1666.858,
+      "prob_down": 0.6817
     },
     {
       "date": "2022-09-21",
       "actual": 1650.0,
-      "predicted": 1673.789,
-      "prob_down": 0.625
+      "predicted": 1671.945,
+      "prob_down": 0.6766
     },
     {
       "date": "2022-09-22",
       "actual": 1630.9,
-      "predicted": 1679.957,
-      "prob_down": 0.6186
+      "predicted": 1677.879,
+      "prob_down": 0.6711
     },
     {
       "date": "2022-09-23",
       "actual": 1676.6,
-      "predicted": 1655.327,
-      "prob_down": 0.6114
+      "predicted": 1653.048,
+      "prob_down": 0.6649
     },
     {
       "date": "2022-09-26",
       "actual": 1680.5,
-      "predicted": 1634.049,
-      "prob_down": 0.603
+      "predicted": 1631.611,
+      "prob_down": 0.6576
     },
     {
       "date": "2022-09-27",
       "actual": 1716.0,
-      "predicted": 1637.598,
-      "prob_down": 0.594
+      "predicted": 1635.262,
+      "prob_down": 0.6493
     },
     {
       "date": "2022-09-28",
       "actual": 1713.7,
-      "predicted": 1672.256,
-      "prob_down": 0.5848
+      "predicted": 1669.939,
+      "prob_down": 0.6407
     },
     {
       "date": "2022-09-29",
       "actual": 1753.7,
-      "predicted": 1671.728,
-      "prob_down": 0.5753
+      "predicted": 1669.293,
+      "prob_down": 0.6308
     },
     {
       "date": "2022-09-30",
       "actual": 1769.4,
-      "predicted": 1676.048,
-      "prob_down": 0.5657
+      "predicted": 1673.483,
+      "prob_down": 0.6204
     },
     {
       "date": "2022-10-03",
       "actual": 1776.9,
-      "predicted": 1707.065,
-      "prob_down": 0.5564
+      "predicted": 1704.314,
+      "prob_down": 0.6103
     },
     {
       "date": "2022-10-04",
       "actual": 1776.8,
-      "predicted": 1736.344,
-      "prob_down": 0.5476
+      "predicted": 1733.637,
+      "prob_down": 0.6007
     },
     {
       "date": "2022-10-05",
       "actual": 1775.8,
-      "predicted": 1727.135,
-      "prob_down": 0.539
+      "predicted": 1724.658,
+      "prob_down": 0.5913
     },
     {
       "date": "2022-10-06",
       "actual": 1763.0,
-      "predicted": 1727.629,
-      "prob_down": 0.5306
+      "predicted": 1725.448,
+      "prob_down": 0.5819
     },
     {
       "date": "2022-10-07",
       "actual": 1754.4,
-      "predicted": 1716.532,
-      "prob_down": 0.5221
+      "predicted": 1715.085,
+      "prob_down": 0.5723
     },
     {
       "date": "2022-10-10",
       "actual": 1739.6,
-      "predicted": 1682.628,
-      "prob_down": 0.5135
+      "predicted": 1682.076,
+      "prob_down": 0.5622
     },
     {
       "date": "2022-10-11",
       "actual": 1739.9,
-      "predicted": 1693.987,
-      "prob_down": 0.5054
+      "predicted": 1694.213,
+      "prob_down": 0.5518
     },
     {
       "date": "2022-10-12",
       "actual": 1745.6,
-      "predicted": 1686.054,
-      "prob_down": 0.4976
+      "predicted": 1687.264,
+      "prob_down": 0.5417
     },
     {
       "date": "2022-10-13",
       "actual": 1754.0,
-      "predicted": 1686.333,
-      "prob_down": 0.4897
+      "predicted": 1688.5,
+      "prob_down": 0.5319
     },
     {
       "date": "2022-10-14",
       "actual": 1740.3,
-      "predicted": 1658.958,
-      "prob_down": 0.4815
+      "predicted": 1661.76,
+      "prob_down": 0.5235
     },
     {
       "date": "2022-10-17",
       "actual": 1748.4,
-      "predicted": 1675.048,
-      "prob_down": 0.4734
+      "predicted": 1678.448,
+      "prob_down": 0.5157
     },
     {
       "date": "2022-10-18",
       "actual": 1746.0,
-      "predicted": 1667.697,
-      "prob_down": 0.4656
+      "predicted": 1671.39,
+      "prob_down": 0.5077
     },
     {
       "date": "2022-10-19",
       "actual": 1815.2,
-      "predicted": 1647.358,
-      "prob_down": 0.4579
+      "predicted": 1650.277,
+      "prob_down": 0.5008
     },
     {
       "date": "2022-10-20",
       "actual": 1809.6,
-      "predicted": 1651.224,
-      "prob_down": 0.4492
+      "predicted": 1654.585,
+      "prob_down": 0.4916
     },
     {
       "date": "2022-10-21",
       "actual": 1781.3,
-      "predicted": 1672.15,
-      "prob_down": 0.4403
+      "predicted": 1675.994,
+      "prob_down": 0.4816
     },
     {
       "date": "2022-10-24",
       "actual": 1782.4,
-      "predicted": 1671.186,
-      "prob_down": 0.4316
+      "predicted": 1675.308,
+      "prob_down": 0.4716
     },
     {
       "date": "2022-10-25",
       "actual": 1798.0,
-      "predicted": 1676.342,
-      "prob_down": 0.4237
+      "predicted": 1680.637,
+      "prob_down": 0.4623
     },
     {
       "date": "2022-10-26",
       "actual": 1801.5,
-      "predicted": 1688.585,
-      "prob_down": 0.4174
+      "predicted": 1693.36,
+      "prob_down": 0.4553
     },
     {
       "date": "2022-10-27",
       "actual": 1810.7,
-      "predicted": 1685.654,
-      "prob_down": 0.4123
+      "predicted": 1691.021,
+      "prob_down": 0.4495
     },
     {
       "date": "2022-10-28",
       "actual": 1792.3,
-      "predicted": 1665.264,
-      "prob_down": 0.4079
+      "predicted": 1671.073,
+      "prob_down": 0.4441
     },
     {
       "date": "2022-10-31",
       "actual": 1825.5,
-      "predicted": 1661.705,
-      "prob_down": 0.404
+      "predicted": 1667.839,
+      "prob_down": 0.4387
     },
     {
       "date": "2022-11-01",
       "actual": 1818.7,
-      "predicted": 1671.353,
-      "prob_down": 0.4004
+      "predicted": 1677.884,
+      "prob_down": 0.4337
     },
     {
       "date": "2022-11-02",
       "actual": 1787.8,
-      "predicted": 1672.123,
-      "prob_down": 0.3971
+      "predicted": 1678.864,
+      "prob_down": 0.4293
     },
     {
       "date": "2022-11-03",
       "actual": 1800.2,
-      "predicted": 1653.191,
-      "prob_down": 0.3938
+      "predicted": 1660.02,
+      "prob_down": 0.4251
     },
     {
       "date": "2022-11-04",
       "actual": 1797.7,
-      "predicted": 1699.874,
-      "prob_down": 0.3909
+      "predicted": 1707.173,
+      "prob_down": 0.4211
     },
     {
       "date": "2022-11-07",
       "actual": 1825.4,
-      "predicted": 1704.161,
-      "prob_down": 0.3882
+      "predicted": 1711.777,
+      "prob_down": 0.4174
     },
     {
       "date": "2022-11-08",
       "actual": 1825.4,
-      "predicted": 1740.503,
-      "prob_down": 0.386
+      "predicted": 1748.557,
+      "prob_down": 0.414
     },
     {
       "date": "2022-11-09",
       "actual": 1795.3,
-      "predicted": 1738.418,
-      "prob_down": 0.3842
+      "predicted": 1746.8,
+      "prob_down": 0.411
     },
     {
       "date": "2022-11-10",
       "actual": 1804.2,
-      "predicted": 1779.211,
-      "prob_down": 0.3835
+      "predicted": 1788.02,
+      "prob_down": 0.4088
     },
     {
       "date": "2022-11-11",
       "actual": 1823.1,
-      "predicted": 1795.318,
-      "prob_down": 0.3837
+      "predicted": 1804.321,
+      "prob_down": 0.4074
     },
     {
       "date": "2022-11-14",
       "actual": 1815.8,
-      "predicted": 1803.041,
-      "prob_down": 0.3846
+      "predicted": 1812.131,
+      "prob_down": 0.4066
     },
     {
       "date": "2022-11-15",
       "actual": 1826.0,
-      "predicted": 1802.989,
-      "prob_down": 0.3864
+      "predicted": 1812.049,
+      "prob_down": 0.4066
     },
     {
       "date": "2022-11-16",
       "actual": 1826.2,
-      "predicted": 1801.903,
-      "prob_down": 0.3892
+      "predicted": 1810.911,
+      "prob_down": 0.4074
     },
     {
       "date": "2022-11-17",
       "actual": 1846.1,
-      "predicted": 1788.768,
-      "prob_down": 0.3926
+      "predicted": 1797.622,
+      "prob_down": 0.4086
     },
     {
       "date": "2022-11-18",
       "actual": 1859.0,
-      "predicted": 1779.898,
-      "prob_down": 0.3963
+      "predicted": 1788.536,
+      "prob_down": 0.4103
     },
     {
       "date": "2022-11-21",
       "actual": 1840.6,
-      "predicted": 1764.706,
-      "prob_down": 0.4003
+      "predicted": 1773.046,
+      "prob_down": 0.4123
     },
     {
       "date": "2022-11-22",
       "actual": 1869.7,
-      "predicted": 1764.793,
-      "prob_down": 0.4047
+      "predicted": 1772.866,
+      "prob_down": 0.4148
     },
     {
       "date": "2022-11-23",
       "actual": 1877.8,
-      "predicted": 1770.32,
-      "prob_down": 0.4096
+      "predicted": 1778.107,
+      "prob_down": 0.4177
     },
     {
       "date": "2022-11-25",
       "actual": 1876.5,
-      "predicted": 1778.581,
-      "prob_down": 0.4148
+      "predicted": 1786.018,
+      "prob_down": 0.4211
     },
     {
       "date": "2022-11-28",
       "actual": 1878.9,
-      "predicted": 1764.245,
-      "prob_down": 0.4207
+      "predicted": 1771.267,
+      "prob_down": 0.4247
     },
     {
       "date": "2022-11-29",
       "actual": 1898.8,
-      "predicted": 1771.711,
-      "prob_down": 0.4274
+      "predicted": 1778.704,
+      "prob_down": 0.4284
     },
     {
       "date": "2022-11-30",
       "actual": 1921.7,
-      "predicted": 1768.484,
-      "prob_down": 0.4345
+      "predicted": 1775.395,
+      "prob_down": 0.4325
     },
     {
       "date": "2022-12-01",
       "actual": 1909.9,
-      "predicted": 1837.674,
-      "prob_down": 0.4423
+      "predicted": 1844.8,
+      "prob_down": 0.437
     },
     {
       "date": "2022-12-02",
       "actual": 1907.0,
-      "predicted": 1831.041,
-      "prob_down": 0.4508
+      "predicted": 1838.073,
+      "prob_down": 0.4422
     },
     {
       "date": "2022-12-05",
       "actual": 1923.9,
-      "predicted": 1801.424,
-      "prob_down": 0.4591
+      "predicted": 1808.152,
+      "prob_down": 0.4477
     },
     {
       "date": "2022-12-06",
       "actual": 1928.2,
-      "predicted": 1801.48,
-      "prob_down": 0.4675
+      "predicted": 1807.674,
+      "prob_down": 0.4543
     },
     {
       "date": "2022-12-07",
       "actual": 1928.6,
-      "predicted": 1816.183,
-      "prob_down": 0.4764
+      "predicted": 1821.655,
+      "prob_down": 0.4616
     },
     {
       "date": "2022-12-08",
       "actual": 1935.4,
-      "predicted": 1818.92,
-      "prob_down": 0.486
+      "predicted": 1823.344,
+      "prob_down": 0.4693
     },
     {
       "date": "2022-12-09",
       "actual": 1942.6,
-      "predicted": 1827.172,
-      "prob_down": 0.4954
+      "predicted": 1830.825,
+      "prob_down": 0.4775
     },
     {
       "date": "2022-12-12",
       "actual": 1930.0,
-      "predicted": 1807.429,
-      "prob_down": 0.5043
+      "predicted": 1810.558,
+      "prob_down": 0.4876
     },
     {
       "date": "2022-12-13",
       "actual": 1929.4,
-      "predicted": 1840.075,
-      "prob_down": 0.5127
+      "predicted": 1841.711,
+      "prob_down": 0.5006
     },
     {
       "date": "2022-12-14",
       "actual": 1922.9,
-      "predicted": 1832.332,
-      "prob_down": 0.5215
+      "predicted": 1832.16,
+      "prob_down": 0.5151
     },
     {
       "date": "2022-12-15",
       "actual": 1929.5,
-      "predicted": 1800.605,
-      "prob_down": 0.5297
+      "predicted": 1798.41,
+      "prob_down": 0.5292
     },
     {
       "date": "2022-12-16",
       "actual": 1942.8,
-      "predicted": 1812.265,
-      "prob_down": 0.5371
+      "predicted": 1809.53,
+      "prob_down": 0.5397
     },
     {
       "date": "2022-12-19",
       "actual": 1930.8,
-      "predicted": 1808.922,
-      "prob_down": 0.5443
+      "predicted": 1805.817,
+      "prob_down": 0.5493
     },
     {
       "date": "2022-12-20",
       "actual": 1876.6,
-      "predicted": 1835.924,
-      "prob_down": 0.5512
+      "predicted": 1832.73,
+      "prob_down": 0.5593
     },
     {
       "date": "2022-12-21",
       "actual": 1879.5,
-      "predicted": 1835.089,
-      "prob_down": 0.5578
+      "predicted": 1831.806,
+      "prob_down": 0.5689
     },
     {
       "date": "2022-12-22",
       "actual": 1884.8,
-      "predicted": 1804.073,
-      "prob_down": 0.5638
+      "predicted": 1800.522,
+      "prob_down": 0.5771
     },
     {
       "date": "2022-12-23",
       "actual": 1890.7,
-      "predicted": 1812.281,
-      "prob_down": 0.5694
+      "predicted": 1808.277,
+      "prob_down": 0.5843
     },
     {
       "date": "2022-12-27",
       "actual": 1878.5,
-      "predicted": 1830.437,
-      "prob_down": 0.5746
+      "predicted": 1825.842,
+      "prob_down": 0.5913
     },
     {
       "date": "2022-12-28",
       "actual": 1874.5,
-      "predicted": 1822.376,
-      "prob_down": 0.5791
+      "predicted": 1817.375,
+      "prob_down": 0.5973
     },
     {
       "date": "2022-12-29",
       "actual": 1863.5,
-      "predicted": 1831.945,
-      "prob_down": 0.5831
+      "predicted": 1826.512,
+      "prob_down": 0.6023
     },
     {
       "date": "2022-12-30",
       "actual": 1865.4,
-      "predicted": 1831.522,
-      "prob_down": 0.5868
+      "predicted": 1825.963,
+      "prob_down": 0.6068
     },
     {
       "date": "2023-01-03",
       "actual": 1845.3,
-      "predicted": 1850.894,
-      "prob_down": 0.5902
+      "predicted": 1845.355,
+      "prob_down": 0.6115
     },
     {
       "date": "2023-01-04",
       "actual": 1851.8,
-      "predicted": 1863.259,
-      "prob_down": 0.5936
+      "predicted": 1857.828,
+      "prob_down": 0.6162
     },
     {
       "date": "2023-01-05",
       "actual": 1850.2,
-      "predicted": 1844.302,
-      "prob_down": 0.5967
+      "predicted": 1839.073,
+      "prob_down": 0.6206
     },
     {
       "date": "2023-01-06",
       "actual": 1842.5,
-      "predicted": 1872.928,
-      "prob_down": 0.6
+      "predicted": 1867.782,
+      "prob_down": 0.6253
     },
     {
       "date": "2023-01-09",
       "actual": 1841.5,
-      "predicted": 1880.495,
-      "prob_down": 0.6035
+      "predicted": 1875.498,
+      "prob_down": 0.63
     },
     {
       "date": "2023-01-10",
       "actual": 1826.8,
-      "predicted": 1878.639,
-      "prob_down": 0.6071
+      "predicted": 1873.811,
+      "prob_down": 0.6348
     },
     {
       "date": "2023-01-11",
       "actual": 1817.1,
-      "predicted": 1880.467,
-      "prob_down": 0.611
+      "predicted": 1875.803,
+      "prob_down": 0.6398
     },
     {
       "date": "2023-01-12",
       "actual": 1824.9,
-      "predicted": 1899.766,
-      "prob_down": 0.6153
+      "predicted": 1895.23,
+      "prob_down": 0.6452
     },
     {
       "date": "2023-01-13",
       "actual": 1836.7,
-      "predicted": 1922.0,
-      "prob_down": 0.6201
+      "predicted": 1917.584,
+      "prob_down": 0.6509
     },
     {
       "date": "2023-01-17",
       "actual": 1845.4,
-      "predicted": 1909.489,
-      "prob_down": 0.6251
+      "predicted": 1905.251,
+      "prob_down": 0.6566
     },
     {
       "date": "2023-01-18",
       "actual": 1840.5,
-      "predicted": 1905.861,
-      "prob_down": 0.6304
+      "predicted": 1901.678,
+      "prob_down": 0.6621
     },
     {
       "date": "2023-01-19",
       "actual": 1854.6,
-      "predicted": 1921.993,
-      "prob_down": 0.6356
+      "predicted": 1917.845,
+      "prob_down": 0.6675
     },
     {
       "date": "2023-01-20",
       "actual": 1854.6,
-      "predicted": 1925.507,
-      "prob_down": 0.6409
+      "predicted": 1921.448,
+      "prob_down": 0.6728
     },
     {
       "date": "2023-01-23",
       "actual": 1820.0,
-      "predicted": 1925.135,
-      "prob_down": 0.646
+      "predicted": 1921.199,
+      "prob_down": 0.6779
     },
     {
       "date": "2023-01-24",
       "actual": 1818.6,
-      "predicted": 1931.152,
-      "prob_down": 0.651
+      "predicted": 1927.352,
+      "prob_down": 0.6829
     },
     {
       "date": "2023-01-25",
       "actual": 1834.6,
-      "predicted": 1937.561,
-      "prob_down": 0.656
+      "predicted": 1933.918,
+      "prob_down": 0.6879
     },
     {
       "date": "2023-01-26",
       "actual": 1867.2,
-      "predicted": 1924.235,
-      "prob_down": 0.6609
+      "predicted": 1920.811,
+      "prob_down": 0.6926
     },
     {
       "date": "2023-01-27",
       "actual": 1916.5,
-      "predicted": 1922.893,
-      "prob_down": 0.6656
+      "predicted": 1919.682,
+      "prob_down": 0.6972
     },
     {
       "date": "2023-01-30",
       "actual": 1910.9,
-      "predicted": 1915.666,
-      "prob_down": 0.6697
+      "predicted": 1912.688,
+      "prob_down": 0.7013
     },
     {
       "date": "2023-01-31",
       "actual": 1931.3,
-      "predicted": 1921.497,
-      "prob_down": 0.6734
+      "predicted": 1918.782,
+      "prob_down": 0.7051
     },
     {
       "date": "2023-02-01",
       "actual": 1923.0,
-      "predicted": 1934.0,
-      "prob_down": 0.6771
+      "predicted": 1931.564,
+      "prob_down": 0.7092
     },
     {
       "date": "2023-02-02",
       "actual": 1973.5,
-      "predicted": 1921.352,
-      "prob_down": 0.6807
+      "predicted": 1919.228,
+      "prob_down": 0.713
     },
     {
       "date": "2023-02-03",
       "actual": 1982.8,
-      "predicted": 1866.857,
-      "prob_down": 0.6834
+      "predicted": 1865.052,
+      "prob_down": 0.7163
     },
     {
       "date": "2023-02-06",
       "actual": 1941.1,
-      "predicted": 1869.289,
-      "prob_down": 0.6853
+      "predicted": 1867.705,
+      "prob_down": 0.719
     },
     {
       "date": "2023-02-07",
       "actual": 1949.6,
-      "predicted": 1874.168,
-      "prob_down": 0.6869
+      "predicted": 1872.802,
+      "prob_down": 0.7212
     },
     {
       "date": "2023-02-08",
       "actual": 1995.9,
-      "predicted": 1879.723,
-      "prob_down": 0.6881
+      "predicted": 1878.559,
+      "prob_down": 0.7228
     },
     {
       "date": "2023-02-09",
       "actual": 1983.8,
-      "predicted": 1867.353,
-      "prob_down": 0.6888
+      "predicted": 1866.394,
+      "prob_down": 0.724
     },
     {
       "date": "2023-02-10",
       "actual": 1953.8,
-      "predicted": 1863.196,
-      "prob_down": 0.6891
+      "predicted": 1862.43,
+      "prob_down": 0.7247
     },
     {
       "date": "2023-02-13",
       "actual": 1973.5,
-      "predicted": 1852.147,
-      "prob_down": 0.6892
+      "predicted": 1851.558,
+      "prob_down": 0.7251
     },
     {
       "date": "2023-02-14",
       "actual": 1966.9,
-      "predicted": 1853.974,
-      "prob_down": 0.689
+      "predicted": 1853.527,
+      "prob_down": 0.7252
     },
     {
       "date": "2023-02-15",
       "actual": 1980.3,
-      "predicted": 1833.996,
-      "prob_down": 0.6886
+      "predicted": 1833.669,
+      "prob_down": 0.725
     },
     {
       "date": "2023-02-16",
       "actual": 1969.0,
-      "predicted": 1840.506,
-      "prob_down": 0.6879
+      "predicted": 1840.267,
+      "prob_down": 0.7244
     },
     {
       "date": "2023-02-17",
       "actual": 2000.4,
-      "predicted": 1839.012,
-      "prob_down": 0.687
+      "predicted": 1838.845,
+      "prob_down": 0.7235
     },
     {
       "date": "2023-02-21",
       "actual": 2038.2,
-      "predicted": 1831.517,
-      "prob_down": 0.6857
+      "predicted": 1831.406,
+      "prob_down": 0.7222
     },
     {
       "date": "2023-02-22",
       "actual": 2035.6,
-      "predicted": 1830.74,
-      "prob_down": 0.6841
+      "predicted": 1830.676,
+      "prob_down": 0.7205
     },
     {
       "date": "2023-02-23",
       "actual": 2026.4,
-      "predicted": 1816.397,
-      "prob_down": 0.6822
+      "predicted": 1816.361,
+      "prob_down": 0.7185
     },
     {
       "date": "2023-02-24",
       "actual": 2003.8,
-      "predicted": 1807.075,
-      "prob_down": 0.6802
+      "predicted": 1807.049,
+      "prob_down": 0.7162
     },
     {
       "date": "2023-02-27",
       "actual": 2019.0,
-      "predicted": 1815.189,
-      "prob_down": 0.6779
+      "predicted": 1815.147,
+      "prob_down": 0.7137
     },
     {
       "date": "2023-02-28",
       "actual": 2024.9,
-      "predicted": 1827.326,
-      "prob_down": 0.6756
+      "predicted": 1827.228,
+      "prob_down": 0.7112
     },
     {
       "date": "2023-03-01",
       "actual": 2055.3,
-      "predicted": 1836.462,
-      "prob_down": 0.6727
+      "predicted": 1836.224,
+      "prob_down": 0.7084
     },
     {
       "date": "2023-03-02",
       "actual": 2015.8,
-      "predicted": 1832.088,
-      "prob_down": 0.6697
+      "predicted": 1831.698,
+      "prob_down": 0.7054
     },
     {
       "date": "2023-03-03",
       "actual": 2007.0,
-      "predicted": 1846.561,
-      "prob_down": 0.6667
+      "predicted": 1846.062,
+      "prob_down": 0.7026
     },
     {
       "date": "2023-03-06",
       "actual": 2019.7,
-      "predicted": 1846.991,
-      "prob_down": 0.6638
+      "predicted": 1846.377,
+      "prob_down": 0.6999
     },
     {
       "date": "2023-03-07",
       "actual": 2007.3,
-      "predicted": 1812.985,
-      "prob_down": 0.6609
+      "predicted": 1812.273,
+      "prob_down": 0.6971
     },
     {
       "date": "2023-03-08",
       "actual": 2019.1,
-      "predicted": 1812.047,
-      "prob_down": 0.6579
+      "predicted": 1811.231,
+      "prob_down": 0.6942
     },
     {
       "date": "2023-03-09",
       "actual": 1990.5,
-      "predicted": 1828.448,
-      "prob_down": 0.6548
+      "predicted": 1827.506,
+      "prob_down": 0.6913
     },
     {
       "date": "2023-03-10",
       "actual": 1999.8,
-      "predicted": 1861.373,
-      "prob_down": 0.6519
+      "predicted": 1860.285,
+      "prob_down": 0.6887
     },
     {
       "date": "2023-03-13",
       "actual": 2004.5,
-      "predicted": 1910.895,
-      "prob_down": 0.6494
+      "predicted": 1909.66,
+      "prob_down": 0.6867
     },
     {
       "date": "2023-03-14",
       "actual": 1996.0,
-      "predicted": 1905.618,
-      "prob_down": 0.6474
+      "predicted": 1904.257,
+      "prob_down": 0.6852
     },
     {
       "date": "2023-03-15",
       "actual": 1999.0,
-      "predicted": 1926.207,
-      "prob_down": 0.646
+      "predicted": 1924.68,
+      "prob_down": 0.6843
     },
     {
       "date": "2023-03-16",
       "actual": 1999.1,
-      "predicted": 1918.103,
-      "prob_down": 0.6451
+      "predicted": 1916.417,
+      "prob_down": 0.6839
     },
     {
       "date": "2023-03-17",
       "actual": 1992.2,
-      "predicted": 1968.547,
-      "prob_down": 0.6451
+      "predicted": 1966.638,
+      "prob_down": 0.6843
     },
     {
       "date": "2023-03-20",
       "actual": 2023.3,
-      "predicted": 1977.792,
-      "prob_down": 0.6457
+      "predicted": 1975.697,
+      "prob_down": 0.6852
     },
     {
       "date": "2023-03-21",
       "actual": 2037.0,
-      "predicted": 1936.105,
-      "prob_down": 0.6468
+      "predicted": 1933.884,
+      "prob_down": 0.6865
     },
     {
       "date": "2023-03-22",
       "actual": 2055.7,
-      "predicted": 1944.416,
-      "prob_down": 0.6485
+      "predicted": 1942.03,
+      "prob_down": 0.6882
     },
     {
       "date": "2023-03-23",
       "actual": 2024.8,
-      "predicted": 1990.323,
-      "prob_down": 0.651
+      "predicted": 1987.739,
+      "prob_down": 0.6906
     },
     {
       "date": "2023-03-24",
       "actual": 2033.2,
-      "predicted": 1977.914,
-      "prob_down": 0.6539
+      "predicted": 1975.237,
+      "prob_down": 0.6933
     },
     {
       "date": "2023-03-27",
       "actual": 2042.9,
-      "predicted": 1947.617,
-      "prob_down": 0.6571
+      "predicted": 1944.878,
+      "prob_down": 0.6961
     },
     {
       "date": "2023-03-28",
       "actual": 2037.1,
-      "predicted": 1966.817,
-      "prob_down": 0.6605
+      "predicted": 1963.974,
+      "prob_down": 0.699
     },
     {
       "date": "2023-03-29",
       "actual": 2020.5,
-      "predicted": 1959.774,
-      "prob_down": 0.664
+      "predicted": 1956.914,
+      "prob_down": 0.7019
     },
     {
       "date": "2023-03-30",
       "actual": 2019.8,
-      "predicted": 1972.623,
-      "prob_down": 0.6677
+      "predicted": 1969.751,
+      "prob_down": 0.705
     },
     {
       "date": "2023-03-31",
       "actual": 2022.7,
-      "predicted": 1960.797,
-      "prob_down": 0.6712
+      "predicted": 1958.052,
+      "prob_down": 0.7081
     },
     {
       "date": "2023-04-03",
       "actual": 1993.0,
-      "predicted": 1991.423,
-      "prob_down": 0.6749
+      "predicted": 1988.793,
+      "prob_down": 0.7115
     },
     {
       "date": "2023-04-04",
       "actual": 1984.9,
-      "predicted": 2028.346,
-      "prob_down": 0.6789
+      "predicted": 2025.848,
+      "prob_down": 0.7151
     },
     {
       "date": "2023-04-05",
       "actual": 1959.8,
-      "predicted": 2025.01,
-      "prob_down": 0.683
+      "predicted": 2022.738,
+      "prob_down": 0.7189
     },
     {
       "date": "2023-04-06",
       "actual": 1981.6,
-      "predicted": 2015.187,
-      "prob_down": 0.6865
+      "predicted": 2013.076,
+      "prob_down": 0.7228
     },
     {
       "date": "2023-04-10",
       "actual": 1977.2,
-      "predicted": 1992.057,
-      "prob_down": 0.6898
+      "predicted": 1990.156,
+      "prob_down": 0.7265
     },
     {
       "date": "2023-04-11",
       "actual": 1974.5,
-      "predicted": 2006.518,
-      "prob_down": 0.6929
+      "predicted": 2004.805,
+      "prob_down": 0.73
     },
     {
       "date": "2023-04-12",
       "actual": 1964.6,
-      "predicted": 2011.74,
-      "prob_down": 0.6958
+      "predicted": 2010.239,
+      "prob_down": 0.7333
     },
     {
       "date": "2023-04-13",
       "actual": 1943.7,
-      "predicted": 2041.28,
-      "prob_down": 0.6987
+      "predicted": 2039.975,
+      "prob_down": 0.7367
     },
     {
       "date": "2023-04-14",
       "actual": 1944.3,
-      "predicted": 2001.442,
-      "prob_down": 0.7014
+      "predicted": 2000.398,
+      "prob_down": 0.7397
     },
     {
       "date": "2023-04-17",
       "actual": 1958.0,
-      "predicted": 1992.144,
-      "prob_down": 0.7038
+      "predicted": 1991.349,
+      "prob_down": 0.7424
     },
     {
       "date": "2023-04-18",
       "actual": 1963.9,
-      "predicted": 2004.222,
-      "prob_down": 0.7061
+      "predicted": 2003.667,
+      "prob_down": 0.7448
     },
     {
       "date": "2023-04-19",
       "actual": 1995.5,
-      "predicted": 1991.447,
-      "prob_down": 0.7081
+      "predicted": 1991.14,
+      "prob_down": 0.747
     },
     {
       "date": "2023-04-20",
       "actual": 1969.6,
-      "predicted": 2002.722,
-      "prob_down": 0.7099
+      "predicted": 2002.65,
+      "prob_down": 0.749
     },
     {
       "date": "2023-04-21",
       "actual": 1974.3,
-      "predicted": 1973.977,
-      "prob_down": 0.7114
+      "predicted": 1974.146,
+      "prob_down": 0.7506
     },
     {
       "date": "2023-04-24",
       "actual": 1981.5,
-      "predicted": 1982.852,
-      "prob_down": 0.7128
+      "predicted": 1983.244,
+      "prob_down": 0.7522
     },
     {
       "date": "2023-04-25",
       "actual": 1958.4,
-      "predicted": 1987.214,
-      "prob_down": 0.7141
+      "predicted": 1987.81,
+      "prob_down": 0.7537
     },
     {
       "date": "2023-04-26",
       "actual": 1978.6,
-      "predicted": 1978.557,
-      "prob_down": 0.7154
+      "predicted": 1979.302,
+      "prob_down": 0.7551
     },
     {
       "date": "2023-04-27",
       "actual": 1977.2,
-      "predicted": 1981.303,
-      "prob_down": 0.7165
+      "predicted": 1982.195,
+      "prob_down": 0.7563
     },
     {
       "date": "2023-04-28",
       "actual": 1969.7,
-      "predicted": 1981.19,
-      "prob_down": 0.7175
+      "predicted": 1982.215,
+      "prob_down": 0.7575
     },
     {
       "date": "2023-05-01",
       "actual": 1958.6,
-      "predicted": 1974.161,
-      "prob_down": 0.7184
+      "predicted": 1975.306,
+      "prob_down": 0.7585
     },
     {
       "date": "2023-05-02",
       "actual": 1968.9,
-      "predicted": 2004.787,
-      "prob_down": 0.7194
+      "predicted": 2006.063,
+      "prob_down": 0.7595
     },
     {
       "date": "2023-05-03",
       "actual": 1970.7,
-      "predicted": 2018.165,
-      "prob_down": 0.7203
+      "predicted": 2019.553,
+      "prob_down": 0.7606
     },
     {
       "date": "2023-05-04",
       "actual": 1971.2,
-      "predicted": 2036.487,
-      "prob_down": 0.7212
+      "predicted": 2037.984,
+      "prob_down": 0.7617
     },
     {
       "date": "2023-05-05",
       "actual": 1947.7,
-      "predicted": 2005.676,
-      "prob_down": 0.7221
+      "predicted": 2007.255,
+      "prob_down": 0.7628
     },
     {
       "date": "2023-05-08",
       "actual": 1944.9,
-      "predicted": 2013.799,
-      "prob_down": 0.7229
+      "predicted": 2015.471,
+      "prob_down": 0.7638
     },
     {
       "date": "2023-05-09",
       "actual": 1923.7,
-      "predicted": 2023.217,
-      "prob_down": 0.7237
+      "predicted": 2024.978,
+      "prob_down": 0.7647
     },
     {
       "date": "2023-05-10",
       "actual": 1929.6,
-      "predicted": 2017.297,
-      "prob_down": 0.7245
+      "predicted": 2019.135,
+      "prob_down": 0.7657
     },
     {
       "date": "2023-05-11",
       "actual": 1933.8,
-      "predicted": 2000.71,
-      "prob_down": 0.7253
+      "predicted": 2002.616,
+      "prob_down": 0.7665
     },
     {
       "date": "2023-05-12",
       "actual": 1923.8,
-      "predicted": 1999.882,
-      "prob_down": 0.726
+      "predicted": 2001.875,
+      "prob_down": 0.7673
     },
     {
       "date": "2023-05-15",
       "actual": 1922.2,
-      "predicted": 2002.632,
-      "prob_down": 0.7265
+      "predicted": 2004.705,
+      "prob_down": 0.7679
     },
     {
       "date": "2023-05-16",
       "actual": 1917.9,
-      "predicted": 1973.155,
-      "prob_down": 0.7269
+      "predicted": 1975.27,
+      "prob_down": 0.7682
     },
     {
       "date": "2023-05-17",
       "actual": 1929.4,
-      "predicted": 1965.088,
-      "prob_down": 0.7271
+      "predicted": 1967.273,
+      "prob_down": 0.7684
     },
     {
       "date": "2023-05-18",
       "actual": 1929.5,
-      "predicted": 1940.233,
-      "prob_down": 0.7271
+      "predicted": 1942.475,
+      "prob_down": 0.7683
     },
     {
       "date": "2023-05-19",
       "actual": 1927.1,
-      "predicted": 1961.832,
-      "prob_down": 0.7269
+      "predicted": 1964.163,
+      "prob_down": 0.768
     },
     {
       "date": "2023-05-22",
       "actual": 1915.4,
-      "predicted": 1957.52,
-      "prob_down": 0.7265
+      "predicted": 1959.909,
+      "prob_down": 0.7674
     },
     {
       "date": "2023-05-23",
       "actual": 1932.5,
-      "predicted": 1954.928,
-      "prob_down": 0.7259
+      "predicted": 1957.372,
+      "prob_down": 0.7667
     },
     {
       "date": "2023-05-24",
       "actual": 1931.0,
-      "predicted": 1945.245,
-      "prob_down": 0.7251
+      "predicted": 1947.737,
+      "prob_down": 0.7658
     },
     {
       "date": "2023-05-25",
       "actual": 1937.1,
-      "predicted": 1924.703,
-      "prob_down": 0.724
+      "predicted": 1927.237,
+      "prob_down": 0.7645
     },
     {
       "date": "2023-05-26",
       "actual": 1961.7,
-      "predicted": 1925.472,
-      "prob_down": 0.7227
+      "predicted": 1928.067,
+      "prob_down": 0.7631
     },
     {
       "date": "2023-05-30",
       "actual": 1963.8,
-      "predicted": 1939.23,
-      "prob_down": 0.7214
+      "predicted": 1941.885,
+      "prob_down": 0.7617
     },
     {
       "date": "2023-05-31",
       "actual": 1964.4,
-      "predicted": 1945.271,
-      "prob_down": 0.7202
+      "predicted": 1947.958,
+      "prob_down": 0.7604
     },
     {
       "date": "2023-06-01",
       "actual": 1956.4,
-      "predicted": 1976.728,
-      "prob_down": 0.7192
+      "predicted": 1979.462,
+      "prob_down": 0.7593
     },
     {
       "date": "2023-06-02",
       "actual": 1980.8,
-      "predicted": 1951.219,
-      "prob_down": 0.7183
+      "predicted": 1953.91,
+      "prob_down": 0.7583
     },
     {
       "date": "2023-06-05",
       "actual": 1980.8,
-      "predicted": 1956.012,
-      "prob_down": 0.7175
+      "predicted": 1958.683,
+      "prob_down": 0.7573
     },
     {
       "date": "2023-06-06",
       "actual": 1970.9,
-      "predicted": 1963.268,
-      "prob_down": 0.7168
+      "predicted": 1965.914,
+      "prob_down": 0.7565
     },
     {
       "date": "2023-06-07",
       "actual": 1966.6,
-      "predicted": 1940.513,
-      "prob_down": 0.7161
+      "predicted": 1943.086,
+      "prob_down": 0.7556
     },
     {
       "date": "2023-06-08",
       "actual": 1962.2,
-      "predicted": 1960.642,
-      "prob_down": 0.7156
+      "predicted": 1963.186,
+      "prob_down": 0.7548
     },
     {
       "date": "2023-06-09",
       "actual": 1963.7,
-      "predicted": 1959.362,
-      "prob_down": 0.7151
+      "predicted": 1961.848,
+      "prob_down": 0.7541
     },
     {
       "date": "2023-06-12",
       "actual": 1970.1,
-      "predicted": 1952.035,
-      "prob_down": 0.7147
+      "predicted": 1954.459,
+      "prob_down": 0.7535
     },
     {
       "date": "2023-06-13",
       "actual": 1945.7,
-      "predicted": 1941.141,
-      "prob_down": 0.7142
+      "predicted": 1943.503,
+      "prob_down": 0.7529
     },
     {
       "date": "2023-06-14",
       "actual": 1960.4,
-      "predicted": 1951.448,
-      "prob_down": 0.7137
+      "predicted": 1953.768,
+      "prob_down": 0.7523
     },
     {
       "date": "2023-06-15",
       "actual": 1970.5,
-      "predicted": 1953.321,
-      "prob_down": 0.7133
+      "predicted": 1955.574,
+      "prob_down": 0.7519
     },
     {
       "date": "2023-06-16",
       "actual": 1978.8,
-      "predicted": 1953.893,
-      "prob_down": 0.713
+      "predicted": 1956.076,
+      "prob_down": 0.7517
     },
     {
       "date": "2023-06-20",
       "actual": 1975.0,
-      "predicted": 1930.693,
-      "prob_down": 0.7128
+      "predicted": 1932.771,
+      "prob_down": 0.7515
     },
     {
       "date": "2023-06-21",
       "actual": 1968.8,
-      "predicted": 1928.002,
-      "prob_down": 0.7126
+      "predicted": 1929.994,
+      "prob_down": 0.7513
     },
     {
       "date": "2023-06-22",
       "actual": 1976.1,
-      "predicted": 1907.073,
-      "prob_down": 0.7124
+      "predicted": 1908.967,
+      "prob_down": 0.7512
     },
     {
       "date": "2023-06-23",
       "actual": 1970.0,
-      "predicted": 1913.012,
-      "prob_down": 0.7122
+      "predicted": 1914.839,
+      "prob_down": 0.751
     },
     {
       "date": "2023-06-26",
       "actual": 1959.9,
-      "predicted": 1917.262,
-      "prob_down": 0.7119
+      "predicted": 1919.026,
+      "prob_down": 0.7509
     },
     {
       "date": "2023-06-27",
       "actual": 1950.6,
-      "predicted": 1907.434,
-      "prob_down": 0.7116
+      "predicted": 1909.126,
+      "prob_down": 0.7507
     },
     {
       "date": "2023-06-28",
       "actual": 1948.9,
-      "predicted": 1905.936,
-      "prob_down": 0.7114
+      "predicted": 1907.57,
+      "prob_down": 0.7505
     },
     {
       "date": "2023-06-29",
       "actual": 1946.6,
-      "predicted": 1901.768,
-      "prob_down": 0.711
+      "predicted": 1903.347,
+      "prob_down": 0.7502
     },
     {
       "date": "2023-06-30",
       "actual": 1944.0,
-      "predicted": 1913.267,
-      "prob_down": 0.7105
+      "predicted": 1914.797,
+      "prob_down": 0.7499
     },
     {
       "date": "2023-07-03",
       "actual": 1935.2,
-      "predicted": 1913.466,
-      "prob_down": 0.7101
+      "predicted": 1914.94,
+      "prob_down": 0.7495
     },
     {
       "date": "2023-07-05",
       "actual": 1928.3,
-      "predicted": 1911.196,
-      "prob_down": 0.7095
+      "predicted": 1912.619,
+      "prob_down": 0.749
     },
     {
       "date": "2023-07-06",
       "actual": 1915.2,
-      "predicted": 1899.725,
-      "prob_down": 0.7087
+      "predicted": 1901.097,
+      "prob_down": 0.7482
     },
     {
       "date": "2023-07-07",
       "actual": 1916.5,
-      "predicted": 1916.83,
-      "prob_down": 0.7078
+      "predicted": 1918.159,
+      "prob_down": 0.7473
     },
     {
       "date": "2023-07-10",
       "actual": 1923.0,
-      "predicted": 1915.501,
-      "prob_down": 0.7068
+      "predicted": 1916.769,
+      "prob_down": 0.7464
     },
     {
       "date": "2023-07-11",
       "actual": 1926.0,
-      "predicted": 1921.714,
-      "prob_down": 0.7059
+      "predicted": 1922.916,
+      "prob_down": 0.7455
     },
     {
       "date": "2023-07-12",
       "actual": 1948.1,
-      "predicted": 1946.25,
-      "prob_down": 0.7052
+      "predicted": 1947.375,
+      "prob_down": 0.745
     },
     {
       "date": "2023-07-13",
       "actual": 1947.1,
-      "predicted": 1948.424,
-      "prob_down": 0.7049
+      "predicted": 1949.439,
+      "prob_down": 0.745
     },
     {
       "date": "2023-07-14",
       "actual": 1939.9,
-      "predicted": 1949.069,
-      "prob_down": 0.7048
+      "predicted": 1949.968,
+      "prob_down": 0.7452
     },
     {
       "date": "2023-07-17",
       "actual": 1946.8,
-      "predicted": 1941.148,
-      "prob_down": 0.7049
+      "predicted": 1941.922,
+      "prob_down": 0.7457
     },
     {
       "date": "2023-07-18",
       "actual": 1965.1,
-      "predicted": 1965.332,
-      "prob_down": 0.7052
+      "predicted": 1965.988,
+      "prob_down": 0.7464
     },
     {
       "date": "2023-07-19",
       "actual": 1973.0,
-      "predicted": 1965.272,
-      "prob_down": 0.7057
+      "predicted": 1965.815,
+      "prob_down": 0.7474
     },
     {
       "date": "2023-07-20",
       "actual": 1965.9,
-      "predicted": 1955.377,
-      "prob_down": 0.7063
+      "predicted": 1955.825,
+      "prob_down": 0.7484
     },
     {
       "date": "2023-07-21",
       "actual": 1967.1,
-      "predicted": 1951.034,
-      "prob_down": 0.7068
+      "predicted": 1951.406,
+      "prob_down": 0.7493
     },
     {
       "date": "2023-07-24",
       "actual": 1952.6,
-      "predicted": 1946.592,
-      "prob_down": 0.7073
+      "predicted": 1946.909,
+      "prob_down": 0.7502
     },
     {
       "date": "2023-07-25",
       "actual": 1944.2,
-      "predicted": 1948.007,
-      "prob_down": 0.7077
+      "predicted": 1948.284,
+      "prob_down": 0.751
     },
     {
       "date": "2023-07-26",
       "actual": 1942.5,
-      "predicted": 1954.284,
-      "prob_down": 0.7082
+      "predicted": 1954.525,
+      "prob_down": 0.7518
     },
     {
       "date": "2023-07-27",
       "actual": 1942.7,
-      "predicted": 1930.033,
-      "prob_down": 0.7084
+      "predicted": 1930.259,
+      "prob_down": 0.7523
     },
     {
       "date": "2023-07-28",
       "actual": 1947.2,
-      "predicted": 1944.582,
-      "prob_down": 0.7085
+      "predicted": 1944.799,
+      "prob_down": 0.7528
     },
     {
       "date": "2023-07-31",
       "actual": 1935.1,
-      "predicted": 1954.579,
-      "prob_down": 0.7086
+      "predicted": 1954.791,
+      "prob_down": 0.7531
     },
     {
       "date": "2023-08-01",
       "actual": 1932.5,
-      "predicted": 1962.802,
-      "prob_down": 0.7085
+      "predicted": 1963.016,
+      "prob_down": 0.7533
     },
     {
       "date": "2023-08-02",
       "actual": 1932.8,
-      "predicted": 1959.047,
-      "prob_down": 0.7083
+      "predicted": 1959.275,
+      "prob_down": 0.7532
     },
     {
       "date": "2023-08-03",
       "actual": 1946.2,
-      "predicted": 1952.94,
-      "prob_down": 0.7078
+      "predicted": 1953.194,
+      "prob_down": 0.7528
     },
     {
       "date": "2023-08-04",
       "actual": 1953.4,
-      "predicted": 1960.251,
-      "prob_down": 0.7072
+      "predicted": 1960.526,
+      "prob_down": 0.7523
     },
     {
       "date": "2023-08-07",
       "actual": 1953.7,
-      "predicted": 1954.292,
-      "prob_down": 0.7065
+      "predicted": 1954.585,
+      "prob_down": 0.7517
     },
     {
       "date": "2023-08-08",
       "actual": 1967.1,
-      "predicted": 1944.39,
-      "prob_down": 0.7058
+      "predicted": 1944.693,
+      "prob_down": 0.7511
     },
     {
       "date": "2023-08-09",
       "actual": 1939.6,
-      "predicted": 1935.297,
-      "prob_down": 0.705
+      "predicted": 1935.604,
+      "prob_down": 0.7504
     },
     {
       "date": "2023-08-10",
       "actual": 1945.6,
-      "predicted": 1933.758,
-      "prob_down": 0.7042
+      "predicted": 1934.055,
+      "prob_down": 0.7495
     },
     {
       "date": "2023-08-11",
       "actual": 1936.6,
-      "predicted": 1931.642,
-      "prob_down": 0.7032
+      "predicted": 1931.917,
+      "prob_down": 0.7485
     },
     {
       "date": "2023-08-14",
       "actual": 1919.8,
-      "predicted": 1929.25,
-      "prob_down": 0.7022
+      "predicted": 1929.493,
+      "prob_down": 0.7474
     },
     {
       "date": "2023-08-15",
       "actual": 1890.9,
-      "predicted": 1920.733,
-      "prob_down": 0.701
+      "predicted": 1920.937,
+      "prob_down": 0.746
     },
     {
       "date": "2023-08-16",
       "actual": 1878.6,
-      "predicted": 1914.134,
-      "prob_down": 0.6996
+      "predicted": 1914.3,
+      "prob_down": 0.7443
     },
     {
       "date": "2023-08-17",
       "actual": 1866.1,
-      "predicted": 1901.419,
-      "prob_down": 0.6979
+      "predicted": 1901.545,
+      "prob_down": 0.7424
     },
     {
       "date": "2023-08-18",
       "actual": 1847.2,
-      "predicted": 1903.032,
-      "prob_down": 0.6961
+      "predicted": 1903.11,
+      "prob_down": 0.7403
     },
     {
       "date": "2023-08-21",
       "actual": 1841.5,
-      "predicted": 1909.83,
-      "prob_down": 0.6941
+      "predicted": 1909.847,
+      "prob_down": 0.7381
     },
     {
       "date": "2023-08-22",
       "actual": 1834.8,
-      "predicted": 1913.176,
-      "prob_down": 0.6921
+      "predicted": 1913.12,
+      "prob_down": 0.7357
     },
     {
       "date": "2023-08-23",
       "actual": 1831.8,
-      "predicted": 1935.497,
-      "prob_down": 0.6902
+      "predicted": 1935.347,
+      "prob_down": 0.7335
     },
     {
       "date": "2023-08-24",
       "actual": 1845.2,
-      "predicted": 1934.875,
-      "prob_down": 0.6884
+      "predicted": 1934.625,
+      "prob_down": 0.7313
     },
     {
       "date": "2023-08-25",
       "actual": 1864.3,
-      "predicted": 1928.088,
-      "prob_down": 0.6866
+      "predicted": 1927.734,
+      "prob_down": 0.7292
     },
     {
       "date": "2023-08-28",
       "actual": 1875.3,
-      "predicted": 1935.306,
-      "prob_down": 0.6851
+      "predicted": 1934.833,
+      "prob_down": 0.7271
     },
     {
       "date": "2023-08-29",
       "actual": 1887.3,
-      "predicted": 1953.819,
-      "prob_down": 0.6838
+      "predicted": 1953.208,
+      "prob_down": 0.7254
     },
     {
       "date": "2023-08-30",
       "actual": 1883.0,
-      "predicted": 1961.95,
-      "prob_down": 0.6828
+      "predicted": 1961.191,
+      "prob_down": 0.7241
     },
     {
       "date": "2023-08-31",
       "actual": 1941.5,
-      "predicted": 1955.127,
-      "prob_down": 0.6821
+      "predicted": 1954.233,
+      "prob_down": 0.723
     },
     {
       "date": "2023-09-01",
       "actual": 1934.3,
-      "predicted": 1956.524,
-      "prob_down": 0.6816
+      "predicted": 1955.5,
+      "prob_down": 0.7221
     },
     {
       "date": "2023-09-05",
       "actual": 1935.7,
-      "predicted": 1942.333,
-      "prob_down": 0.6807
+      "predicted": 1941.173,
+      "prob_down": 0.721
     },
     {
       "date": "2023-09-06",
       "actual": 1968.3,
-      "predicted": 1934.211,
-      "prob_down": 0.6798
+      "predicted": 1932.932,
+      "prob_down": 0.7199
     },
     {
       "date": "2023-09-07",
       "actual": 1980.5,
-      "predicted": 1932.762,
-      "prob_down": 0.6788
+      "predicted": 1931.375,
+      "prob_down": 0.7186
     },
     {
       "date": "2023-09-08",
       "actual": 1994.4,
-      "predicted": 1933.205,
-      "prob_down": 0.6777
+      "predicted": 1931.721,
+      "prob_down": 0.7173
     },
     {
       "date": "2023-09-11",
       "actual": 1987.8,
-      "predicted": 1937.923,
-      "prob_down": 0.6766
+      "predicted": 1936.341,
+      "prob_down": 0.716
     },
     {
       "date": "2023-09-12",
       "actual": 1986.1,
-      "predicted": 1926.109,
-      "prob_down": 0.6754
+      "predicted": 1924.472,
+      "prob_down": 0.7146
     },
     {
       "date": "2023-09-13",
       "actual": 1994.9,
-      "predicted": 1923.745,
-      "prob_down": 0.6741
+      "predicted": 1922.054,
+      "prob_down": 0.7132
     },
     {
       "date": "2023-09-14",
       "actual": 1997.4,
-      "predicted": 1924.269,
-      "prob_down": 0.6729
+      "predicted": 1922.524,
+      "prob_down": 0.7118
     },
     {
       "date": "2023-09-15",
       "actual": 1998.5,
-      "predicted": 1937.836,
-      "prob_down": 0.6716
+      "predicted": 1936.019,
+      "prob_down": 0.7103
     },
     {
       "date": "2023-09-18",
       "actual": 2005.6,
-      "predicted": 1945.223,
-      "prob_down": 0.6703
+      "predicted": 1943.344,
+      "prob_down": 0.7089
     },
     {
       "date": "2023-09-19",
       "actual": 1994.3,
-      "predicted": 1945.74,
-      "prob_down": 0.669
+      "predicted": 1943.811,
+      "prob_down": 0.7074
     },
     {
       "date": "2023-09-20",
       "actual": 1987.5,
-      "predicted": 1959.301,
-      "prob_down": 0.6676
+      "predicted": 1957.315,
+      "prob_down": 0.7059
     },
     {
       "date": "2023-09-21",
       "actual": 1993.5,
-      "predicted": 1932.151,
-      "prob_down": 0.6659
+      "predicted": 1930.177,
+      "prob_down": 0.704
     },
     {
       "date": "2023-09-22",
       "actual": 1999.2,
-      "predicted": 1938.394,
-      "prob_down": 0.6639
+      "predicted": 1936.406,
+      "prob_down": 0.7019
     },
     {
       "date": "2023-09-25",
       "actual": 1988.6,
-      "predicted": 1929.726,
-      "prob_down": 0.6615
+      "predicted": 1927.743,
+      "prob_down": 0.6995
     },
     {
       "date": "2023-09-26",
       "actual": 1973.5,
-      "predicted": 1913.341,
-      "prob_down": 0.6587
+      "predicted": 1911.353,
+      "prob_down": 0.6967
     },
     {
       "date": "2023-09-27",
       "actual": 1957.8,
-      "predicted": 1884.957,
-      "prob_down": 0.6554
+      "predicted": 1882.972,
+      "prob_down": 0.6934
     },
     {
       "date": "2023-09-28",
       "actual": 1969.8,
-      "predicted": 1873.167,
-      "prob_down": 0.6517
+      "predicted": 1871.162,
+      "prob_down": 0.6898
     },
     {
       "date": "2023-09-29",
       "actual": 1937.7,
-      "predicted": 1861.225,
-      "prob_down": 0.6477
+      "predicted": 1859.192,
+      "prob_down": 0.6858
     },
     {
       "date": "2023-10-02",
       "actual": 1950.2,
-      "predicted": 1842.969,
-      "prob_down": 0.6432
+      "predicted": 1840.894,
+      "prob_down": 0.6814
     },
     {
       "date": "2023-10-03",
       "actual": 1966.5,
-      "predicted": 1837.961,
-      "prob_down": 0.6382
+      "predicted": 1835.818,
+      "prob_down": 0.6763
     },
     {
       "date": "2023-10-04",
       "actual": 1964.3,
-      "predicted": 1832.018,
-      "prob_down": 0.6327
+      "predicted": 1829.807,
+      "prob_down": 0.6708
     },
     {
       "date": "2023-10-05",
       "actual": 1987.3,
-      "predicted": 1829.822,
-      "prob_down": 0.6269
+      "predicted": 1827.529,
+      "prob_down": 0.6649
     },
     {
       "date": "2023-10-06",
       "actual": 1984.7,
-      "predicted": 1844.041,
-      "prob_down": 0.621
+      "predicted": 1841.641,
+      "prob_down": 0.6589
     },
     {
       "date": "2023-10-09",
       "actual": 1980.3,
-      "predicted": 1863.977,
-      "prob_down": 0.615
+      "predicted": 1861.465,
+      "prob_down": 0.6527
     },
     {
       "date": "2023-10-10",
       "actual": 2001.6,
-      "predicted": 1875.814,
-      "prob_down": 0.6094
+      "predicted": 1873.037,
+      "prob_down": 0.6461
     },
     {
       "date": "2023-10-11",
       "actual": 1992.8,
-      "predicted": 1888.624,
-      "prob_down": 0.6042
+      "predicted": 1885.537,
+      "prob_down": 0.6397
     },
     {
       "date": "2023-10-12",
       "actual": 2003.0,
-      "predicted": 1885.102,
-      "prob_down": 0.5993
+      "predicted": 1881.731,
+      "prob_down": 0.6333
     },
     {
       "date": "2023-10-13",
       "actual": 2012.4,
-      "predicted": 1944.405,
-      "prob_down": 0.5946
+      "predicted": 1940.661,
+      "prob_down": 0.6274
     },
     {
       "date": "2023-10-16",
       "actual": 2040.0,
-      "predicted": 1937.875,
-      "prob_down": 0.5903
+      "predicted": 1933.903,
+      "prob_down": 0.6217
     },
     {
       "date": "2023-10-17",
       "actual": 2047.1,
-      "predicted": 1939.921,
-      "prob_down": 0.5862
+      "predicted": 1935.72,
+      "prob_down": 0.6161
     },
     {
       "date": "2023-10-18",
       "actual": 2038.1,
-      "predicted": 1973.211,
-      "prob_down": 0.5822
+      "predicted": 1968.732,
+      "prob_down": 0.6105
     },
     {
       "date": "2023-10-19",
       "actual": 2089.7,
-      "predicted": 1986.048,
-      "prob_down": 0.578
+      "predicted": 1981.376,
+      "prob_down": 0.6047
     },
     {
       "date": "2023-10-20",
       "actual": 2042.2,
-      "predicted": 2000.568,
-      "prob_down": 0.574
+      "predicted": 1995.847,
+      "prob_down": 0.5989
     },
     {
       "date": "2023-10-23",
       "actual": 2036.3,
-      "predicted": 1994.504,
-      "prob_down": 0.5702
+      "predicted": 1990.025,
+      "prob_down": 0.5934
     },
     {
       "date": "2023-10-24",
       "actual": 2047.9,
-      "predicted": 1993.25,
-      "prob_down": 0.5668
+      "predicted": 1989.075,
+      "prob_down": 0.588
     },
     {
       "date": "2023-10-25",
       "actual": 2046.4,
-      "predicted": 2002.488,
-      "prob_down": 0.5636
+      "predicted": 1998.629,
+      "prob_down": 0.5827
     },
     {
       "date": "2023-10-26",
       "actual": 2014.5,
-      "predicted": 2005.384,
-      "prob_down": 0.5605
+      "predicted": 2001.997,
+      "prob_down": 0.5779
     },
     {
       "date": "2023-10-27",
       "actual": 1993.7,
-      "predicted": 2006.85,
-      "prob_down": 0.5575
+      "predicted": 2004.036,
+      "prob_down": 0.5735
     },
     {
       "date": "2023-10-30",
       "actual": 1993.2,
-      "predicted": 2014.331,
-      "prob_down": 0.5547
+      "predicted": 2012.083,
+      "prob_down": 0.5692
     },
     {
       "date": "2023-10-31",
       "actual": 1997.3,
-      "predicted": 2003.329,
-      "prob_down": 0.5522
+      "predicted": 2001.633,
+      "prob_down": 0.5651
     },
     {
       "date": "2023-11-01",
       "actual": 2044.9,
-      "predicted": 1996.833,
-      "prob_down": 0.5501
+      "predicted": 1995.544,
+      "prob_down": 0.5615
     },
     {
       "date": "2023-11-02",
       "actual": 2035.7,
-      "predicted": 2003.159,
-      "prob_down": 0.5486
+      "predicted": 2002.112,
+      "prob_down": 0.5588
     },
     {
       "date": "2023-11-03",
       "actual": 2040.5,
-      "predicted": 2009.125,
-      "prob_down": 0.5479
+      "predicted": 2008.233,
+      "prob_down": 0.557
     },
     {
       "date": "2023-11-06",
       "actual": 2052.1,
-      "predicted": 1998.651,
-      "prob_down": 0.5479
+      "predicted": 1997.808,
+      "prob_down": 0.5556
     },
     {
       "date": "2023-11-07",
       "actual": 2047.7,
-      "predicted": 1983.601,
-      "prob_down": 0.5484
+      "predicted": 1982.755,
+      "prob_down": 0.555
     },
     {
       "date": "2023-11-08",
       "actual": 2051.3,
-      "predicted": 1967.89,
-      "prob_down": 0.5493
+      "predicted": 1966.983,
+      "prob_down": 0.5549
     },
     {
       "date": "2023-11-09",
       "actual": 2069.1,
-      "predicted": 1979.961,
-      "prob_down": 0.5505
+      "predicted": 1978.955,
+      "prob_down": 0.5553
     },
     {
       "date": "2023-11-10",
       "actual": 2069.8,
-      "predicted": 1947.671,
-      "prob_down": 0.5519
+      "predicted": 1946.565,
+      "prob_down": 0.5559
     },
     {
       "date": "2023-11-13",
       "actual": 2093.1,
-      "predicted": 1960.178,
-      "prob_down": 0.5533
+      "predicted": 1958.948,
+      "prob_down": 0.5567
     },
     {
       "date": "2023-11-14",
       "actual": 2083.5,
-      "predicted": 1976.451,
-      "prob_down": 0.5553
+      "predicted": 1975.047,
+      "prob_down": 0.5583
     },
     {
       "date": "2023-11-15",
       "actual": 2071.8,
-      "predicted": 1974.091,
-      "prob_down": 0.5575
+      "predicted": 1972.497,
+      "prob_down": 0.5604
     },
     {
       "date": "2023-11-16",
       "actual": 2073.4,
-      "predicted": 1996.899,
-      "prob_down": 0.5603
+      "predicted": 1995.183,
+      "prob_down": 0.5629
     },
     {
       "date": "2023-11-17",
       "actual": 2042.8,
-      "predicted": 1993.9,
-      "prob_down": 0.5635
+      "predicted": 1992.06,
+      "prob_down": 0.5661
     },
     {
       "date": "2023-11-20",
       "actual": 2050.0,
-      "predicted": 1989.031,
-      "prob_down": 0.5672
+      "predicted": 1987.036,
+      "prob_down": 0.5699
     },
     {
       "date": "2023-11-21",
       "actual": 2049.8,
-      "predicted": 2009.911,
-      "prob_down": 0.5712
+      "predicted": 2007.705,
+      "prob_down": 0.5742
     },
     {
       "date": "2023-11-22",
       "actual": 2033.5,
-      "predicted": 2000.526,
-      "prob_down": 0.5755
+      "predicted": 1998.126,
+      "prob_down": 0.5788
     },
     {
       "date": "2023-11-24",
       "actual": 2033.0,
-      "predicted": 2010.165,
-      "prob_down": 0.5799
+      "predicted": 2007.541,
+      "prob_down": 0.5836
     },
     {
       "date": "2023-11-27",
       "actual": 2027.8,
-      "predicted": 2018.948,
-      "prob_down": 0.5846
+      "predicted": 2016.081,
+      "prob_down": 0.5888
     },
     {
       "date": "2023-11-28",
       "actual": 2019.2,
-      "predicted": 2045.905,
-      "prob_down": 0.5898
+      "predicted": 2042.551,
+      "prob_down": 0.595
     },
     {
       "date": "2023-11-29",
       "actual": 2051.6,
-      "predicted": 2052.223,
-      "prob_down": 0.5953
+      "predicted": 2048.361,
+      "prob_down": 0.6018
     },
     {
       "date": "2023-11-30",
       "actual": 2030.2,
-      "predicted": 2042.371,
-      "prob_down": 0.6008
+      "predicted": 2038.016,
+      "prob_down": 0.6087
     },
     {
       "date": "2023-12-01",
       "actual": 2006.5,
-      "predicted": 2093.161,
-      "prob_down": 0.6067
+      "predicted": 2088.154,
+      "prob_down": 0.6162
     },
     {
       "date": "2023-12-04",
       "actual": 2021.6,
-      "predicted": 2044.688,
-      "prob_down": 0.6125
+      "predicted": 2039.539,
+      "prob_down": 0.6236
     },
     {
       "date": "2023-12-05",
       "actual": 2029.3,
-      "predicted": 2037.891,
-      "prob_down": 0.6183
+      "predicted": 2032.539,
+      "prob_down": 0.6308
     },
     {
       "date": "2023-12-06",
       "actual": 2022.2,
-      "predicted": 2048.598,
-      "prob_down": 0.624
+      "predicted": 2043.261,
+      "prob_down": 0.6387
     },
     {
       "date": "2023-12-07",
       "actual": 2025.8,
-      "predicted": 2046.198,
-      "prob_down": 0.6296
+      "predicted": 2040.979,
+      "prob_down": 0.6465
     },
     {
       "date": "2023-12-08",
       "actual": 2016.0,
-      "predicted": 2013.462,
-      "prob_down": 0.6351
+      "predicted": 2008.457,
+      "prob_down": 0.654
     },
     {
       "date": "2023-12-11",
       "actual": 2017.8,
-      "predicted": 1991.889,
-      "prob_down": 0.6401
+      "predicted": 1987.106,
+      "prob_down": 0.661
     },
     {
       "date": "2023-12-12",
       "actual": 2017.3,
-      "predicted": 1990.647,
-      "prob_down": 0.6447
+      "predicted": 1986.07,
+      "prob_down": 0.6676
     },
     {
       "date": "2023-12-13",
       "actual": 2025.4,
-      "predicted": 1994.013,
-      "prob_down": 0.6493
+      "predicted": 1989.476,
+      "prob_down": 0.6734
     },
     {
       "date": "2023-12-14",
       "actual": 2031.5,
-      "predicted": 2040.759,
-      "prob_down": 0.6541
+      "predicted": 2036.15,
+      "prob_down": 0.6795
     },
     {
       "date": "2023-12-15",
       "actual": 2048.4,
-      "predicted": 2030.785,
-      "prob_down": 0.659
+      "predicted": 2026.248,
+      "prob_down": 0.6857
     },
     {
       "date": "2023-12-18",
       "actual": 2071.1,
-      "predicted": 2034.771,
-      "prob_down": 0.6638
+      "predicted": 2030.295,
+      "prob_down": 0.6917
     },
     {
       "date": "2023-12-19",
       "actual": 2053.7,
-      "predicted": 2045.513,
-      "prob_down": 0.6688
+      "predicted": 2041.109,
+      "prob_down": 0.6978
     },
     {
       "date": "2023-12-20",
       "actual": 2042.9,
-      "predicted": 2040.308,
-      "prob_down": 0.6736
+      "predicted": 2036.04,
+      "prob_down": 0.7037
     },
     {
       "date": "2023-12-21",
       "actual": 2051.4,
-      "predicted": 2043.051,
-      "prob_down": 0.6783
+      "predicted": 2038.955,
+      "prob_down": 0.7095
     },
     {
       "date": "2023-12-22",
       "actual": 2051.7,
-      "predicted": 2059.851,
-      "prob_down": 0.6826
+      "predicted": 2055.945,
+      "prob_down": 0.715
     },
     {
       "date": "2023-12-26",
       "actual": 2047.9,
-      "predicted": 2059.628,
-      "prob_down": 0.6868
+      "predicted": 2055.928,
+      "prob_down": 0.7203
     },
     {
       "date": "2023-12-27",
       "actual": 2038.7,
-      "predicted": 2081.866,
-      "prob_down": 0.6911
+      "predicted": 2078.375,
+      "prob_down": 0.7257
     },
     {
       "date": "2023-12-28",
       "actual": 2033.0,
-      "predicted": 2071.506,
-      "prob_down": 0.6945
+      "predicted": 2068.209,
+      "prob_down": 0.731
     },
     {
       "date": "2023-12-29",
       "actual": 2007.2,
-      "predicted": 2059.103,
-      "prob_down": 0.6977
+      "predicted": 2056.025,
+      "prob_down": 0.7359
     },
     {
       "date": "2024-01-02",
       "actual": 2004.3,
-      "predicted": 2059.965,
-      "prob_down": 0.7006
+      "predicted": 2057.118,
+      "prob_down": 0.7403
     },
     {
       "date": "2024-01-03",
       "actual": 2014.9,
-      "predicted": 2028.916,
-      "prob_down": 0.7032
+      "predicted": 2026.378,
+      "prob_down": 0.7441
     },
     {
       "date": "2024-01-04",
       "actual": 2024.1,
-      "predicted": 2035.475,
-      "prob_down": 0.7054
+      "predicted": 2033.209,
+      "prob_down": 0.7474
     },
     {
       "date": "2024-01-05",
       "actual": 2039.8,
-      "predicted": 2034.752,
-      "prob_down": 0.7072
+      "predicted": 2032.764,
+      "prob_down": 0.7502
     },
     {
       "date": "2024-01-08",
       "actual": 2034.3,
-      "predicted": 2018.119,
-      "prob_down": 0.7088
+      "predicted": 2016.418,
+      "prob_down": 0.7526
     },
     {
       "date": "2024-01-09",
       "actual": 2030.7,
-      "predicted": 2017.224,
-      "prob_down": 0.7101
+      "predicted": 2015.79,
+      "prob_down": 0.7546
     },
     {
       "date": "2024-01-10",
       "actual": 2049.4,
-      "predicted": 2011.723,
-      "prob_down": 0.7113
+      "predicted": 2010.539,
+      "prob_down": 0.7564
     },
     {
       "date": "2024-01-11",
       "actual": 2038.9,
-      "predicted": 2002.9,
-      "prob_down": 0.7122
+      "predicted": 2001.951,
+      "prob_down": 0.7578
     },
     {
       "date": "2024-01-12",
       "actual": 2044.1,
-      "predicted": 2034.76,
-      "prob_down": 0.7132
+      "predicted": 2034.002,
+      "prob_down": 0.7593
     },
     {
       "date": "2024-01-16",
       "actual": 2042.7,
-      "predicted": 2013.306,
-      "prob_down": 0.7139
+      "predicted": 2012.761,
+      "prob_down": 0.7603
     },
     {
       "date": "2024-01-17",
       "actual": 2054.7,
-      "predicted": 1989.632,
-      "prob_down": 0.7142
+      "predicted": 1989.292,
+      "prob_down": 0.761
     },
     {
       "date": "2024-01-18",
       "actual": 2095.7,
-      "predicted": 2004.477,
-      "prob_down": 0.7144
+      "predicted": 2004.31,
+      "prob_down": 0.7615
     },
     {
       "date": "2024-01-19",
       "actual": 2126.3,
-      "predicted": 2012.022,
-      "prob_down": 0.7144
+      "predicted": 2012.0,
+      "prob_down": 0.7617
     },
     {
       "date": "2024-01-22",
       "actual": 2141.9,
-      "predicted": 2004.933,
-      "prob_down": 0.7143
+      "predicted": 2005.03,
+      "prob_down": 0.7619
     },
     {
       "date": "2024-01-23",
       "actual": 2158.2,
-      "predicted": 2008.478,
-      "prob_down": 0.7142
+      "predicted": 2008.675,
+      "prob_down": 0.7619
     },
     {
       "date": "2024-01-24",
       "actual": 2165.2,
-      "predicted": 1998.766,
-      "prob_down": 0.7139
+      "predicted": 1999.037,
+      "prob_down": 0.7618
     },
     {
       "date": "2024-01-25",
       "actual": 2185.5,
-      "predicted": 2000.579,
-      "prob_down": 0.7136
+      "predicted": 2000.909,
+      "prob_down": 0.7616
     },
     {
       "date": "2024-01-26",
       "actual": 2188.6,
-      "predicted": 2000.13,
-      "prob_down": 0.7132
+      "predicted": 2000.504,
+      "prob_down": 0.7614
     },
     {
       "date": "2024-01-29",
       "actual": 2166.1,
-      "predicted": 2008.218,
-      "prob_down": 0.7128
+      "predicted": 2008.619,
+      "prob_down": 0.7612
     },
     {
       "date": "2024-01-30",
       "actual": 2180.8,
-      "predicted": 2014.323,
-      "prob_down": 0.7125
+      "predicted": 2014.735,
+      "prob_down": 0.7611
     },
     {
       "date": "2024-01-31",
       "actual": 2167.5,
-      "predicted": 2031.129,
-      "prob_down": 0.7123
+      "predicted": 2031.535,
+      "prob_down": 0.7611
     },
     {
       "date": "2024-02-01",
       "actual": 2161.5,
-      "predicted": 2053.655,
-      "prob_down": 0.7123
+      "predicted": 2054.041,
+      "prob_down": 0.7613
     },
     {
       "date": "2024-02-02",
       "actual": 2164.3,
-      "predicted": 2036.402,
-      "prob_down": 0.7123
+      "predicted": 2036.772,
+      "prob_down": 0.7616
     },
     {
       "date": "2024-02-05",
       "actual": 2159.7,
-      "predicted": 2025.7,
-      "prob_down": 0.7123
+      "predicted": 2026.06,
+      "prob_down": 0.7617
     },
     {
       "date": "2024-02-06",
       "actual": 2161.0,
-      "predicted": 2034.141,
-      "prob_down": 0.7122
+      "predicted": 2034.484,
+      "prob_down": 0.7618
     },
     {
       "date": "2024-02-07",
       "actual": 2184.7,
-      "predicted": 2034.45,
-      "prob_down": 0.7122
+      "predicted": 2034.774,
+      "prob_down": 0.762
     },
     {
       "date": "2024-02-08",
       "actual": 2160.0,
-      "predicted": 2030.699,
-      "prob_down": 0.7121
+      "predicted": 2031.003,
+      "prob_down": 0.762
     },
     {
       "date": "2024-02-09",
       "actual": 2176.4,
-      "predicted": 2021.604,
-      "prob_down": 0.712
+      "predicted": 2021.888,
+      "prob_down": 0.762
     },
     {
       "date": "2024-02-12",
       "actual": 2177.2,
-      "predicted": 2016.003,
-      "prob_down": 0.7117
+      "predicted": 2016.261,
+      "prob_down": 0.7619
     },
     {
       "date": "2024-02-13",
       "actual": 2190.6,
-      "predicted": 1990.51,
-      "prob_down": 0.7112
+      "predicted": 1990.761,
+      "prob_down": 0.7614
     },
     {
       "date": "2024-02-14",
       "actual": 2217.4,
-      "predicted": 1987.76,
-      "prob_down": 0.7104
+      "predicted": 1987.994,
+      "prob_down": 0.7608
     },
     {
       "date": "2024-02-15",
       "actual": 2257.1,
-      "predicted": 1998.421,
-      "prob_down": 0.7096
+      "predicted": 1998.611,
+      "prob_down": 0.7601
     },
     {
       "date": "2024-02-16",
       "actual": 2281.8,
-      "predicted": 2007.708,
-      "prob_down": 0.7087
+      "predicted": 2007.841,
+      "prob_down": 0.7593
     },
     {
       "date": "2024-02-20",
       "actual": 2315.0,
-      "predicted": 2023.45,
-      "prob_down": 0.7079
+      "predicted": 2023.51,
+      "prob_down": 0.7586
     },
     {
       "date": "2024-02-21",
       "actual": 2308.5,
-      "predicted": 2018.168,
-      "prob_down": 0.7069
+      "predicted": 2018.155,
+      "prob_down": 0.7577
     },
     {
       "date": "2024-02-22",
       "actual": 2345.4,
-      "predicted": 2014.774,
-      "prob_down": 0.706
+      "predicted": 2014.672,
+      "prob_down": 0.7569
     },
     {
       "date": "2024-02-23",
       "actual": 2351.0,
-      "predicted": 2033.498,
-      "prob_down": 0.7052
+      "predicted": 2033.29,
+      "prob_down": 0.7563
     },
     {
       "date": "2024-02-26",
       "actual": 2362.4,
-      "predicted": 2023.248,
-      "prob_down": 0.7044
+      "predicted": 2022.932,
+      "prob_down": 0.7557
     },
     {
       "date": "2024-02-27",
       "actual": 2348.4,
-      "predicted": 2028.565,
-      "prob_down": 0.7038
+      "predicted": 2028.133,
+      "prob_down": 0.7552
     },
     {
       "date": "2024-02-28",
       "actual": 2372.7,
-      "predicted": 2027.323,
-      "prob_down": 0.7033
+      "predicted": 2026.781,
+      "prob_down": 0.7547
     },
     {
       "date": "2024-02-29",
       "actual": 2374.1,
-      "predicted": 2039.367,
-      "prob_down": 0.7028
+      "predicted": 2038.709,
+      "prob_down": 0.7544
     },
     {
       "date": "2024-03-01",
       "actual": 2383.0,
-      "predicted": 2080.145,
-      "prob_down": 0.7026
+      "predicted": 2079.355,
+      "prob_down": 0.7544
     },
     {
       "date": "2024-03-04",
       "actual": 2407.8,
-      "predicted": 2110.548,
-      "prob_down": 0.7027
+      "predicted": 2109.635,
+      "prob_down": 0.7546
     },
     {
       "date": "2024-03-05",
       "actual": 2388.4,
-      "predicted": 2126.012,
-      "prob_down": 0.7031
+      "predicted": 2125.0,
+      "prob_down": 0.7552
     },
     {
       "date": "2024-03-06",
       "actual": 2398.0,
-      "predicted": 2142.107,
-      "prob_down": 0.7036
+      "predicted": 2141.012,
+      "prob_down": 0.756
     },
     {
       "date": "2024-03-07",
       "actual": 2413.8,
-      "predicted": 2148.906,
-      "prob_down": 0.7045
+      "predicted": 2147.75,
+      "prob_down": 0.7572
     },
     {
       "date": "2024-03-08",
       "actual": 2346.4,
-      "predicted": 2168.843,
-      "prob_down": 0.7055
+      "predicted": 2167.638,
+      "prob_down": 0.7586
     },
     {
       "date": "2024-03-11",
       "actual": 2342.1,
-      "predicted": 2171.666,
-      "prob_down": 0.7067
+      "predicted": 2170.449,
+      "prob_down": 0.7602
     },
     {
       "date": "2024-03-12",
       "actual": 2338.4,
-      "predicted": 2149.073,
-      "prob_down": 0.708
+      "predicted": 2147.883,
+      "prob_down": 0.7617
     },
     {
       "date": "2024-03-13",
       "actual": 2342.5,
-      "predicted": 2163.371,
-      "prob_down": 0.7093
+      "predicted": 2162.191,
+      "prob_down": 0.7633
     },
     {
       "date": "2024-03-14",
       "actual": 2347.2,
-      "predicted": 2149.903,
-      "prob_down": 0.7104
+      "predicted": 2148.76,
+      "prob_down": 0.7646
     },
     {
       "date": "2024-03-15",
       "actual": 2357.7,
-      "predicted": 2143.698,
-      "prob_down": 0.7115
+      "predicted": 2142.606,
+      "prob_down": 0.7658
     },
     {
       "date": "2024-03-18",
       "actual": 2302.9,
-      "predicted": 2146.245,
-      "prob_down": 0.7124
+      "predicted": 2145.211,
+      "prob_down": 0.7669
     },
     {
       "date": "2024-03-19",
       "actual": 2311.0,
-      "predicted": 2141.481,
-      "prob_down": 0.7132
+      "predicted": 2140.524,
+      "prob_down": 0.7678
     },
     {
       "date": "2024-03-20",
       "actual": 2309.6,
-      "predicted": 2142.582,
-      "prob_down": 0.714
+      "predicted": 2141.699,
+      "prob_down": 0.7686
     },
     {
       "date": "2024-03-21",
       "actual": 2308.6,
-      "predicted": 2165.893,
-      "prob_down": 0.7148
+      "predicted": 2165.076,
+      "prob_down": 0.7695
     },
     {
       "date": "2024-03-22",
       "actual": 2331.2,
-      "predicted": 2141.244,
-      "prob_down": 0.7155
+      "predicted": 2140.531,
+      "prob_down": 0.7703
     },
     {
       "date": "2024-03-25",
       "actual": 2324.2,
-      "predicted": 2157.342,
-      "prob_down": 0.7162
+      "predicted": 2156.711,
+      "prob_down": 0.7711
     },
     {
       "date": "2024-03-26",
       "actual": 2322.3,
-      "predicted": 2157.982,
-      "prob_down": 0.7169
+      "predicted": 2157.442,
+      "prob_down": 0.7718
     },
     {
       "date": "2024-03-27",
       "actual": 2340.3,
-      "predicted": 2171.103,
-      "prob_down": 0.7177
+      "predicted": 2170.651,
+      "prob_down": 0.7725
     },
     {
       "date": "2024-03-28",
       "actual": 2375.0,
-      "predicted": 2197.483,
-      "prob_down": 0.7184
+      "predicted": 2197.115,
+      "prob_down": 0.7733
     },
     {
       "date": "2024-04-01",
       "actual": 2343.0,
-      "predicted": 2236.615,
-      "prob_down": 0.7193
+      "predicted": 2236.33,
+      "prob_down": 0.7741
     },
     {
       "date": "2024-04-02",
       "actual": 2359.9,
-      "predicted": 2260.858,
-      "prob_down": 0.7201
+      "predicted": 2260.664,
+      "prob_down": 0.7749
     },
     {
       "date": "2024-04-03",
       "actual": 2394.9,
-      "predicted": 2293.487,
-      "prob_down": 0.721
+      "predicted": 2293.382,
+      "prob_down": 0.7757
     },
     {
       "date": "2024-04-04",
       "actual": 2385.5,
-      "predicted": 2286.78,
-      "prob_down": 0.7219
+      "predicted": 2286.781,
+      "prob_down": 0.7766
     },
     {
       "date": "2024-04-05",
       "actual": 2417.4,
-      "predicted": 2323.031,
-      "prob_down": 0.7228
+      "predicted": 2323.148,
+      "prob_down": 0.7775
     },
     {
       "date": "2024-04-08",
       "actual": 2438.5,
-      "predicted": 2328.267,
-      "prob_down": 0.7237
+      "predicted": 2328.506,
+      "prob_down": 0.7783
     },
     {
       "date": "2024-04-09",
       "actual": 2425.9,
-      "predicted": 2339.24,
-      "prob_down": 0.7247
+      "predicted": 2339.601,
+      "prob_down": 0.7793
     },
     {
       "date": "2024-04-10",
       "actual": 2392.9,
-      "predicted": 2325.088,
-      "prob_down": 0.7256
+      "predicted": 2325.591,
+      "prob_down": 0.78
     },
     {
       "date": "2024-04-11",
       "actual": 2337.2,
-      "predicted": 2348.861,
-      "prob_down": 0.7264
+      "predicted": 2349.514,
+      "prob_down": 0.7806
     },
     {
       "date": "2024-04-12",
       "actual": 2334.5,
-      "predicted": 2349.995,
-      "prob_down": 0.7272
+      "predicted": 2350.813,
+      "prob_down": 0.7811
     },
     {
       "date": "2024-04-15",
       "actual": 2356.5,
-      "predicted": 2358.584,
-      "prob_down": 0.7277
+      "predicted": 2359.577,
+      "prob_down": 0.7813
     },
     {
       "date": "2024-04-16",
       "actual": 2341.2,
-      "predicted": 2382.929,
-      "prob_down": 0.728
+      "predicted": 2384.105,
+      "prob_down": 0.7814
     },
     {
       "date": "2024-04-17",
       "actual": 2342.9,
-      "predicted": 2363.577,
-      "prob_down": 0.7282
+      "predicted": 2364.914,
+      "prob_down": 0.7813
     },
     {
       "date": "2024-04-18",
       "actual": 2322.9,
-      "predicted": 2372.95,
-      "prob_down": 0.7284
+      "predicted": 2374.452,
+      "prob_down": 0.7812
     },
     {
       "date": "2024-04-19",
       "actual": 2369.3,
-      "predicted": 2388.475,
-      "prob_down": 0.7285
+      "predicted": 2390.132,
+      "prob_down": 0.7809
     },
     {
       "date": "2024-04-22",
       "actual": 2347.4,
-      "predicted": 2321.733,
-      "prob_down": 0.7284
+      "predicted": 2323.498,
+      "prob_down": 0.7805
     },
     {
       "date": "2024-04-23",
       "actual": 2375.5,
-      "predicted": 2317.46,
-      "prob_down": 0.7283
+      "predicted": 2319.34,
+      "prob_down": 0.78
     },
     {
       "date": "2024-04-24",
       "actual": 2390.9,
-      "predicted": 2313.811,
-      "prob_down": 0.7282
+      "predicted": 2315.78,
+      "prob_down": 0.7795
     },
     {
       "date": "2024-04-25",
       "actual": 2325.0,
-      "predicted": 2317.899,
-      "prob_down": 0.7279
+      "predicted": 2319.937,
+      "prob_down": 0.7789
     },
     {
       "date": "2024-04-26",
       "actual": 2327.0,
-      "predicted": 2322.596,
-      "prob_down": 0.7277
+      "predicted": 2324.686,
+      "prob_down": 0.7783
     },
     {
       "date": "2024-04-29",
       "actual": 2326.6,
-      "predicted": 2333.035,
-      "prob_down": 0.7276
+      "predicted": 2335.16,
+      "prob_down": 0.7778
     },
     {
       "date": "2024-04-30",
       "actual": 2354.8,
-      "predicted": 2278.896,
-      "prob_down": 0.7273
+      "predicted": 2281.017,
+      "prob_down": 0.777
     },
     {
       "date": "2024-05-01",
       "actual": 2318.0,
-      "predicted": 2287.009,
-      "prob_down": 0.7269
+      "predicted": 2289.167,
+      "prob_down": 0.7763
     },
     {
       "date": "2024-05-02",
       "actual": 2349.1,
-      "predicted": 2285.727,
-      "prob_down": 0.7266
+      "predicted": 2287.896,
+      "prob_down": 0.7757
     },
     {
       "date": "2024-05-03",
       "actual": 2329.0,
-      "predicted": 2284.831,
-      "prob_down": 0.7264
+      "predicted": 2286.993,
+      "prob_down": 0.7752
     },
     {
       "date": "2024-05-06",
       "actual": 2346.9,
-      "predicted": 2307.26,
-      "prob_down": 0.7263
+      "predicted": 2309.415,
+      "prob_down": 0.775
     },
     {
       "date": "2024-05-07",
       "actual": 2369.0,
-      "predicted": 2300.374,
-      "prob_down": 0.7264
+      "predicted": 2302.495,
+      "prob_down": 0.7749
     },
     {
       "date": "2024-05-08",
       "actual": 2331.2,
-      "predicted": 2298.515,
-      "prob_down": 0.7266
+      "predicted": 2300.608,
+      "prob_down": 0.7749
     },
     {
       "date": "2024-05-09",
       "actual": 2344.4,
-      "predicted": 2316.313,
-      "prob_down": 0.7269
+      "predicted": 2318.389,
+      "prob_down": 0.7752
     },
     {
       "date": "2024-05-10",
       "actual": 2330.8,
-      "predicted": 2350.594,
-      "prob_down": 0.7273
+      "predicted": 2352.657,
+      "prob_down": 0.7756
     },
     {
       "date": "2024-05-13",
       "actual": 2313.2,
-      "predicted": 2318.856,
-      "prob_down": 0.7278
+      "predicted": 2320.867,
+      "prob_down": 0.776
     },
     {
       "date": "2024-05-14",
       "actual": 2336.6,
-      "predicted": 2335.485,
-      "prob_down": 0.7283
+      "predicted": 2337.492,
+      "prob_down": 0.7766
     },
     {
       "date": "2024-05-15",
       "actual": 2339.6,
-      "predicted": 2369.976,
-      "prob_down": 0.7291
+      "predicted": 2371.977,
+      "prob_down": 0.7774
     },
     {
       "date": "2024-05-16",
       "actual": 2338.9,
-      "predicted": 2360.498,
-      "prob_down": 0.7299
+      "predicted": 2362.47,
+      "prob_down": 0.7785
     },
     {
       "date": "2024-05-17",
       "actual": 2333.4,
-      "predicted": 2391.837,
-      "prob_down": 0.731
+      "predicted": 2393.811,
+      "prob_down": 0.7797
     },
     {
       "date": "2024-05-20",
       "actual": 2369.4,
-      "predicted": 2412.447,
-      "prob_down": 0.7321
+      "predicted": 2414.423,
+      "prob_down": 0.781
     },
     {
       "date": "2024-05-21",
       "actual": 2397.7,
-      "predicted": 2399.701,
-      "prob_down": 0.7333
+      "predicted": 2401.678,
+      "prob_down": 0.7823
     },
     {
       "date": "2024-05-22",
       "actual": 2363.5,
-      "predicted": 2366.793,
-      "prob_down": 0.7344
+      "predicted": 2368.791,
+      "prob_down": 0.7836
     },
     {
       "date": "2024-05-23",
       "actual": 2367.9,
-      "predicted": 2311.49,
-      "prob_down": 0.7353
+      "predicted": 2313.525,
+      "prob_down": 0.7846
     },
     {
       "date": "2024-05-24",
       "actual": 2379.7,
-      "predicted": 2308.637,
-      "prob_down": 0.736
+      "predicted": 2310.753,
+      "prob_down": 0.7855
     },
     {
       "date": "2024-05-28",
       "actual": 2421.9,
-      "predicted": 2330.227,
-      "prob_down": 0.7366
+      "predicted": 2332.43,
+      "prob_down": 0.7862
     },
     {
       "date": "2024-05-29",
       "actual": 2420.7,
-      "predicted": 2314.973,
-      "prob_down": 0.737
+      "predicted": 2317.245,
+      "prob_down": 0.7867
     },
     {
       "date": "2024-05-30",
       "actual": 2428.9,
-      "predicted": 2316.562,
-      "prob_down": 0.7371
+      "predicted": 2318.916,
+      "prob_down": 0.7871
     },
     {
       "date": "2024-05-31",
       "actual": 2467.8,
-      "predicted": 2296.731,
-      "prob_down": 0.7372
+      "predicted": 2299.147,
+      "prob_down": 0.7873
     },
     {
       "date": "2024-06-03",
       "actual": 2459.9,
-      "predicted": 2342.54,
-      "prob_down": 0.7374
+      "predicted": 2345.048,
+      "prob_down": 0.7877
     },
     {
       "date": "2024-06-04",
       "actual": 2456.4,
-      "predicted": 2320.824,
-      "prob_down": 0.7376
+      "predicted": 2323.355,
+      "prob_down": 0.7882
     },
     {
       "date": "2024-06-05",
       "actual": 2399.1,
-      "predicted": 2348.512,
-      "prob_down": 0.738
+      "predicted": 2351.104,
+      "prob_down": 0.7888
     },
     {
       "date": "2024-06-06",
       "actual": 2394.7,
-      "predicted": 2363.609,
-      "prob_down": 0.7385
+      "predicted": 2366.238,
+      "prob_down": 0.7896
     },
     {
       "date": "2024-06-07",
       "actual": 2407.3,
-      "predicted": 2298.383,
-      "prob_down": 0.7389
+      "predicted": 2300.971,
+      "prob_down": 0.7901
     },
     {
       "date": "2024-06-10",
       "actual": 2415.7,
-      "predicted": 2300.301,
-      "prob_down": 0.7392
+      "predicted": 2302.914,
+      "prob_down": 0.7906
     },
     {
       "date": "2024-06-11",
       "actual": 2353.5,
-      "predicted": 2299.865,
-      "prob_down": 0.7395
+      "predicted": 2302.505,
+      "prob_down": 0.791
     },
     {
       "date": "2024-06-12",
       "actual": 2381.0,
-      "predicted": 2327.678,
-      "prob_down": 0.7398
+      "predicted": 2330.369,
+      "prob_down": 0.7915
     },
     {
       "date": "2024-06-13",
       "actual": 2377.8,
-      "predicted": 2291.269,
-      "prob_down": 0.7401
+      "predicted": 2293.945,
+      "prob_down": 0.792
     },
     {
       "date": "2024-06-14",
       "actual": 2405.0,
-      "predicted": 2321.957,
-      "prob_down": 0.7405
+      "predicted": 2324.69,
+      "prob_down": 0.7925
     },
     {
       "date": "2024-06-17",
       "actual": 2426.5,
-      "predicted": 2302.039,
-      "prob_down": 0.7408
+      "predicted": 2304.773,
+      "prob_down": 0.7931
     },
     {
       "date": "2024-06-18",
       "actual": 2480.8,
-      "predicted": 2319.665,
-      "prob_down": 0.7411
+      "predicted": 2322.436,
+      "prob_down": 0.7936
     },
     {
       "date": "2024-06-20",
       "actual": 2469.8,
-      "predicted": 2341.423,
-      "prob_down": 0.7415
+      "predicted": 2344.235,
+      "prob_down": 0.7943
     },
     {
       "date": "2024-06-21",
       "actual": 2444.4,
-      "predicted": 2304.006,
-      "prob_down": 0.7418
+      "predicted": 2306.804,
+      "prob_down": 0.7948
     },
     {
       "date": "2024-06-24",
       "actual": 2431.6,
-      "predicted": 2316.993,
-      "prob_down": 0.7421
+      "predicted": 2319.825,
+      "prob_down": 0.7952
     },
     {
       "date": "2024-06-25",
       "actual": 2432.4,
-      "predicted": 2303.504,
-      "prob_down": 0.7424
+      "predicted": 2306.345,
+      "prob_down": 0.7957
     },
     {
       "date": "2024-06-26",
       "actual": 2463.3,
-      "predicted": 2286.084,
-      "prob_down": 0.7425
+      "predicted": 2288.935,
+      "prob_down": 0.796
     },
     {
       "date": "2024-06-27",
       "actual": 2473.4,
-      "predicted": 2309.176,
-      "prob_down": 0.7426
+      "predicted": 2312.079,
+      "prob_down": 0.7962
     },
     {
       "date": "2024-06-28",
       "actual": 2504.0,
-      "predicted": 2312.112,
-      "prob_down": 0.7427
+      "predicted": 2315.039,
+      "prob_down": 0.7964
     },
     {
       "date": "2024-07-01",
       "actual": 2507.8,
-      "predicted": 2311.396,
-      "prob_down": 0.7427
+      "predicted": 2314.345,
+      "prob_down": 0.7964
     },
     {
       "date": "2024-07-02",
       "actual": 2479.7,
-      "predicted": 2305.953,
-      "prob_down": 0.7426
+      "predicted": 2308.914,
+      "prob_down": 0.7964
     },
     {
       "date": "2024-07-03",
       "actual": 2492.4,
-      "predicted": 2341.5,
-      "prob_down": 0.7426
+      "predicted": 2344.513,
+      "prob_down": 0.7965
     },
     {
       "date": "2024-07-05",
       "actual": 2537.8,
-      "predicted": 2369.403,
-      "prob_down": 0.7428
+      "predicted": 2372.448,
+      "prob_down": 0.7968
     },
     {
       "date": "2024-07-08",
       "actual": 2541.3,
-      "predicted": 2335.553,
-      "prob_down": 0.7429
+      "predicted": 2338.56,
+      "prob_down": 0.7972
     },
     {
       "date": "2024-07-09",
       "actual": 2550.6,
-      "predicted": 2339.842,
-      "prob_down": 0.7432
+      "predicted": 2342.852,
+      "prob_down": 0.7975
     },
     {
       "date": "2024-07-10",
       "actual": 2547.5,
-      "predicted": 2351.425,
-      "prob_down": 0.7435
+      "predicted": 2354.444,
+      "prob_down": 0.798
     },
     {
       "date": "2024-07-11",
       "actual": 2516.7,
-      "predicted": 2393.002,
-      "prob_down": 0.7439
+      "predicted": 2396.053,
+      "prob_down": 0.7987
     },
     {
       "date": "2024-07-12",
       "actual": 2546.3,
-      "predicted": 2391.667,
-      "prob_down": 0.7445
+      "predicted": 2394.697,
+      "prob_down": 0.7995
     },
     {
       "date": "2024-07-15",
       "actual": 2555.2,
-      "predicted": 2399.597,
-      "prob_down": 0.7452
+      "predicted": 2402.612,
+      "prob_down": 0.8004
     },
     {
       "date": "2024-07-16",
       "actual": 2552.9,
-      "predicted": 2437.804,
-      "prob_down": 0.746
+      "predicted": 2440.847,
+      "prob_down": 0.8015
     },
     {
       "date": "2024-07-17",
       "actual": 2537.8,
-      "predicted": 2429.778,
-      "prob_down": 0.7469
+      "predicted": 2432.787,
+      "prob_down": 0.8027
     },
     {
       "date": "2024-07-18",
       "actual": 2560.3,
-      "predicted": 2426.107,
-      "prob_down": 0.7478
+      "predicted": 2429.098,
+      "prob_down": 0.8038
     },
     {
       "date": "2024-07-19",
       "actual": 2527.6,
-      "predicted": 2369.365,
-      "prob_down": 0.7484
+      "predicted": 2372.298,
+      "prob_down": 0.8046
     },
     {
       "date": "2024-07-22",
       "actual": 2523.0,
-      "predicted": 2364.887,
-      "prob_down": 0.749
+      "predicted": 2367.827,
+      "prob_down": 0.8054
     },
     {
       "date": "2024-07-23",
       "actual": 2526.0,
-      "predicted": 2377.212,
-      "prob_down": 0.7495
+      "predicted": 2380.181,
+      "prob_down": 0.806
     },
     {
       "date": "2024-07-24",
       "actual": 2543.1,
-      "predicted": 2385.427,
-      "prob_down": 0.7499
+      "predicted": 2388.41,
+      "prob_down": 0.8066
     },
     {
       "date": "2024-07-25",
       "actual": 2524.6,
-      "predicted": 2323.997,
-      "prob_down": 0.75
+      "predicted": 2326.94,
+      "prob_down": 0.8069
     },
     {
       "date": "2024-07-26",
       "actual": 2532.7,
-      "predicted": 2351.129,
-      "prob_down": 0.7501
+      "predicted": 2354.146,
+      "prob_down": 0.8072
     },
     {
       "date": "2024-07-29",
       "actual": 2543.1,
-      "predicted": 2347.96,
-      "prob_down": 0.7501
+      "predicted": 2351.011,
+      "prob_down": 0.8074
     },
     {
       "date": "2024-07-30",
       "actual": 2542.4,
-      "predicted": 2374.798,
-      "prob_down": 0.7502
+      "predicted": 2377.906,
+      "prob_down": 0.8076
     },
     {
       "date": "2024-07-31",
       "actual": 2580.6,
-      "predicted": 2395.962,
-      "prob_down": 0.7503
+      "predicted": 2399.117,
+      "prob_down": 0.808
     },
     {
       "date": "2024-08-01",
       "actual": 2610.7,
-      "predicted": 2449.469,
-      "prob_down": 0.7507
+      "predicted": 2452.683,
+      "prob_down": 0.8086
     },
     {
       "date": "2024-08-02",
       "actual": 2608.9,
-      "predicted": 2438.506,
-      "prob_down": 0.7511
+      "predicted": 2441.659,
+      "prob_down": 0.8093
     },
     {
       "date": "2024-08-05",
       "actual": 2592.4,
-      "predicted": 2413.424,
-      "prob_down": 0.7514
+      "predicted": 2416.435,
+      "prob_down": 0.8099
     },
     {
       "date": "2024-08-06",
       "actual": 2598.6,
-      "predicted": 2400.706,
-      "prob_down": 0.7514
+      "predicted": 2403.727,
+      "prob_down": 0.8105
     },
     {
       "date": "2024-08-07",
       "actual": 2614.6,
-      "predicted": 2401.427,
-      "prob_down": 0.7513
+      "predicted": 2404.451,
+      "prob_down": 0.8109
     },
     {
       "date": "2024-08-08",
       "actual": 2646.2,
-      "predicted": 2431.801,
-      "prob_down": 0.7513
+      "predicted": 2434.877,
+      "prob_down": 0.8114
     },
     {
       "date": "2024-08-09",
       "actual": 2652.5,
-      "predicted": 2441.606,
-      "prob_down": 0.7515
+      "predicted": 2444.701,
+      "prob_down": 0.812
     },
     {
       "date": "2024-08-12",
       "actual": 2677.0,
-      "predicted": 2471.615,
-      "prob_down": 0.7519
+      "predicted": 2474.722,
+      "prob_down": 0.8127
     },
     {
       "date": "2024-08-13",
       "actual": 2684.7,
-      "predicted": 2475.12,
-      "prob_down": 0.7526
+      "predicted": 2478.202,
+      "prob_down": 0.8135
     },
     {
       "date": "2024-08-14",
       "actual": 2694.9,
-      "predicted": 2447.144,
-      "prob_down": 0.7534
+      "predicted": 2450.161,
+      "prob_down": 0.8144
     },
     {
       "date": "2024-08-15",
       "actual": 2668.1,
-      "predicted": 2459.41,
-      "prob_down": 0.7544
+      "predicted": 2462.41,
+      "prob_down": 0.8153
     },
     {
       "date": "2024-08-16",
       "actual": 2659.4,
-      "predicted": 2503.893,
-      "prob_down": 0.7557
+      "predicted": 2506.898,
+      "prob_down": 0.8164
     },
     {
       "date": "2024-08-19",
       "actual": 2690.3,
-      "predicted": 2507.012,
-      "prob_down": 0.757
+      "predicted": 2509.963,
+      "prob_down": 0.8176
     },
     {
       "date": "2024-08-20",
       "actual": 2669.7,
-      "predicted": 2515.85,
-      "prob_down": 0.7584
+      "predicted": 2518.736,
+      "prob_down": 0.8189
     },
     {
       "date": "2024-08-21",
       "actual": 2679.2,
-      "predicted": 2512.38,
-      "prob_down": 0.7598
+      "predicted": 2515.265,
+      "prob_down": 0.8202
     },
     {
       "date": "2024-08-22",
       "actual": 2667.8,
-      "predicted": 2481.575,
-      "prob_down": 0.761
+      "predicted": 2484.521,
+      "prob_down": 0.8215
     },
     {
       "date": "2024-08-23",
       "actual": 2666.0,
-      "predicted": 2510.339,
-      "prob_down": 0.7621
+      "predicted": 2513.381,
+      "prob_down": 0.8228
     },
     {
       "date": "2024-08-26",
       "actual": 2635.4,
-      "predicted": 2518.722,
-      "prob_down": 0.7631
+      "predicted": 2521.814,
+      "prob_down": 0.824
     },
     {
       "date": "2024-08-27",
       "actual": 2626.0,
-      "predicted": 2516.074,
-      "prob_down": 0.7641
+      "predicted": 2519.209,
+      "prob_down": 0.8252
     },
     {
       "date": "2024-08-28",
       "actual": 2639.3,
-      "predicted": 2500.875,
-      "prob_down": 0.7651
+      "predicted": 2504.031,
+      "prob_down": 0.8264
     },
     {
       "date": "2024-08-29",
       "actual": 2676.3,
-      "predicted": 2522.725,
-      "prob_down": 0.766
+      "predicted": 2525.977,
+      "prob_down": 0.8274
     },
     {
       "date": "2024-08-30",
       "actual": 2665.6,
-      "predicted": 2490.234,
-      "prob_down": 0.7668
+      "predicted": 2493.532,
+      "prob_down": 0.8283
     },
     {
       "date": "2024-09-03",
       "actual": 2678.9,
-      "predicted": 2485.551,
-      "prob_down": 0.7675
+      "predicted": 2488.867,
+      "prob_down": 0.829
     },
     {
       "date": "2024-09-04",
       "actual": 2691.3,
-      "predicted": 2488.402,
-      "prob_down": 0.7681
+      "predicted": 2491.739,
+      "prob_down": 0.8297
     },
     {
       "date": "2024-09-05",
       "actual": 2707.5,
-      "predicted": 2505.129,
-      "prob_down": 0.7686
+      "predicted": 2508.519,
+      "prob_down": 0.8304
     },
     {
       "date": "2024-09-06",
       "actual": 2730.0,
-      "predicted": 2486.854,
-      "prob_down": 0.7691
+      "predicted": 2490.22,
+      "prob_down": 0.831
     },
     {
       "date": "2024-09-09",
       "actual": 2738.9,
-      "predicted": 2494.749,
-      "prob_down": 0.7695
+      "predicted": 2498.167,
+      "prob_down": 0.8315
     },
     {
       "date": "2024-09-10",
       "actual": 2759.8,
-      "predicted": 2504.884,
-      "prob_down": 0.7699
+      "predicted": 2508.367,
+      "prob_down": 0.832
     },
     {
       "date": "2024-09-11",
       "actual": 2729.4,
-      "predicted": 2504.05,
-      "prob_down": 0.7703
+      "predicted": 2507.607,
+      "prob_down": 0.8325
     },
     {
       "date": "2024-09-12",
       "actual": 2748.9,
-      "predicted": 2541.458,
-      "prob_down": 0.7707
+      "predicted": 2545.146,
+      "prob_down": 0.8331
     },
     {
       "date": "2024-09-13",
       "actual": 2754.6,
-      "predicted": 2570.814,
-      "prob_down": 0.7711
+      "predicted": 2574.633,
+      "prob_down": 0.8337
     },
     {
       "date": "2024-09-16",
       "actual": 2755.9,
-      "predicted": 2568.74,
-      "prob_down": 0.7717
+      "predicted": 2572.636,
+      "prob_down": 0.8344
     },
     {
       "date": "2024-09-17",
       "actual": 2781.1,
-      "predicted": 2552.217,
-      "prob_down": 0.7722
+      "predicted": 2556.161,
+      "prob_down": 0.835
     },
     {
       "date": "2024-09-18",
       "actual": 2800.8,
-      "predicted": 2558.064,
-      "prob_down": 0.7727
+      "predicted": 2562.067,
+      "prob_down": 0.8356
     },
     {
       "date": "2024-09-19",
       "actual": 2749.3,
-      "predicted": 2573.531,
-      "prob_down": 0.7732
+      "predicted": 2577.619,
+      "prob_down": 0.8362
     },
     {
       "date": "2024-09-20",
       "actual": 2749.2,
-      "predicted": 2604.321,
-      "prob_down": 0.7737
+      "predicted": 2608.523,
+      "prob_down": 0.8369
     },
     {
       "date": "2024-09-23",
       "actual": 2746.2,
-      "predicted": 2610.201,
-      "prob_down": 0.7742
+      "predicted": 2614.494,
+      "prob_down": 0.8375
     },
     {
       "date": "2024-09-24",
       "actual": 2749.7,
-      "predicted": 2633.959,
-      "prob_down": 0.7748
+      "predicted": 2638.372,
+      "prob_down": 0.8381
     },
     {
       "date": "2024-09-25",
       "actual": 2676.3,
-      "predicted": 2641.188,
-      "prob_down": 0.7754
+      "predicted": 2645.706,
+      "prob_down": 0.8388
     },
     {
       "date": "2024-09-26",
       "actual": 2705.8,
-      "predicted": 2650.876,
-      "prob_down": 0.776
+      "predicted": 2655.501,
+      "prob_down": 0.8394
     },
     {
       "date": "2024-09-27",
       "actual": 2694.8,
-      "predicted": 2624.241,
-      "prob_down": 0.7765
+      "predicted": 2628.883,
+      "prob_down": 0.84
     },
     {
       "date": "2024-09-30",
       "actual": 2617.7,
-      "predicted": 2615.464,
-      "prob_down": 0.777
+      "predicted": 2620.146,
+      "prob_down": 0.8405
     },
     {
       "date": "2024-10-01",
       "actual": 2606.3,
-      "predicted": 2645.673,
-      "prob_down": 0.7775
+      "predicted": 2650.436,
+      "prob_down": 0.841
     },
     {
       "date": "2024-10-02",
       "actual": 2586.5,
-      "predicted": 2625.288,
-      "prob_down": 0.7779
+      "predicted": 2630.063,
+      "prob_down": 0.8414
     },
     {
       "date": "2024-10-03",
       "actual": 2572.9,
-      "predicted": 2634.557,
-      "prob_down": 0.7782
+      "predicted": 2639.369,
+      "prob_down": 0.8417
     },
     {
       "date": "2024-10-04",
       "actual": 2570.1,
-      "predicted": 2623.312,
-      "prob_down": 0.7785
+      "predicted": 2628.143,
+      "prob_down": 0.8418
     },
     {
       "date": "2024-10-07",
       "actual": 2614.6,
-      "predicted": 2621.602,
-      "prob_down": 0.7786
+      "predicted": 2626.409,
+      "prob_down": 0.8419
     },
     {
       "date": "2024-10-08",
       "actual": 2631.0,
-      "predicted": 2591.628,
-      "prob_down": 0.7786
+      "predicted": 2596.372,
+      "prob_down": 0.8418
     },
     {
       "date": "2024-10-09",
       "actual": 2651.7,
-      "predicted": 2582.543,
-      "prob_down": 0.7785
+      "predicted": 2587.257,
+      "prob_down": 0.8416
     },
     {
       "date": "2024-10-10",
       "actual": 2674.9,
-      "predicted": 2595.794,
-      "prob_down": 0.7783
+      "predicted": 2600.514,
+      "prob_down": 0.8413
     },
     {
       "date": "2024-10-11",
       "actual": 2712.2,
-      "predicted": 2632.312,
-      "prob_down": 0.7781
+      "predicted": 2637.085,
+      "prob_down": 0.8411
     },
     {
       "date": "2024-10-14",
       "actual": 2618.5,
-      "predicted": 2621.9,
-      "prob_down": 0.7778
+      "predicted": 2626.672,
+      "prob_down": 0.8408
     },
     {
       "date": "2024-10-15",
       "actual": 2621.3,
-      "predicted": 2635.087,
-      "prob_down": 0.7776
+      "predicted": 2639.889,
+      "prob_down": 0.8406
     },
     {
       "date": "2024-10-16",
       "actual": 2639.9,
-      "predicted": 2647.347,
-      "prob_down": 0.7775
+      "predicted": 2652.207,
+      "prob_down": 0.8403
     },
     {
       "date": "2024-10-17",
       "actual": 2657.0,
-      "predicted": 2663.307,
-      "prob_down": 0.7773
+      "predicted": 2668.246,
+      "prob_down": 0.8401
     },
     {
       "date": "2024-10-18",
       "actual": 2658.5,
-      "predicted": 2685.401,
-      "prob_down": 0.7772
+      "predicted": 2690.446,
+      "prob_down": 0.84
     },
     {
       "date": "2024-10-21",
       "actual": 2667.9,
-      "predicted": 2694.102,
-      "prob_down": 0.7771
+      "predicted": 2699.23,
+      "prob_down": 0.8398
     },
     {
       "date": "2024-10-22",
       "actual": 2676.2,
-      "predicted": 2714.578,
-      "prob_down": 0.7771
+      "predicted": 2719.821,
+      "prob_down": 0.8397
     },
     {
       "date": "2024-10-23",
       "actual": 2648.4,
-      "predicted": 2684.652,
-      "prob_down": 0.7771
+      "predicted": 2689.909,
+      "prob_down": 0.8395
     },
     {
       "date": "2024-10-24",
       "actual": 2659.6,
-      "predicted": 2703.805,
-      "prob_down": 0.7771
+      "predicted": 2709.154,
+      "prob_down": 0.8393
     },
     {
       "date": "2024-10-25",
       "actual": 2685.8,
-      "predicted": 2709.409,
-      "prob_down": 0.7771
+      "predicted": 2714.802,
+      "prob_down": 0.8391
     },
     {
       "date": "2024-10-28",
       "actual": 2718.4,
-      "predicted": 2710.692,
-      "prob_down": 0.777
+      "predicted": 2716.122,
+      "prob_down": 0.839
     },
     {
       "date": "2024-10-29",
       "actual": 2756.7,
-      "predicted": 2735.456,
-      "prob_down": 0.777
+      "predicted": 2740.967,
+      "prob_down": 0.8388
     },
     {
       "date": "2024-10-30",
       "actual": 2709.4,
-      "predicted": 2754.797,
-      "prob_down": 0.777
+      "predicted": 2760.36,
+      "prob_down": 0.8387
     },
     {
       "date": "2024-10-31",
       "actual": 2675.8,
-      "predicted": 2704.212,
-      "prob_down": 0.777
+      "predicted": 2709.654,
+      "prob_down": 0.8385
     },
     {
       "date": "2024-11-01",
       "actual": 2670.0,
-      "predicted": 2704.206,
-      "prob_down": 0.7769
+      "predicted": 2709.629,
+      "prob_down": 0.8382
     },
     {
       "date": "2024-11-04",
       "actual": 2662.0,
-      "predicted": 2701.366,
-      "prob_down": 0.7768
+      "predicted": 2706.752,
+      "prob_down": 0.838
     },
     {
       "date": "2024-11-05",
       "actual": 2653.3,
-      "predicted": 2704.89,
-      "prob_down": 0.7767
+      "predicted": 2710.253,
+      "prob_down": 0.8378
     },
     {
       "date": "2024-11-06",
       "actual": 2608.1,
-      "predicted": 2632.788,
-      "prob_down": 0.7764
+      "predicted": 2638.058,
+      "prob_down": 0.8374
     },
     {
       "date": "2024-11-07",
       "actual": 2645.1,
-      "predicted": 2661.862,
-      "prob_down": 0.7762
+      "predicted": 2667.231,
+      "prob_down": 0.8371
     },
     {
       "date": "2024-11-08",
       "actual": 2628.2,
-      "predicted": 2651.085,
-      "prob_down": 0.776
+      "predicted": 2656.493,
+      "prob_down": 0.8368
     },
     {
       "date": "2024-11-11",
       "actual": 2635.5,
-      "predicted": 2575.362,
-      "prob_down": 0.7757
+      "predicted": 2580.689,
+      "prob_down": 0.8364
     },
     {
       "date": "2024-11-12",
       "actual": 2653.9,
-      "predicted": 2564.324,
-      "prob_down": 0.7753
+      "predicted": 2569.687,
+      "prob_down": 0.8359
     },
     {
       "date": "2024-11-13",
       "actual": 2631.9,
-      "predicted": 2545.064,
-      "prob_down": 0.7749
+      "predicted": 2550.453,
+      "prob_down": 0.8353
     },
     {
       "date": "2024-11-14",
       "actual": 2618.1,
-      "predicted": 2531.95,
-      "prob_down": 0.7744
+      "predicted": 2537.368,
+      "prob_down": 0.8345
     },
     {
       "date": "2024-11-15",
       "actual": 2641.0,
-      "predicted": 2529.521,
-      "prob_down": 0.7739
+      "predicted": 2534.954,
+      "prob_down": 0.8338
     },
     {
       "date": "2024-11-18",
       "actual": 2669.0,
-      "predicted": 2573.604,
-      "prob_down": 0.7734
+      "predicted": 2579.139,
+      "prob_down": 0.833
     },
     {
       "date": "2024-11-19",
       "actual": 2654.7,
-      "predicted": 2590.001,
-      "prob_down": 0.7728
+      "predicted": 2595.568,
+      "prob_down": 0.8324
     },
     {
       "date": "2024-11-20",
       "actual": 2647.4,
-      "predicted": 2610.6,
-      "prob_down": 0.7724
+      "predicted": 2616.209,
+      "prob_down": 0.8317
     },
     {
       "date": "2024-11-21",
       "actual": 2665.4,
-      "predicted": 2633.591,
-      "prob_down": 0.7719
+      "predicted": 2639.279,
+      "prob_down": 0.8312
     },
     {
       "date": "2024-11-22",
       "actual": 2672.4,
-      "predicted": 2670.383,
-      "prob_down": 0.7716
+      "predicted": 2676.209,
+      "prob_down": 0.8307
     },
     {
       "date": "2024-11-25",
       "actual": 2715.0,
-      "predicted": 2578.24,
-      "prob_down": 0.7712
+      "predicted": 2583.929,
+      "prob_down": 0.8302
     },
     {
       "date": "2024-11-26",
       "actual": 2678.6,
-      "predicted": 2581.095,
-      "prob_down": 0.7709
+      "predicted": 2586.834,
+      "prob_down": 0.8298
     },
     {
       "date": "2024-11-27",
       "actual": 2682.3,
-      "predicted": 2599.476,
-      "prob_down": 0.7706
+      "predicted": 2605.266,
+      "prob_down": 0.8295
     },
     {
       "date": "2024-11-29",
       "actual": 2717.8,
-      "predicted": 2616.329,
-      "prob_down": 0.7705
+      "predicted": 2622.146,
+      "prob_down": 0.8293
     },
     {
       "date": "2024-12-02",
       "actual": 2750.9,
-      "predicted": 2617.785,
-      "prob_down": 0.7704
+      "predicted": 2623.61,
+      "prob_down": 0.8293
     },
     {
       "date": "2024-12-03",
       "actual": 2748.7,
-      "predicted": 2626.974,
-      "prob_down": 0.7704
+      "predicted": 2632.837,
+      "prob_down": 0.8293
     },
     {
       "date": "2024-12-04",
       "actual": 2759.2,
-      "predicted": 2635.048,
-      "prob_down": 0.7705
+      "predicted": 2640.946,
+      "prob_down": 0.8294
     },
     {
       "date": "2024-12-05",
       "actual": 2770.9,
-      "predicted": 2607.594,
-      "prob_down": 0.7705
+      "predicted": 2613.434,
+      "prob_down": 0.8295
     },
     {
       "date": "2024-12-06",
       "actual": 2765.0,
-      "predicted": 2618.518,
-      "prob_down": 0.7706
+      "predicted": 2624.39,
+      "prob_down": 0.8298
     },
     {
       "date": "2024-12-09",
       "actual": 2778.9,
-      "predicted": 2644.199,
-      "prob_down": 0.7708
+      "predicted": 2650.121,
+      "prob_down": 0.83
     },
     {
       "date": "2024-12-10",
       "actual": 2738.4,
-      "predicted": 2676.144,
-      "prob_down": 0.771
+      "predicted": 2682.143,
+      "prob_down": 0.8303
     },
     {
       "date": "2024-12-11",
       "actual": 2767.5,
-      "predicted": 2713.638,
-      "prob_down": 0.7713
+      "predicted": 2719.75,
+      "prob_down": 0.8307
     },
     {
       "date": "2024-12-12",
       "actual": 2769.8,
-      "predicted": 2666.926,
-      "prob_down": 0.7716
+      "predicted": 2672.979,
+      "prob_down": 0.8309
     },
     {
       "date": "2024-12-13",
       "actual": 2823.0,
-      "predicted": 2633.777,
-      "prob_down": 0.7717
+      "predicted": 2639.789,
+      "prob_down": 0.831
     },
     {
       "date": "2024-12-16",
       "actual": 2812.5,
-      "predicted": 2628.057,
-      "prob_down": 0.7718
+      "predicted": 2634.055,
+      "prob_down": 0.831
     },
     {
       "date": "2024-12-17",
       "actual": 2857.1,
-      "predicted": 2620.24,
-      "prob_down": 0.7719
+      "predicted": 2626.195,
+      "prob_down": 0.831
     },
     {
       "date": "2024-12-18",
       "actual": 2875.8,
-      "predicted": 2611.975,
-      "prob_down": 0.7718
+      "predicted": 2617.743,
+      "prob_down": 0.8307
     },
     {
       "date": "2024-12-19",
       "actual": 2893.0,
-      "predicted": 2567.876,
-      "prob_down": 0.7715
+      "predicted": 2573.438,
+      "prob_down": 0.8302
     },
     {
       "date": "2024-12-20",
       "actual": 2876.7,
-      "predicted": 2604.618,
-      "prob_down": 0.771
+      "predicted": 2610.2,
+      "prob_down": 0.8296
     },
     {
       "date": "2024-12-23",
       "actual": 2887.6,
-      "predicted": 2588.228,
-      "prob_down": 0.7704
+      "predicted": 2593.785,
+      "prob_down": 0.8289
     },
     {
       "date": "2024-12-24",
       "actual": 2934.4,
-      "predicted": 2595.614,
-      "prob_down": 0.7698
+      "predicted": 2601.231,
+      "prob_down": 0.8282
     },
     {
       "date": "2024-12-26",
       "actual": 2932.6,
-      "predicted": 2613.899,
-      "prob_down": 0.7693
+      "predicted": 2619.589,
+      "prob_down": 0.8275
     },
     {
       "date": "2024-12-27",
       "actual": 2928.7,
-      "predicted": 2592.445,
-      "prob_down": 0.7687
+      "predicted": 2598.083,
+      "prob_down": 0.8268
     },
     {
       "date": "2024-12-30",
       "actual": 2945.4,
-      "predicted": 2579.101,
-      "prob_down": 0.7681
+      "predicted": 2584.688,
+      "prob_down": 0.8261
     },
     {
       "date": "2024-12-31",
       "actual": 2900.7,
-      "predicted": 2601.894,
-      "prob_down": 0.7676
+      "predicted": 2607.514,
+      "prob_down": 0.8254
     },
     {
       "date": "2025-01-02",
       "actual": 2949.0,
-      "predicted": 2629.692,
-      "prob_down": 0.767
+      "predicted": 2635.368,
+      "prob_down": 0.8247
     },
     {
       "date": "2025-01-03",
       "actual": 2936.1,
-      "predicted": 2615.787,
-      "prob_down": 0.7665
+      "predicted": 2621.448,
+      "prob_down": 0.824
     },
     {
       "date": "2025-01-06",
       "actual": 2956.1,
-      "predicted": 2608.764,
-      "prob_down": 0.7659
+      "predicted": 2614.398,
+      "prob_down": 0.8233
     },
     {
       "date": "2025-01-07",
       "actual": 2953.2,
-      "predicted": 2626.629,
-      "prob_down": 0.7654
+      "predicted": 2632.308,
+      "prob_down": 0.8226
     },
     {
       "date": "2025-01-08",
       "actual": 2963.2,
-      "predicted": 2633.642,
-      "prob_down": 0.7648
+      "predicted": 2639.361,
+      "prob_down": 0.822
     },
     {
       "date": "2025-01-10",
       "actual": 2918.8,
-      "predicted": 2675.721,
-      "prob_down": 0.7643
+      "predicted": 2681.557,
+      "prob_down": 0.8213
     },
     {
       "date": "2025-01-13",
       "actual": 2930.6,
-      "predicted": 2639.966,
-      "prob_down": 0.7636
+      "predicted": 2645.79,
+      "prob_down": 0.8205
     },
     {
       "date": "2025-01-14",
       "actual": 2895.9,
-      "predicted": 2643.734,
-      "prob_down": 0.763
+      "predicted": 2649.614,
+      "prob_down": 0.8197
     },
     {
       "date": "2025-01-15",
       "actual": 2848.5,
-      "predicted": 2678.794,
-      "prob_down": 0.7624
+      "predicted": 2684.776,
+      "prob_down": 0.8191
     },
     {
       "date": "2025-01-16",
       "actual": 2901.1,
-      "predicted": 2711.452,
-      "prob_down": 0.7621
+      "predicted": 2717.488,
+      "prob_down": 0.8187
     },
     {
       "date": "2025-01-17",
       "actual": 2920.6,
-      "predicted": 2709.283,
-      "prob_down": 0.7619
+      "predicted": 2715.296,
+      "prob_down": 0.8184
     },
     {
       "date": "2025-01-21",
       "actual": 2926.0,
-      "predicted": 2719.586,
-      "prob_down": 0.7619
+      "predicted": 2725.56,
+      "prob_down": 0.8183
     },
     {
       "date": "2025-01-22",
       "actual": 2926.6,
-      "predicted": 2731.037,
-      "prob_down": 0.7621
+      "predicted": 2736.948,
+      "prob_down": 0.8184
     },
     {
       "date": "2025-01-23",
       "actual": 2914.1,
-      "predicted": 2725.127,
-      "prob_down": 0.7623
+      "predicted": 2730.928,
+      "prob_down": 0.8186
     },
     {
       "date": "2025-01-24",
       "actual": 2899.4,
-      "predicted": 2738.709,
-      "prob_down": 0.7627
+      "predicted": 2744.42,
+      "prob_down": 0.8189
     },
     {
       "date": "2025-01-27",
       "actual": 2920.9,
-      "predicted": 2698.742,
-      "prob_down": 0.7631
+      "predicted": 2704.234,
+      "prob_down": 0.8193
     },
     {
       "date": "2025-01-28",
       "actual": 2946.8,
-      "predicted": 2727.325,
-      "prob_down": 0.7636
+      "predicted": 2732.773,
+      "prob_down": 0.8198
     },
     {
       "date": "2025-01-29",
       "actual": 2991.3,
-      "predicted": 2729.491,
-      "prob_down": 0.7641
+      "predicted": 2734.858,
+      "prob_down": 0.8202
     },
     {
       "date": "2025-01-30",
       "actual": 3001.1,
-      "predicted": 2781.732,
-      "prob_down": 0.7646
+      "predicted": 2787.129,
+      "prob_down": 0.8209
     },
     {
       "date": "2025-01-31",
       "actual": 3006.1,
-      "predicted": 2771.147,
-      "prob_down": 0.7651
+      "predicted": 2776.538,
+      "prob_down": 0.8214
     },
     {
       "date": "2025-02-03",
       "actual": 3040.8,
-      "predicted": 2814.839,
-      "prob_down": 0.7657
+      "predicted": 2820.326,
+      "prob_down": 0.8221
     },
     {
       "date": "2025-02-04",
       "actual": 3041.2,
-      "predicted": 2832.957,
-      "prob_down": 0.7664
+      "predicted": 2838.51,
+      "prob_down": 0.8228
     },
     {
       "date": "2025-02-05",
       "actual": 3043.8,
-      "predicted": 2849.504,
-      "prob_down": 0.7671
+      "predicted": 2855.161,
+      "prob_down": 0.8237
     },
     {
       "date": "2025-02-06",
       "actual": 3021.4,
-      "predicted": 2833.017,
-      "prob_down": 0.7678
+      "predicted": 2838.758,
+      "prob_down": 0.8245
     },
     {
       "date": "2025-02-07",
       "actual": 3015.6,
-      "predicted": 2843.329,
-      "prob_down": 0.7686
+      "predicted": 2849.205,
+      "prob_down": 0.8254
     },
     {
       "date": "2025-02-10",
       "actual": 3025.9,
-      "predicted": 2888.925,
-      "prob_down": 0.7695
+      "predicted": 2895.036,
+      "prob_down": 0.8263
     },
     {
       "date": "2025-02-11",
       "actual": 3022.5,
-      "predicted": 2886.674,
-      "prob_down": 0.7703
+      "predicted": 2892.923,
+      "prob_down": 0.8272
     },
     {
       "date": "2025-02-12",
       "actual": 3061.0,
-      "predicted": 2882.388,
-      "prob_down": 0.7711
+      "predicted": 2888.765,
+      "prob_down": 0.828
     },
     {
       "date": "2025-02-13",
       "actual": 3086.5,
-      "predicted": 2898.353,
-      "prob_down": 0.772
+      "predicted": 2904.903,
+      "prob_down": 0.8288
     },
     {
       "date": "2025-02-14",
       "actual": 3122.8,
-      "predicted": 2853.956,
-      "prob_down": 0.7728
+      "predicted": 2860.531,
+      "prob_down": 0.8297
     },
     {
       "date": "2025-02-18",
       "actual": 3146.0,
-      "predicted": 2901.056,
-      "prob_down": 0.7736
+      "predicted": 2907.831,
+      "prob_down": 0.8305
     },
     {
       "date": "2025-02-19",
       "actual": 3166.2,
-      "predicted": 2887.978,
-      "prob_down": 0.7743
+      "predicted": 2894.826,
+      "prob_down": 0.8313
     },
     {
       "date": "2025-02-20",
       "actual": 3121.7,
-      "predicted": 2907.29,
-      "prob_down": 0.775
+      "predicted": 2914.232,
+      "prob_down": 0.8322
     },
     {
       "date": "2025-02-21",
       "actual": 3035.4,
-      "predicted": 2904.148,
-      "prob_down": 0.7757
+      "predicted": 2911.1,
+      "prob_down": 0.833
     },
     {
       "date": "2025-02-24",
       "actual": 2973.6,
-      "predicted": 2913.718,
-      "prob_down": 0.7764
+      "predicted": 2920.706,
+      "prob_down": 0.8338
     },
     {
       "date": "2025-02-25",
       "actual": 2990.2,
-      "predicted": 2869.869,
-      "prob_down": 0.777
+      "predicted": 2876.768,
+      "prob_down": 0.8345
     },
     {
       "date": "2025-02-26",
       "actual": 3079.4,
-      "predicted": 2881.287,
-      "prob_down": 0.7776
+      "predicted": 2888.226,
+      "prob_down": 0.8352
     },
     {
       "date": "2025-02-27",
       "actual": 3177.5,
-      "predicted": 2847.084,
-      "prob_down": 0.7781
+      "predicted": 2853.951,
+      "prob_down": 0.8358
     },
     {
       "date": "2025-02-28",
       "actual": 3244.6,
-      "predicted": 2800.461,
-      "prob_down": 0.7785
+      "predicted": 2807.252,
+      "prob_down": 0.8363
     },
     {
       "date": "2025-03-03",
       "actual": 3226.3,
-      "predicted": 2852.161,
-      "prob_down": 0.7788
+      "predicted": 2859.043,
+      "prob_down": 0.8368
     },
     {
       "date": "2025-03-04",
       "actual": 3240.4,
-      "predicted": 2871.305,
-      "prob_down": 0.7792
+      "predicted": 2878.173,
+      "prob_down": 0.8372
     },
     {
       "date": "2025-03-05",
       "actual": 3346.4,
-      "predicted": 2876.548,
-      "prob_down": 0.7795
+      "predicted": 2883.381,
+      "prob_down": 0.8376
     },
     {
       "date": "2025-03-06",
       "actual": 3328.4,
-      "predicted": 2877.1,
-      "prob_down": 0.7798
+      "predicted": 2883.808,
+      "prob_down": 0.8381
     },
     {
       "date": "2025-03-07",
       "actual": 3425.3,
-      "predicted": 2864.765,
-      "prob_down": 0.78
+      "predicted": 2871.326,
+      "prob_down": 0.8384
     },
     {
       "date": "2025-03-10",
       "actual": 3419.4,
-      "predicted": 2850.361,
-      "prob_down": 0.7802
+      "predicted": 2856.717,
+      "prob_down": 0.8388
     },
     {
       "date": "2025-03-11",
       "actual": 3294.1,
-      "predicted": 2871.527,
-      "prob_down": 0.7803
+      "predicted": 2877.766,
+      "prob_down": 0.8391
     },
     {
       "date": "2025-03-12",
       "actual": 3348.6,
-      "predicted": 2896.943,
-      "prob_down": 0.7805
+      "predicted": 2903.123,
+      "prob_down": 0.8394
     },
     {
       "date": "2025-03-13",
       "actual": 3298.4,
-      "predicted": 2940.573,
-      "prob_down": 0.7808
+      "predicted": 2946.759,
+      "prob_down": 0.8398
     },
     {
       "date": "2025-03-14",
       "actual": 3347.7,
-      "predicted": 2949.986,
-      "prob_down": 0.781
+      "predicted": 2956.18,
+      "prob_down": 0.8402
     },
     {
       "date": "2025-03-17",
       "actual": 3333.6,
-      "predicted": 2954.622,
-      "prob_down": 0.7813
+      "predicted": 2960.835,
+      "prob_down": 0.8406
     },
     {
       "date": "2025-03-18",
       "actual": 3319.1,
-      "predicted": 2988.399,
-      "prob_down": 0.7817
+      "predicted": 2994.691,
+      "prob_down": 0.8411
     },
     {
       "date": "2025-03-19",
       "actual": 3222.2,
-      "predicted": 2988.414,
-      "prob_down": 0.7822
+      "predicted": 2994.774,
+      "prob_down": 0.8417
     },
     {
       "date": "2025-03-20",
       "actual": 3243.3,
-      "predicted": 2990.583,
-      "prob_down": 0.7827
+      "predicted": 2997.04,
+      "prob_down": 0.8422
     },
     {
       "date": "2025-03-21",
       "actual": 3322.3,
-      "predicted": 2968.22,
-      "prob_down": 0.7832
+      "predicted": 2974.747,
+      "prob_down": 0.8427
     },
     {
       "date": "2025-03-24",
       "actual": 3422.8,
-      "predicted": 2962.175,
-      "prob_down": 0.7836
+      "predicted": 2968.821,
+      "prob_down": 0.8432
     },
     {
       "date": "2025-03-25",
       "actual": 3391.9,
-      "predicted": 2971.953,
-      "prob_down": 0.7841
+      "predicted": 2978.749,
+      "prob_down": 0.8436
     },
     {
       "date": "2025-03-26",
       "actual": 3306.0,
-      "predicted": 2968.333,
-      "prob_down": 0.7846
+      "predicted": 2975.237,
+      "prob_down": 0.844
     },
     {
       "date": "2025-03-27",
       "actual": 3344.0,
-      "predicted": 3005.856,
-      "prob_down": 0.7851
+      "predicted": 3012.94,
+      "prob_down": 0.8444
     },
     {
       "date": "2025-03-28",
       "actual": 3228.0,
-      "predicted": 3030.644,
-      "prob_down": 0.7856
+      "predicted": 3037.851,
+      "prob_down": 0.8448
     },
     {
       "date": "2025-03-31",
       "actual": 3247.8,
-      "predicted": 3066.016,
-      "prob_down": 0.7861
+      "predicted": 3073.372,
+      "prob_down": 0.8453
     },
     {
       "date": "2025-04-01",
       "actual": 3188.3,
-      "predicted": 3088.485,
-      "prob_down": 0.7866
+      "predicted": 3095.982,
+      "prob_down": 0.8458
     },
     {
       "date": "2025-04-02",
       "actual": 3226.6,
-      "predicted": 3107.966,
-      "prob_down": 0.7872
+      "predicted": 3115.588,
+      "prob_down": 0.8464
     },
     {
       "date": "2025-04-03",
       "actual": 3187.2,
-      "predicted": 3064.124,
-      "prob_down": 0.7877
+      "predicted": 3071.564,
+      "prob_down": 0.8469
     },
     {
       "date": "2025-04-04",
       "actual": 3233.5,
-      "predicted": 2979.682,
-      "prob_down": 0.7882
+      "predicted": 2986.639,
+      "prob_down": 0.8473
     },
     {
       "date": "2025-04-07",
       "actual": 3284.6,
-      "predicted": 2919.529,
-      "prob_down": 0.7883
+      "predicted": 2926.008,
+      "prob_down": 0.8474
     },
     {
       "date": "2025-04-08",
       "actual": 3313.5,
-      "predicted": 2936.538,
-      "prob_down": 0.7883
+      "predicted": 2942.559,
+      "prob_down": 0.8473
     },
     {
       "date": "2025-04-09",
       "actual": 3295.0,
-      "predicted": 3024.48,
-      "prob_down": 0.788
+      "predicted": 3030.425,
+      "prob_down": 0.8472
     },
     {
       "date": "2025-04-10",
       "actual": 3365.8,
-      "predicted": 3121.079,
-      "prob_down": 0.7878
+      "predicted": 3126.805,
+      "prob_down": 0.8472
     },
     {
       "date": "2025-04-11",
       "actual": 3300.4,
-      "predicted": 3186.978,
-      "prob_down": 0.7877
+      "predicted": 3192.506,
+      "prob_down": 0.8474
     },
     {
       "date": "2025-04-14",
       "actual": 3294.9,
-      "predicted": 3168.787,
-      "prob_down": 0.7876
+      "predicted": 3174.15,
+      "prob_down": 0.8476
     },
     {
       "date": "2025-04-15",
       "actual": 3317.1,
-      "predicted": 3182.302,
-      "prob_down": 0.7877
+      "predicted": 3187.626,
+      "prob_down": 0.8479
     },
     {
       "date": "2025-04-16",
       "actual": 3288.9,
-      "predicted": 3285.903,
-      "prob_down": 0.788
+      "predicted": 3291.331,
+      "prob_down": 0.8484
     },
     {
       "date": "2025-04-17",
       "actual": 3397.2,
-      "predicted": 3267.64,
-      "prob_down": 0.7884
+      "predicted": 3273.093,
+      "prob_down": 0.849
     },
     {
       "date": "2025-04-21",
       "actual": 3377.1,
-      "predicted": 3362.113,
-      "prob_down": 0.789
+      "predicted": 3367.677,
+      "prob_down": 0.8497
     },
     {
       "date": "2025-04-22",
       "actual": 3399.2,
-      "predicted": 3355.6,
-      "prob_down": 0.7896
+      "predicted": 3361.23,
+      "prob_down": 0.8504
     },
     {
       "date": "2025-04-23",
       "actual": 3375.1,
-      "predicted": 3232.091,
-      "prob_down": 0.7901
+      "predicted": 3237.654,
+      "prob_down": 0.851
     },
     {
       "date": "2025-04-24",
       "actual": 3346.6,
-      "predicted": 3284.975,
-      "prob_down": 0.7907
+      "predicted": 3290.74,
+      "prob_down": 0.8517
     },
     {
       "date": "2025-04-25",
       "actual": 3354.9,
-      "predicted": 3235.203,
-      "prob_down": 0.7913
+      "predicted": 3241.035,
+      "prob_down": 0.8523
     },
     {
       "date": "2025-04-28",
       "actual": 3343.4,
-      "predicted": 3283.016,
-      "prob_down": 0.7919
+      "predicted": 3289.046,
+      "prob_down": 0.853
     },
     {
       "date": "2025-04-29",
       "actual": 3343.7,
-      "predicted": 3268.668,
-      "prob_down": 0.7925
+      "predicted": 3274.819,
+      "prob_down": 0.8537
     },
     {
       "date": "2025-04-30",
       "actual": 3402.4,
-      "predicted": 3253.998,
-      "prob_down": 0.7931
+      "predicted": 3260.253,
+      "prob_down": 0.8543
     },
     {
       "date": "2025-05-01",
       "actual": 3452.8,
-      "predicted": 3158.725,
-      "prob_down": 0.7935
+      "predicted": 3164.93,
+      "prob_down": 0.8548
     },
     {
       "date": "2025-05-02",
       "actual": 3417.3,
-      "predicted": 3179.163,
-      "prob_down": 0.7939
+      "predicted": 3185.5,
+      "prob_down": 0.8552
     },
     {
       "date": "2025-05-05",
       "actual": 3406.9,
-      "predicted": 3256.318,
-      "prob_down": 0.7943
+      "predicted": 3262.86,
+      "prob_down": 0.8557
     },
     {
       "date": "2025-05-06",
       "actual": 3408.1,
-      "predicted": 3354.438,
-      "prob_down": 0.7948
+      "predicted": 3361.216,
+      "prob_down": 0.8562
     },
     {
       "date": "2025-05-07",
       "actual": 3385.7,
-      "predicted": 3323.777,
-      "prob_down": 0.7952
+      "predicted": 3330.607,
+      "prob_down": 0.8567
     },
     {
       "date": "2025-05-08",
       "actual": 3395.0,
-      "predicted": 3239.35,
-      "prob_down": 0.7956
+      "predicted": 3246.147,
+      "prob_down": 0.857
     },
     {
       "date": "2025-05-09",
       "actual": 3333.9,
-      "predicted": 3276.333,
-      "prob_down": 0.7959
+      "predicted": 3283.313,
+      "prob_down": 0.8574
     },
     {
       "date": "2025-05-12",
       "actual": 3343.1,
-      "predicted": 3162.54,
-      "prob_down": 0.7961
+      "predicted": 3169.473,
+      "prob_down": 0.8575
     },
     {
       "date": "2025-05-13",
       "actual": 3348.0,
-      "predicted": 3181.838,
-      "prob_down": 0.7962
+      "predicted": 3188.925,
+      "prob_down": 0.8576
     },
     {
       "date": "2025-05-14",
       "actual": 3287.6,
-      "predicted": 3123.553,
-      "prob_down": 0.7963
+      "predicted": 3130.604,
+      "prob_down": 0.8575
     },
     {
       "date": "2025-05-15",
       "actual": 3307.7,
-      "predicted": 3161.075,
-      "prob_down": 0.7963
+      "predicted": 3168.277,
+      "prob_down": 0.8575
     },
     {
       "date": "2025-05-16",
       "actual": 3349.8,
-      "predicted": 3122.517,
-      "prob_down": 0.7963
+      "predicted": 3129.715,
+      "prob_down": 0.8575
     },
     {
       "date": "2025-05-19",
       "actual": 3359.7,
-      "predicted": 3167.896,
-      "prob_down": 0.7963
+      "predicted": 3175.219,
+      "prob_down": 0.8575
     },
     {
       "date": "2025-05-20",
       "actual": 3342.9,
-      "predicted": 3217.908,
-      "prob_down": 0.7963
+      "predicted": 3225.361,
+      "prob_down": 0.8575
     },
     {
       "date": "2025-05-21",
       "actual": 3342.8,
-      "predicted": 3246.171,
-      "prob_down": 0.7964
+      "predicted": 3253.645,
+      "prob_down": 0.8576
     },
     {
       "date": "2025-05-22",
       "actual": 3316.9,
-      "predicted": 3228.009,
-      "prob_down": 0.7964
+      "predicted": 3235.434,
+      "prob_down": 0.8577
     },
     {
       "date": "2025-05-23",
       "actual": 3321.0,
-      "predicted": 3297.287,
-      "prob_down": 0.7966
+      "predicted": 3304.794,
+      "prob_down": 0.8578
     },
     {
       "date": "2025-05-27",
       "actual": 3325.7,
-      "predicted": 3233.131,
-      "prob_down": 0.7966
+      "predicted": 3240.52,
+      "prob_down": 0.8579
     },
     {
       "date": "2025-05-28",
       "actual": 3364.0,
-      "predicted": 3227.685,
-      "prob_down": 0.7967
+      "predicted": 3235.06,
+      "prob_down": 0.8581
     },
     {
       "date": "2025-05-29",
       "actual": 3359.1,
-      "predicted": 3249.342,
-      "prob_down": 0.7967
+      "predicted": 3256.754,
+      "prob_down": 0.8582
     },
     {
       "date": "2025-05-30",
       "actual": 3336.7,
-      "predicted": 3221.643,
-      "prob_down": 0.7968
+      "predicted": 3228.999,
+      "prob_down": 0.8584
     },
     {
       "date": "2025-06-02",
       "actual": 3359.1,
-      "predicted": 3327.522,
-      "prob_down": 0.797
+      "predicted": 3335.081,
+      "prob_down": 0.8586
     },
     {
       "date": "2025-06-03",
       "actual": 3345.3,
-      "predicted": 3307.609,
-      "prob_down": 0.7971
+      "predicted": 3315.15,
+      "prob_down": 0.8589
     },
     {
       "date": "2025-06-04",
       "actual": 3358.3,
-      "predicted": 3328.997,
-      "prob_down": 0.7973
+      "predicted": 3336.605,
+      "prob_down": 0.8592
     },
     {
       "date": "2025-06-05",
       "actual": 3406.4,
-      "predicted": 3305.181,
-      "prob_down": 0.7975
+      "predicted": 3312.743,
+      "prob_down": 0.8595
     },
     {
       "date": "2025-06-06",
       "actual": 3443.7,
-      "predicted": 3277.091,
-      "prob_down": 0.7977
+      "predicted": 3284.616,
+      "prob_down": 0.8597
     },
     {
       "date": "2025-06-09",
       "actual": 3397.6,
-      "predicted": 3285.065,
-      "prob_down": 0.7978
+      "predicted": 3292.605,
+      "prob_down": 0.8599
     },
     {
       "date": "2025-06-10",
       "actual": 3373.5,
-      "predicted": 3273.683,
-      "prob_down": 0.7979
+      "predicted": 3281.199,
+      "prob_down": 0.8601
     },
     {
       "date": "2025-06-11",
       "actual": 3335.6,
-      "predicted": 3273.879,
-      "prob_down": 0.7981
+      "predicted": 3281.379,
+      "prob_down": 0.8603
     },
     {
       "date": "2025-06-12",
       "actual": 3310.0,
-      "predicted": 3331.2,
-      "prob_down": 0.7983
+      "predicted": 3338.775,
+      "prob_down": 0.8605
     },
     {
       "date": "2025-06-13",
       "actual": 3324.0,
-      "predicted": 3380.371,
-      "prob_down": 0.7985
+      "predicted": 3387.972,
+      "prob_down": 0.8609
     },
     {
       "date": "2025-06-16",
       "actual": 3295.8,
-      "predicted": 3345.453,
-      "prob_down": 0.7987
+      "predicted": 3352.94,
+      "prob_down": 0.8611
     },
     {
       "date": "2025-06-17",
       "actual": 3293.2,
-      "predicted": 3335.188,
-      "prob_down": 0.7988
+      "predicted": 3342.589,
+      "prob_down": 0.8614
     },
     {
       "date": "2025-06-18",
       "actual": 3399.8,
-      "predicted": 3336.278,
-      "prob_down": 0.799
+      "predicted": 3343.66,
+      "prob_down": 0.8616
     },
     {
       "date": "2025-06-20",
       "actual": 3426.4,
-      "predicted": 3314.309,
-      "prob_down": 0.7991
+      "predicted": 3321.613,
+      "prob_down": 0.8618
     },
     {
       "date": "2025-06-23",
       "actual": 3434.7,
-      "predicted": 3323.353,
-      "prob_down": 0.7993
+      "predicted": 3330.651,
+      "prob_down": 0.862
     },
     {
       "date": "2025-06-24",
       "actual": 3433.4,
-      "predicted": 3263.505,
-      "prob_down": 0.7993
+      "predicted": 3270.68,
+      "prob_down": 0.8621
     },
     {
       "date": "2025-06-25",
       "actual": 3453.7,
-      "predicted": 3272.461,
-      "prob_down": 0.7993
+      "predicted": 3279.638,
+      "prob_down": 0.8623
     },
     {
       "date": "2025-06-26",
       "actual": 3491.3,
-      "predicted": 3277.183,
-      "prob_down": 0.7994
+      "predicted": 3284.346,
+      "prob_down": 0.8624
     },
     {
       "date": "2025-06-27",
       "actual": 3404.7,
-      "predicted": 3218.048,
-      "prob_down": 0.7994
+      "predicted": 3225.067,
+      "prob_down": 0.8625
     },
     {
       "date": "2025-06-30",
       "actual": 3399.0,
-      "predicted": 3237.708,
-      "prob_down": 0.7994
+      "predicted": 3244.709,
+      "prob_down": 0.8627
     },
     {
       "date": "2025-07-01",
       "actual": 3408.3,
-      "predicted": 3278.857,
-      "prob_down": 0.7994
+      "predicted": 3285.877,
+      "prob_down": 0.8628
     },
     {
       "date": "2025-07-02",
       "actual": 3383.2,
-      "predicted": 3288.459,
-      "prob_down": 0.7995
+      "predicted": 3295.445,
+      "prob_down": 0.863
     },
     {
       "date": "2025-07-03",
       "actual": 3382.6,
-      "predicted": 3271.944,
-      "prob_down": 0.7995
+      "predicted": 3278.854,
+      "prob_down": 0.8632
     },
     {
       "date": "2025-07-07",
       "actual": 3378.0,
-      "predicted": 3271.82,
-      "prob_down": 0.7995
+      "predicted": 3278.666,
+      "prob_down": 0.8633
     },
     {
       "date": "2025-07-08",
       "actual": 3358.7,
-      "predicted": 3246.478,
-      "prob_down": 0.7995
+      "predicted": 3253.235,
+      "prob_down": 0.8633
     },
     {
       "date": "2025-07-09",
       "actual": 3388.5,
-      "predicted": 3250.495,
-      "prob_down": 0.7995
+      "predicted": 3257.236,
+      "prob_down": 0.8634
     },
     {
       "date": "2025-07-10",
       "actual": 3381.6,
-      "predicted": 3255.094,
-      "prob_down": 0.7994
+      "predicted": 3261.831,
+      "prob_down": 0.8634
     },
     {
       "date": "2025-07-11",
       "actual": 3418.5,
-      "predicted": 3292.552,
-      "prob_down": 0.7994
+      "predicted": 3299.343,
+      "prob_down": 0.8635
     },
     {
       "date": "2025-07-14",
       "actual": 3417.5,
-      "predicted": 3287.74,
-      "prob_down": 0.7994
+      "predicted": 3294.514,
+      "prob_down": 0.8636
     },
     {
       "date": "2025-07-15",
       "actual": 3433.0,
-      "predicted": 3265.852,
-      "prob_down": 0.7994
+      "predicted": 3272.578,
+      "prob_down": 0.8635
     },
     {
       "date": "2025-07-16",
       "actual": 3448.6,
-      "predicted": 3287.798,
-      "prob_down": 0.7994
+      "predicted": 3294.561,
+      "prob_down": 0.8635
     },
     {
       "date": "2025-07-17",
       "actual": 3474.3,
-      "predicted": 3274.316,
-      "prob_down": 0.7994
+      "predicted": 3281.073,
+      "prob_down": 0.8635
     },
     {
       "date": "2025-07-18",
       "actual": 3516.1,
-      "predicted": 3287.05,
-      "prob_down": 0.7994
+      "predicted": 3293.848,
+      "prob_down": 0.8635
     },
     {
       "date": "2025-07-21",
       "actual": 3592.2,
-      "predicted": 3334.069,
-      "prob_down": 0.7994
+      "predicted": 3340.966,
+      "prob_down": 0.8636
     },
     {
       "date": "2025-07-22",
       "actual": 3635.5,
-      "predicted": 3370.438,
-      "prob_down": 0.7995
+      "predicted": 3377.419,
+      "prob_down": 0.8637
     },
     {
       "date": "2025-07-23",
       "actual": 3606.7,
-      "predicted": 3325.188,
-      "prob_down": 0.7995
+      "predicted": 3332.111,
+      "prob_down": 0.8638
     },
     {
       "date": "2025-07-24",
       "actual": 3653.3,
-      "predicted": 3301.512,
-      "prob_down": 0.7995
+      "predicted": 3308.396,
+      "prob_down": 0.8639
     },
     {
       "date": "2025-07-25",
       "actual": 3677.4,
-      "predicted": 3264.384,
-      "prob_down": 0.7995
+      "predicted": 3271.208,
+      "prob_down": 0.8639
     },
     {
       "date": "2025-07-28",
       "actual": 3682.2,
-      "predicted": 3239.359,
-      "prob_down": 0.7995
+      "predicted": 3246.152,
+      "prob_down": 0.8639
     },
     {
       "date": "2025-07-29",
       "actual": 3682.0,
-      "predicted": 3253.112,
-      "prob_down": 0.7995
+      "predicted": 3259.947,
+      "prob_down": 0.8639
     },
     {
       "date": "2025-07-30",
       "actual": 3673.6,
-      "predicted": 3225.605,
-      "prob_down": 0.7994
+      "predicted": 3232.438,
+      "prob_down": 0.8638
     },
     {
       "date": "2025-07-31",
       "actual": 3686.4,
-      "predicted": 3223.191,
-      "prob_down": 0.7994
+      "predicted": 3230.053,
+      "prob_down": 0.8638
     },
     {
       "date": "2025-08-01",
       "actual": 3719.0,
-      "predicted": 3327.586,
-      "prob_down": 0.7995
+      "predicted": 3334.617,
+      "prob_down": 0.8638
     },
     {
       "date": "2025-08-04",
       "actual": 3725.1,
-      "predicted": 3353.553,
-      "prob_down": 0.7995
+      "predicted": 3360.679,
+      "prob_down": 0.8639
     },
     {
       "date": "2025-08-05",
       "actual": 3717.8,
-      "predicted": 3361.568,
-      "prob_down": 0.7996
+      "predicted": 3368.754,
+      "prob_down": 0.8641
     },
     {
       "date": "2025-08-06",
       "actual": 3678.3,
-      "predicted": 3360.137,
-      "prob_down": 0.7997
+      "predicted": 3367.372,
+      "prob_down": 0.8642
     },
     {
       "date": "2025-08-07",
       "actual": 3705.8,
-      "predicted": 3379.804,
-      "prob_down": 0.7998
+      "predicted": 3387.133,
+      "prob_down": 0.8644
     },
     {
       "date": "2025-08-08",
       "actual": 3775.1,
-      "predicted": 3416.32,
-      "prob_down": 0.8
+      "predicted": 3423.793,
+      "prob_down": 0.8646
     },
     {
       "date": "2025-08-11",
       "actual": 3815.7,
-      "predicted": 3331.417,
-      "prob_down": 0.8001
+      "predicted": 3338.776,
+      "prob_down": 0.8647
     },
     {
       "date": "2025-08-12",
       "actual": 3768.1,
-      "predicted": 3325.701,
-      "prob_down": 0.8002
+      "predicted": 3333.084,
+      "prob_down": 0.8648
     },
     {
       "date": "2025-08-13",
       "actual": 3771.1,
-      "predicted": 3334.664,
-      "prob_down": 0.8003
+      "predicted": 3342.084,
+      "prob_down": 0.865
     },
     {
       "date": "2025-08-14",
       "actual": 3809.0,
-      "predicted": 3310.024,
-      "prob_down": 0.8003
+      "predicted": 3317.401,
+      "prob_down": 0.8651
     },
     {
       "date": "2025-08-15",
       "actual": 3855.2,
-      "predicted": 3309.393,
-      "prob_down": 0.8004
+      "predicted": 3316.742,
+      "prob_down": 0.8651
     },
     {
       "date": "2025-08-18",
       "actual": 3873.2,
-      "predicted": 3304.874,
-      "prob_down": 0.8005
+      "predicted": 3312.187,
+      "prob_down": 0.8652
     },
     {
       "date": "2025-08-19",
       "actual": 3897.5,
-      "predicted": 3286.023,
-      "prob_down": 0.8005
+      "predicted": 3293.27,
+      "prob_down": 0.8652
     },
     {
       "date": "2025-08-20",
       "actual": 3868.1,
-      "predicted": 3315.195,
-      "prob_down": 0.8005
+      "predicted": 3322.472,
+      "prob_down": 0.8652
     },
     {
       "date": "2025-08-21",
       "actual": 3908.9,
-      "predicted": 3308.484,
-      "prob_down": 0.8006
+      "predicted": 3315.722,
+      "prob_down": 0.8653
     },
     {
       "date": "2025-08-22",
       "actual": 3976.3,
-      "predicted": 3344.535,
-      "prob_down": 0.8006
+      "predicted": 3351.851,
+      "prob_down": 0.8653
     },
     {
       "date": "2025-08-25",
       "actual": 4004.4,
-      "predicted": 3343.501,
-      "prob_down": 0.8006
+      "predicted": 3350.826,
+      "prob_down": 0.8654
     },
     {
       "date": "2025-08-26",
       "actual": 4070.5,
-      "predicted": 3358.577,
-      "prob_down": 0.8007
+      "predicted": 3365.959,
+      "prob_down": 0.8655
     },
     {
       "date": "2025-08-27",
       "actual": 3972.6,
-      "predicted": 3373.726,
-      "prob_down": 0.8008
+      "predicted": 3381.166,
+      "prob_down": 0.8656
     },
     {
       "date": "2025-08-28",
       "actual": 4000.4,
-      "predicted": 3398.705,
-      "prob_down": 0.8009
+      "predicted": 3406.228,
+      "prob_down": 0.8657
     },
     {
       "date": "2025-08-29",
       "actual": 4133.0,
-      "predicted": 3439.39,
-      "prob_down": 0.801
+      "predicted": 3447.016,
+      "prob_down": 0.8659
     },
     {
       "date": "2025-09-02",
       "actual": 4163.4,
-      "predicted": 3513.56,
-      "prob_down": 0.8013
+      "predicted": 3521.358,
+      "prob_down": 0.8662
     },
     {
       "date": "2025-09-03",
       "actual": 4201.6,
-      "predicted": 3555.557,
-      "prob_down": 0.8016
+      "predicted": 3563.51,
+      "prob_down": 0.8665
     },
     {
       "date": "2025-09-04",
       "actual": 4304.6,
-      "predicted": 3527.044,
-      "prob_down": 0.8018
+      "predicted": 3535.039,
+      "prob_down": 0.8668
     },
     {
       "date": "2025-09-05",
       "actual": 4213.3,
-      "predicted": 3572.219,
-      "prob_down": 0.8021
+      "predicted": 3580.399,
+      "prob_down": 0.8671
     },
     {
       "date": "2025-09-08",
       "actual": 4359.4,
-      "predicted": 3595.346,
-      "prob_down": 0.8024
+      "predicted": 3603.674,
+      "prob_down": 0.8675
     },
     {
       "date": "2025-09-09",
       "actual": 4109.1,
-      "predicted": 3599.606,
-      "prob_down": 0.8028
+      "predicted": 3608.045,
+      "prob_down": 0.8679
     },
     {
       "date": "2025-09-10",
       "actual": 4065.4,
-      "predicted": 3599.005,
-      "prob_down": 0.8031
+      "predicted": 3607.539,
+      "prob_down": 0.8683
     },
     {
       "date": "2025-09-11",
       "actual": 4145.6,
-      "predicted": 3590.416,
-      "prob_down": 0.8034
+      "predicted": 3599.02,
+      "prob_down": 0.8686
     },
     {
       "date": "2025-09-12",
       "actual": 4137.8,
-      "predicted": 3602.572,
-      "prob_down": 0.8037
+      "predicted": 3611.263,
+      "prob_down": 0.869
     },
     {
       "date": "2025-09-15",
       "actual": 4019.7,
-      "predicted": 3634.086,
-      "prob_down": 0.8041
+      "predicted": 3642.873,
+      "prob_down": 0.8693
     },
     {
       "date": "2025-09-16",
       "actual": 3983.1,
-      "predicted": 3639.729,
-      "prob_down": 0.8044
+      "predicted": 3648.521,
+      "prob_down": 0.8697
     },
     {
       "date": "2025-09-17",
       "actual": 4000.7,
-      "predicted": 3632.311,
-      "prob_down": 0.8047
+      "predicted": 3641.084,
+      "prob_down": 0.87
     },
     {
       "date": "2025-09-18",
       "actual": 4015.9,
-      "predicted": 3593.519,
-      "prob_down": 0.8049
+      "predicted": 3602.201,
+      "prob_down": 0.8702
     },
     {
       "date": "2025-09-19",
       "actual": 3996.5,
-      "predicted": 3620.198,
-      "prob_down": 0.8051
+      "predicted": 3628.931,
+      "prob_down": 0.8704
     },
     {
       "date": "2025-09-22",
       "actual": 4014.0,
-      "predicted": 3687.661,
-      "prob_down": 0.8054
+      "predicted": 3696.521,
+      "prob_down": 0.8707
     },
     {
       "date": "2025-09-23",
       "actual": 3960.5,
-      "predicted": 3727.049,
-      "prob_down": 0.8056
+      "predicted": 3735.99,
+      "prob_down": 0.871
     },
     {
       "date": "2025-09-24",
       "actual": 3992.9,
-      "predicted": 3680.348,
-      "prob_down": 0.8058
+      "predicted": 3689.212,
+      "prob_down": 0.8712
     },
     {
       "date": "2025-09-25",
       "actual": 3991.0,
-      "predicted": 3683.123,
-      "prob_down": 0.806
+      "predicted": 3692.021,
+      "prob_down": 0.8713
     },
     {
       "date": "2025-09-26",
       "actual": 4009.8,
-      "predicted": 3719.939,
-      "prob_down": 0.8062
+      "predicted": 3728.97,
+      "prob_down": 0.8715
     },
     {
       "date": "2025-09-29",
       "actual": 4122.0,
-      "predicted": 3764.823,
-      "prob_down": 0.8065
+      "predicted": 3773.995,
+      "prob_down": 0.8717
     },
     {
       "date": "2025-09-30",
       "actual": 4116.3,
-      "predicted": 3782.202,
-      "prob_down": 0.8067
+      "predicted": 3791.402,
+      "prob_down": 0.8719
     },
     {
       "date": "2025-10-01",
       "actual": 4213.6,
-      "predicted": 3805.713,
-      "prob_down": 0.807
+      "predicted": 3814.958,
+      "prob_down": 0.8721
     },
     {
       "date": "2025-10-02",
       "actual": 4194.5,
-      "predicted": 3776.818,
-      "prob_down": 0.8072
+      "predicted": 3786.011,
+      "prob_down": 0.8723
     },
     {
       "date": "2025-10-03",
       "actual": 4094.2,
-      "predicted": 3816.453,
-      "prob_down": 0.8074
+      "predicted": 3825.727,
+      "prob_down": 0.8725
     },
     {
       "date": "2025-10-06",
       "actual": 4074.5,
-      "predicted": 3882.013,
-      "prob_down": 0.8077
+      "predicted": 3891.417,
+      "prob_down": 0.8728
     },
     {
       "date": "2025-10-07",
       "actual": 4066.5,
-      "predicted": 3909.191,
-      "prob_down": 0.808
+      "predicted": 3918.662,
+      "prob_down": 0.873
     },
     {
       "date": "2025-10-08",
       "actual": 4082.8,
-      "predicted": 3973.417,
-      "prob_down": 0.8084
+      "predicted": 3983.044,
+      "prob_down": 0.8733
     },
     {
       "date": "2025-10-09",
       "actual": 4060.0,
-      "predicted": 3877.638,
-      "prob_down": 0.8086
+      "predicted": 3887.132,
+      "prob_down": 0.8735
     },
     {
       "date": "2025-10-10",
       "actual": 4079.5,
-      "predicted": 3904.604,
-      "prob_down": 0.8089
+      "predicted": 3914.199,
+      "prob_down": 0.8737
     },
     {
       "date": "2025-10-13",
       "actual": 4094.2,
-      "predicted": 4033.759,
-      "prob_down": 0.8092
+      "predicted": 4043.675,
+      "prob_down": 0.874
     },
     {
       "date": "2025-10-14",
       "actual": 4140.0,
-      "predicted": 4063.146,
-      "prob_down": 0.8096
+      "predicted": 4073.144,
+      "prob_down": 0.8743
     },
     {
       "date": "2025-10-15",
       "actual": 4165.2,
-      "predicted": 4100.116,
-      "prob_down": 0.8099
+      "predicted": 4110.197,
+      "prob_down": 0.8746
     },
     {
       "date": "2025-10-16",
       "actual": 4254.9,
-      "predicted": 4200.269,
-      "prob_down": 0.8104
+      "predicted": 4210.511,
+      "prob_down": 0.875
     },
     {
       "date": "2025-10-17",
       "actual": 4274.8,
-      "predicted": 4110.863,
-      "prob_down": 0.8107
+      "predicted": 4120.937,
+      "prob_down": 0.8752
     },
     {
       "date": "2025-10-20",
       "actual": 4220.8,
-      "predicted": 4252.99,
-      "prob_down": 0.8111
+      "predicted": 4263.365,
+      "prob_down": 0.8756
     },
     {
       "date": "2025-10-21",
       "actual": 4232.5,
-      "predicted": 4008.576,
-      "prob_down": 0.8113
+      "predicted": 4018.505,
+      "prob_down": 0.8757
     },
     {
       "date": "2025-10-22",
       "actual": 4243.0,
-      "predicted": 3965.82,
-      "prob_down": 0.8114
+      "predicted": 3975.723,
+      "prob_down": 0.8758
     },
     {
       "date": "2025-10-23",
       "actual": 4243.0,
-      "predicted": 4043.91,
-      "prob_down": 0.8116
+      "predicted": 4054.02,
+      "prob_down": 0.876
     },
     {
       "date": "2025-10-24",
       "actual": 4217.7,
-      "predicted": 4036.176,
-      "prob_down": 0.8117
+      "predicted": 4046.298,
+      "prob_down": 0.8761
     },
     {
       "date": "2025-10-27",
       "actual": 4236.2,
-      "predicted": 3920.952,
-      "prob_down": 0.8118
+      "predicted": 3930.852,
+      "prob_down": 0.8761
     },
     {
       "date": "2025-10-28",
       "actual": 4224.7,
-      "predicted": 3885.285,
-      "prob_down": 0.8118
+      "predicted": 3895.12,
+      "prob_down": 0.8761
     },
     {
       "date": "2025-10-29",
       "actual": 4313.0,
-      "predicted": 3902.505,
-      "prob_down": 0.8117
+      "predicted": 3912.374,
+      "prob_down": 0.8761
     },
     {
       "date": "2025-10-30",
       "actual": 4328.3,
-      "predicted": 3917.39,
-      "prob_down": 0.8117
+      "predicted": 3927.297,
+      "prob_down": 0.876
     },
     {
       "date": "2025-10-31",
       "actual": 4335.2,
-      "predicted": 3898.552,
-      "prob_down": 0.8117
+      "predicted": 3908.428,
+      "prob_down": 0.876
     },
     {
       "date": "2025-11-03",
       "actual": 4332.3,
-      "predicted": 3915.703,
-      "prob_down": 0.8116
+      "predicted": 3925.626,
+      "prob_down": 0.8759
     },
     {
       "date": "2025-11-04",
       "actual": 4373.9,
-      "predicted": 3863.639,
-      "prob_down": 0.8115
+      "predicted": 3873.477,
+      "prob_down": 0.8758
     },
     {
       "date": "2025-11-05",
       "actual": 4364.5,
-      "predicted": 3895.354,
-      "prob_down": 0.8115
+      "predicted": 3905.284,
+      "prob_down": 0.8757
     },
     {
       "date": "2025-11-06",
       "actual": 4387.3,
-      "predicted": 3893.607,
-      "prob_down": 0.8114
+      "predicted": 3903.55,
+      "prob_down": 0.8756
     },
     {
       "date": "2025-11-07",
       "actual": 4469.4,
-      "predicted": 3912.029,
-      "prob_down": 0.8114
+      "predicted": 3922.025,
+      "prob_down": 0.8756
     },
     {
       "date": "2025-11-10",
       "actual": 4505.7,
-      "predicted": 4021.473,
-      "prob_down": 0.8115
+      "predicted": 4031.695,
+      "prob_down": 0.8756
     },
     {
       "date": "2025-11-11",
       "actual": 4502.8,
-      "predicted": 4015.857,
-      "prob_down": 0.8115
+      "predicted": 4026.054,
+      "prob_down": 0.8756
     },
     {
       "date": "2025-11-12",
       "actual": 4552.7,
-      "predicted": 4110.638,
-      "prob_down": 0.8116
+      "predicted": 4121.021,
+      "prob_down": 0.8758
     },
     {
       "date": "2025-11-13",
       "actual": 4343.6,
-      "predicted": 4091.864,
-      "prob_down": 0.8118
+      "predicted": 4102.182,
+      "prob_down": 0.8759
     },
     {
       "date": "2025-11-14",
       "actual": 4386.3,
-      "predicted": 3993.949,
-      "prob_down": 0.8118
+      "predicted": 4004.065,
+      "prob_down": 0.8759
     },
     {
       "date": "2025-11-17",
       "actual": 4341.1,
-      "predicted": 3974.724,
-      "prob_down": 0.8118
+      "predicted": 3984.809,
+      "prob_down": 0.8759
     },
     {
       "date": "2025-11-18",
       "actual": 4329.6,
-      "predicted": 3966.96,
-      "prob_down": 0.8118
+      "predicted": 3977.031,
+      "prob_down": 0.8759
     },
     {
       "date": "2025-11-19",
       "actual": 4451.5,
-      "predicted": 3982.909,
-      "prob_down": 0.8118
+      "predicted": 3993.031,
+      "prob_down": 0.8759
     },
     {
       "date": "2025-11-20",
       "actual": 4496.1,
-      "predicted": 3960.761,
-      "prob_down": 0.8117
+      "predicted": 3970.842,
+      "prob_down": 0.8759
     },
     {
       "date": "2025-11-21",
       "actual": 4462.5,
-      "predicted": 3979.85,
-      "prob_down": 0.8117
+      "predicted": 3990.002,
+      "prob_down": 0.8759
     },
     {
       "date": "2025-11-24",
       "actual": 4460.7,
-      "predicted": 3994.218,
-      "prob_down": 0.8117
+      "predicted": 4004.427,
+      "prob_down": 0.8758
     },
     {
       "date": "2025-11-25",
       "actual": 4500.9,
-      "predicted": 4038.854,
-      "prob_down": 0.8118
+      "predicted": 4049.173,
+      "prob_down": 0.8759
     },
     {
       "date": "2025-11-26",
       "actual": 4614.7,
-      "predicted": 4063.333,
-      "prob_down": 0.8119
+      "predicted": 4073.714,
+      "prob_down": 0.8759
     },
     {
       "date": "2025-11-28",
       "actual": 4599.1,
-      "predicted": 4150.636,
-      "prob_down": 0.812
+      "predicted": 4161.199,
+      "prob_down": 0.8761
     },
     {
       "date": "2025-12-01",
       "actual": 4635.7,
-      "predicted": 4169.812,
-      "prob_down": 0.8122
+      "predicted": 4180.396,
+      "prob_down": 0.8762
     },
     {
       "date": "2025-12-02",
       "actual": 4623.7,
-      "predicted": 4116.937,
-      "prob_down": 0.8123
+      "predicted": 4127.412,
+      "prob_down": 0.8763
     },
     {
       "date": "2025-12-03",
       "actual": 4595.4,
-      "predicted": 4128.155,
-      "prob_down": 0.8125
+      "predicted": 4138.649,
+      "prob_down": 0.8764
     },
     {
       "date": "2025-12-04",
       "actual": 4765.8,
-      "predicted": 4138.209,
-      "prob_down": 0.8126
+      "predicted": 4148.71,
+      "prob_down": 0.8765
     },
     {
       "date": "2025-12-05",
       "actual": 4837.5,
-      "predicted": 4138.041,
-      "prob_down": 0.8128
+      "predicted": 4148.525,
+      "prob_down": 0.8766
     },
     {
       "date": "2025-12-08",
       "actual": 4913.4,
-      "predicted": 4113.248,
-      "prob_down": 0.8129
+      "predicted": 4123.656,
+      "prob_down": 0.8767
     },
     {
       "date": "2025-12-09",
       "actual": 4979.7,
-      "predicted": 4131.188,
-      "prob_down": 0.813
+      "predicted": 4141.613,
+      "prob_down": 0.8768
     },
     {
       "date": "2025-12-10",
       "actual": 5082.5,
-      "predicted": 4119.89,
-      "prob_down": 0.8131
+      "predicted": 4130.273,
+      "prob_down": 0.8768
     },
     {
       "date": "2025-12-11",
       "actual": 5082.6,
-      "predicted": 4205.857,
-      "prob_down": 0.8132
+      "predicted": 4216.375,
+      "prob_down": 0.8769
     },
     {
       "date": "2025-12-12",
       "actual": 5303.6,
-      "predicted": 4220.622,
-      "prob_down": 0.8134
+      "predicted": 4231.118,
+      "prob_down": 0.8771
     },
     {
       "date": "2025-12-15",
       "actual": 5318.4,
-      "predicted": 4227.202,
-      "prob_down": 0.8135
+      "predicted": 4237.664,
+      "prob_down": 0.8772
     },
     {
       "date": "2025-12-16",
       "actual": 4745.1,
-      "predicted": 4224.236,
-      "prob_down": 0.8136
+      "predicted": 4234.658,
+      "prob_down": 0.8773
     },
     {
       "date": "2025-12-17",
       "actual": 4652.6,
-      "predicted": 4264.652,
-      "prob_down": 0.8138
+      "predicted": 4275.131,
+      "prob_down": 0.8775
     },
     {
       "date": "2025-12-18",
       "actual": 4935.0,
-      "predicted": 4255.354,
-      "prob_down": 0.8139
+      "predicted": 4265.809,
+      "prob_down": 0.8776
     },
     {
       "date": "2025-12-19",
       "actual": 4950.8,
-      "predicted": 4277.437,
-      "prob_down": 0.8141
+      "predicted": 4287.935,
+      "prob_down": 0.8777
     },
     {
       "date": "2025-12-22",
       "actual": 4889.5,
-      "predicted": 4357.277,
-      "prob_down": 0.8143
+      "predicted": 4367.915,
+      "prob_down": 0.8779
     },
     {
       "date": "2025-12-23",
       "actual": 4979.8,
-      "predicted": 4392.429,
-      "prob_down": 0.8145
+      "predicted": 4403.097,
+      "prob_down": 0.8781
     },
     {
       "date": "2025-12-24",
       "actual": 5079.4,
-      "predicted": 4389.364,
-      "prob_down": 0.8147
+      "predicted": 4399.999,
+      "prob_down": 0.8782
     },
     {
       "date": "2025-12-26",
       "actual": 5031.0,
-      "predicted": 4437.75,
-      "prob_down": 0.8149
+      "predicted": 4448.456,
+      "prob_down": 0.8784
     },
     {
       "date": "2025-12-29",
       "actual": 5098.5,
-      "predicted": 4233.833,
-      "prob_down": 0.8149
+      "predicted": 4244.14,
+      "prob_down": 0.8785
     },
     {
       "date": "2025-12-30",
       "actual": 4948.4,
-      "predicted": 4275.381,
-      "prob_down": 0.815
+      "predicted": 4285.782,
+      "prob_down": 0.8785
     },
     {
       "date": "2025-12-31",
       "actual": 5046.3,
-      "predicted": 4231.308,
-      "prob_down": 0.815
+      "predicted": 4241.628,
+      "prob_down": 0.8786
     },
     {
       "date": "2026-01-02",
       "actual": 4905.9,
-      "predicted": 4220.117,
-      "prob_down": 0.815
+      "predicted": 4230.424,
+      "prob_down": 0.8786
     },
     {
       "date": "2026-01-05",
       "actual": 5009.5,
-      "predicted": 4338.893,
-      "prob_down": 0.8151
+      "predicted": 4349.418,
+      "prob_down": 0.8787
     },
     {
       "date": "2026-01-06",
       "actual": 4997.4,
-      "predicted": 4382.282,
-      "prob_down": 0.8153
+      "predicted": 4392.863,
+      "prob_down": 0.8788
     },
     {
       "date": "2026-01-07",
       "actual": 5080.9,
-      "predicted": 4349.471,
-      "prob_down": 0.8153
+      "predicted": 4359.97,
+      "prob_down": 0.8788
     },
     {
       "date": "2026-01-08",
       "actual": 5225.6,
-      "predicted": 4347.662,
-      "prob_down": 0.8154
+      "predicted": 4358.15,
+      "prob_down": 0.8789
     },
     {
       "date": "2026-01-09",
       "actual": 5176.3,
-      "predicted": 4386.761,
-      "prob_down": 0.8155
+      "predicted": 4397.333,
+      "prob_down": 0.879
     },
     {
       "date": "2026-01-12",
       "actual": 5226.2,
-      "predicted": 4497.519,
-      "prob_down": 0.8157
+      "predicted": 4508.287,
+      "prob_down": 0.8791
     },
     {
       "date": "2026-01-13",
       "actual": 5194.2,
-      "predicted": 4482.16,
-      "prob_down": 0.8158
+      "predicted": 4492.885,
+      "prob_down": 0.8792
     },
     {
       "date": "2026-01-14",
       "actual": 5247.9,
-      "predicted": 4517.662,
-      "prob_down": 0.8159
+      "predicted": 4528.458,
+      "prob_down": 0.8794
     },
     {
       "date": "2026-01-15",
       "actual": 5311.6,
-      "predicted": 4505.811,
-      "prob_down": 0.8161
+      "predicted": 4516.598,
+      "prob_down": 0.8795
     },
     {
       "date": "2026-01-16",
       "actual": 5123.7,
-      "predicted": 4478.11,
-      "prob_down": 0.8162
+      "predicted": 4488.852,
+      "prob_down": 0.8795
     },
     {
       "date": "2026-01-20",
       "actual": 5134.7,
-      "predicted": 4643.961,
-      "prob_down": 0.8164
+      "predicted": 4654.981,
+      "prob_down": 0.8797
     },
     {
       "date": "2026-01-21",
       "actual": 5078.7,
-      "predicted": 4713.55,
-      "prob_down": 0.8167
+      "predicted": 4724.689,
+      "prob_down": 0.8799
     },
     {
       "date": "2026-01-22",
       "actual": 5158.7,
-      "predicted": 4787.176,
-      "prob_down": 0.8169
+      "predicted": 4798.421,
+      "prob_down": 0.8802
     },
     {
       "date": "2026-01-23",
       "actual": 5103.7,
-      "predicted": 4851.392,
-      "prob_down": 0.8172
+      "predicted": 4862.71,
+      "prob_down": 0.8804
     },
     {
       "date": "2026-01-26",
       "actual": 5242.1,
-      "predicted": 4951.089,
-      "prob_down": 0.8176
+      "predicted": 4962.533,
+      "prob_down": 0.8807
     },
     {
       "date": "2026-01-27",
       "actual": 5179.1,
-      "predicted": 4950.743,
-      "prob_down": 0.8179
+      "predicted": 4962.107,
+      "prob_down": 0.881
     },
     {
       "date": "2026-01-28",
       "actual": 5125.8,
-      "predicted": 5165.432,
-      "prob_down": 0.8183
+      "predicted": 5177.111,
+      "prob_down": 0.8814
     },
     {
       "date": "2026-01-29",
       "actual": 5061.7,
-      "predicted": 5179.283,
-      "prob_down": 0.8187
+      "predicted": 5190.927,
+      "prob_down": 0.8817
     },
     {
       "date": "2026-01-30",
       "actual": 5002.2,
-      "predicted": 4620.855,
-      "prob_down": 0.8185
+      "predicted": 4631.479,
+      "prob_down": 0.8817
     },
     {
       "date": "2026-02-02",
       "actual": 5008.2,
-      "predicted": 4530.829,
-      "prob_down": 0.8184
+      "predicted": 4541.316,
+      "prob_down": 0.8817
     },
     {
       "date": "2026-02-03",
       "actual": 4896.2,
-      "predicted": 4805.797,
-      "prob_down": 0.8186
+      "predicted": 4816.783,
+      "prob_down": 0.8818
     },
     {
       "date": "2026-02-04",
       "actual": 4605.7,
-      "predicted": 4821.141,
-      "prob_down": 0.8187
+      "predicted": 4832.118,
+      "prob_down": 0.8819
     },
     {
       "date": "2026-02-05",
       "actual": 4574.9,
-      "predicted": 4761.474,
-      "prob_down": 0.8187
+      "predicted": 4772.32,
+      "prob_down": 0.882
     },
     {
       "date": "2026-02-06",
       "actual": 4407.3,
-      "predicted": 4849.391,
-      "prob_down": 0.8188
+      "predicted": 4860.36,
+      "prob_down": 0.8821
     },
     {
       "date": "2026-02-09",
       "actual": 4402.0,
-      "predicted": 4946.265,
-      "prob_down": 0.819
+      "predicted": 4957.363,
+      "prob_down": 0.8822
     },
     {
       "date": "2026-02-10",
       "actual": 4552.3,
-      "predicted": 4899.024,
-      "prob_down": 0.8191
+      "predicted": 4910.006,
+      "prob_down": 0.8823
     },
     {
       "date": "2026-02-11",
       "actual": 4376.3,
-      "predicted": 4964.602,
-      "prob_down": 0.8192
+      "predicted": 4975.675,
+      "prob_down": 0.8824
     },
     {
       "date": "2026-02-12",
       "actual": 4492.5,
-      "predicted": 4818.395,
-      "prob_down": 0.8192
+      "predicted": 4829.219,
+      "prob_down": 0.8825
     },
     {
       "date": "2026-02-13",
       "actual": 4526.0,
-      "predicted": 4913.643,
-      "prob_down": 0.8192
+      "predicted": 4924.662,
+      "prob_down": 0.8826
     },
     {
       "date": "2026-02-17",
       "actual": 4647.6,
-      "predicted": 4776.937,
-      "prob_down": 0.8192
+      "predicted": 4787.741,
+      "prob_down": 0.8826
     },
     {
       "date": "2026-02-18",
       "actual": 4813.1,
-      "predicted": 4877.78,
-      "prob_down": 0.8193
+      "predicted": 4888.792,
+      "prob_down": 0.8827
     },
     {
       "date": "2026-02-19",
       "actual": 4679.7,
-      "predicted": 4865.972,
-      "prob_down": 0.8193
+      "predicted": 4876.993,
+      "prob_down": 0.8827
     },
     {
       "date": "2026-02-20",
       "actual": 4684.7,
-      "predicted": 4947.201,
-      "prob_down": 0.8194
+      "predicted": 4958.388,
+      "prob_down": 0.8828
     },
     {
       "date": "2026-02-23",
       "actual": 4684.7,
-      "predicted": 5087.928,
-      "prob_down": 0.8196
+      "predicted": 5099.378,
+      "prob_down": 0.883
     },
     {
       "date": "2026-02-24",
       "actual": 4777.2,
-      "predicted": 5039.768,
-      "prob_down": 0.8196
+      "predicted": 5051.155,
+      "prob_down": 0.8831
     },
     {
       "date": "2026-02-25",
       "actual": 4818.0,
-      "predicted": 5088.164,
-      "prob_down": 0.8198
+      "predicted": 5099.662,
+      "prob_down": 0.8832
     },
     {
       "date": "2026-02-26",
       "actual": 4787.4,
-      "predicted": 5056.845,
-      "prob_down": 0.8199
+      "predicted": 5068.319,
+      "prob_down": 0.8833
     },
     {
       "date": "2026-02-27",
       "actual": 4767.4,
-      "predicted": 5108.952,
-      "prob_down": 0.82
+      "predicted": 5120.556,
+      "prob_down": 0.8835
     },
     {
       "date": "2026-03-02",
       "actual": 4850.1,
-      "predicted": 5170.775,
-      "prob_down": 0.8201
+      "predicted": 5182.507,
+      "prob_down": 0.8836
     },
     {
       "date": "2026-03-03",
       "actual": 4823.6,
-      "predicted": 4987.809,
-      "prob_down": 0.8201
+      "predicted": 4999.254,
+      "prob_down": 0.8836
     },
     {
       "date": "2026-03-04",
       "actual": 4808.3,
-      "predicted": 4998.498,
-      "prob_down": 0.8201
+      "predicted": 5010.009,
+      "prob_down": 0.8836
     },
     {
       "date": "2026-03-05",
       "actual": 4879.6,
-      "predicted": 4944.029,
-      "prob_down": 0.8201
+      "predicted": 4955.46,
+      "prob_down": 0.8836
     },
     {
       "date": "2026-03-06",
       "actual": 4828.8,
-      "predicted": 5021.961,
-      "prob_down": 0.8201
+      "predicted": 5033.523,
+      "prob_down": 0.8837
     },
     {
       "date": "2026-03-09",
       "actual": 4719.6,
-      "predicted": 4968.479,
-      "prob_down": 0.8201
+      "predicted": 4979.958,
+      "prob_down": 0.8836
     },
     {
       "date": "2026-03-10",
       "actual": 4753.0,
-      "predicted": 5103.206,
-      "prob_down": 0.8202
+      "predicted": 5114.917,
+      "prob_down": 0.8837
     },
     {
       "date": "2026-03-11",
       "actual": 4724.0,
-      "predicted": 5041.871,
-      "prob_down": 0.8202
+      "predicted": 5053.462,
+      "prob_down": 0.8837
     },
     {
       "date": "2026-03-12",
       "actual": 4740.9,
-      "predicted": 4990.036,
-      "prob_down": 0.8202
+      "predicted": 5001.534,
+      "prob_down": 0.8836
     },
     {
       "date": "2026-03-13",
       "actual": 4693.7,
-      "predicted": 4927.735,
-      "prob_down": 0.8202
+      "predicted": 4939.159,
+      "prob_down": 0.8835
     },
     {
       "date": "2026-03-16",
       "actual": 4608.4,
-      "predicted": 4869.941,
-      "prob_down": 0.8201
+      "predicted": 4881.313,
+      "prob_down": 0.8834
     },
     {
       "date": "2026-03-17",
       "actual": 4561.5,
-      "predicted": 4875.905,
-      "prob_down": 0.8201
+      "predicted": 4887.325,
+      "prob_down": 0.8833
     },
     {
       "date": "2026-03-18",
       "actual": 4629.6,
-      "predicted": 4767.05,
-      "prob_down": 0.8199
+      "predicted": 4778.296,
+      "prob_down": 0.8832
     },
     {
       "date": "2026-03-19",
       "actual": 4644.5,
-      "predicted": 4484.544,
-      "prob_down": 0.8196
+      "predicted": 4495.307,
+      "prob_down": 0.8829
     },
     {
       "date": "2026-03-20",
       "actual": 4533.3,
-      "predicted": 4454.943,
-      "prob_down": 0.8194
+      "predicted": 4465.674,
+      "prob_down": 0.8826
     },
     {
       "date": "2026-03-23",
       "actual": 4568.5,
-      "predicted": 4292.206,
-      "prob_down": 0.819
+      "predicted": 4302.648,
+      "prob_down": 0.8822
     },
     {
       "date": "2026-03-24",
       "actual": 4694.3,
-      "predicted": 4287.535,
-      "prob_down": 0.8187
+      "predicted": 4297.969,
+      "prob_down": 0.8818
     },
     {
       "date": "2026-03-25",
       "actual": 4710.9,
-      "predicted": 4434.324,
-      "prob_down": 0.8186
+      "predicted": 4445.042,
+      "prob_down": 0.8815
     },
     {
       "date": "2026-03-26",
       "actual": 4730.7,
-      "predicted": 4263.337,
-      "prob_down": 0.8182
+      "predicted": 4273.705,
+      "prob_down": 0.8812
     },
     {
       "date": "2026-03-27",
       "actual": 4728.7,
-      "predicted": 4376.941,
-      "prob_down": 0.818
+      "predicted": 4387.52,
+      "prob_down": 0.8809
     },
     {
       "date": "2026-03-30",
       "actual": 4686.7,
-      "predicted": 4409.923,
-      "prob_down": 0.8178
+      "predicted": 4420.588,
+      "prob_down": 0.8807
     },
     {
       "date": "2026-03-31",
       "actual": 4706.7,
-      "predicted": 4528.604,
-      "prob_down": 0.8177
+      "predicted": 4539.512,
+      "prob_down": 0.8805
     },
     {
       "date": "2026-04-01",
       "actual": 4685.3,
-      "predicted": 4689.878,
-      "prob_down": 0.8178
+      "predicted": 4701.065,
+      "prob_down": 0.8805
     },
     {
       "date": "2026-04-02",
       "actual": 4561.9,
-      "predicted": 4559.905,
-      "prob_down": 0.8177
+      "predicted": 4570.86,
+      "prob_down": 0.8804
     },
     {
       "date": "2026-04-06",
       "actual": 4558.0,
-      "predicted": 4564.772,
-      "prob_down": 0.8176
+      "predicted": 4575.758,
+      "prob_down": 0.8803
     },
     {
       "date": "2026-04-07",
       "actual": 4511.2,
-      "predicted": 4564.757,
-      "prob_down": 0.8176
+      "predicted": 4575.755,
+      "prob_down": 0.8802
     },
     {
       "date": "2026-04-08",
       "actual": 4535.3,
-      "predicted": 4654.771,
-      "prob_down": 0.8177
+      "predicted": 4665.954,
+      "prob_down": 0.8802
     },
     {
       "date": "2026-04-09",
       "actual": 4542.5,
-      "predicted": 4694.347,
-      "prob_down": 0.8178
+      "predicted": 4705.587,
+      "prob_down": 0.8803
     },
     {
       "date": "2026-04-10",
       "actual": 4523.2,
-      "predicted": 4664.356,
-      "prob_down": 0.8178
+      "predicted": 4675.518,
+      "prob_down": 0.8803
     },
     {
       "date": "2026-04-13",
       "actual": 4502.3,
-      "predicted": 4644.711,
-      "prob_down": 0.8178
+      "predicted": 4655.808,
+      "prob_down": 0.8804
     },
     {
       "date": "2026-04-14",
       "actual": 4448.4,
-      "predicted": 4725.074,
-      "prob_down": 0.8179
+      "predicted": 4736.287,
+      "prob_down": 0.8805
     },
     {
       "date": "2026-04-15",
       "actual": 4499.3,
-      "predicted": 4699.073,
-      "prob_down": 0.818
+      "predicted": 4710.176,
+      "prob_down": 0.8806
     },
     {
       "date": "2026-04-16",
       "actual": 4593.0,
-      "predicted": 4684.007,
-      "prob_down": 0.818
+      "predicted": 4695.02,
+      "prob_down": 0.8807
     },
     {
       "date": "2026-04-17",
       "actual": 4506.3,
-      "predicted": 4753.273,
-      "prob_down": 0.8181
+      "predicted": 4764.361,
+      "prob_down": 0.8808
     },
     {
       "date": "2026-04-20",
       "actual": 4519.9,
-      "predicted": 4703.645,
-      "prob_down": 0.8181
+      "predicted": 4714.576,
+      "prob_down": 0.8809
     },
     {
       "date": "2026-04-21",
       "actual": 4466.9,
-      "predicted": 4597.229,
-      "prob_down": 0.8181
+      "predicted": 4607.921,
+      "prob_down": 0.8809
     },
     {
       "date": "2026-04-22",
       "actual": 4505.0,
-      "predicted": 4629.732,
-      "prob_down": 0.8181
+      "predicted": 4640.452,
+      "prob_down": 0.881
     },
     {
       "date": "2026-04-23",
       "actual": 4365.3,
-      "predicted": 4601.491,
-      "prob_down": 0.8181
+      "predicted": 4612.12,
+      "prob_down": 0.881
     },
     {
       "date": "2026-04-24",
       "actual": 4363.4,
-      "predicted": 4617.961,
-      "prob_down": 0.8181
+      "predicted": 4628.582,
+      "prob_down": 0.881
     },
     {
       "date": "2026-04-27",
       "actual": 4286.4,
-      "predicted": 4572.022,
-      "prob_down": 0.818
+      "predicted": 4582.513,
+      "prob_down": 0.881
     },
     {
       "date": "2026-04-28",
       "actual": 4133.3,
-      "predicted": 4489.029,
-      "prob_down": 0.8179
+      "predicted": 4499.341,
+      "prob_down": 0.8809
     },
     {
       "date": "2026-04-29",
       "actual": 4114.0,
-      "predicted": 4443.491,
-      "prob_down": 0.8177
+      "predicted": 4453.691,
+      "prob_down": 0.8808
     },
     {
       "date": "2026-04-30",
       "actual": 4238.8,
-      "predicted": 4509.931,
-      "prob_down": 0.8177
+      "predicted": 4520.216,
+      "prob_down": 0.8808
     },
     {
       "date": "2026-05-01",
       "actual": 4351.6,
-      "predicted": 4524.524,
-      "prob_down": 0.8176
+      "predicted": 4534.781,
+      "prob_down": 0.8807
     },
     {
       "date": "2026-05-04",
       "actual": 4354.4,
-      "predicted": 4416.34,
-      "prob_down": 0.8175
+      "predicted": 4426.35,
+      "prob_down": 0.8806
     },
     {
       "date": "2026-05-05",
       "actual": 4381.4,
-      "predicted": 4450.756,
-      "prob_down": 0.8174
+      "predicted": 4460.796,
+      "prob_down": 0.8805
     },
     {
       "date": "2026-05-06",
       "actual": 4245.9,
-      "predicted": 4573.349,
-      "prob_down": 0.8174
+      "predicted": 4583.547,
+      "prob_down": 0.8805
     },
     {
       "date": "2026-05-07",
       "actual": 4202.7,
-      "predicted": 4589.509,
-      "prob_down": 0.8174
+      "predicted": 4599.67,
+      "prob_down": 0.8806
     },
     {
       "date": "2026-05-08",
       "actual": 4149.4,
-      "predicted": 4608.755,
-      "prob_down": 0.8174
+      "predicted": 4618.889,
+      "prob_down": 0.8806
     },
     {
       "date": "2026-05-11",
       "actual": 4008.8,
-      "predicted": 4606.755,
-      "prob_down": 0.8174
+      "predicted": 4616.816,
+      "prob_down": 0.8806
     },
     {
       "date": "2026-05-12",
       "actual": 4047.6,
-      "predicted": 4565.81,
-      "prob_down": 0.8174
+      "predicted": 4575.758,
+      "prob_down": 0.8806
     },
     {
       "date": "2026-05-13",
       "actual": 4096.3,
-      "predicted": 4585.266,
-      "prob_down": 0.8174
+      "predicted": 4595.215,
+      "prob_down": 0.8806
     },
     {
       "date": "2026-05-14",
       "actual": 4038.9,
-      "predicted": 4564.407,
-      "prob_down": 0.8173
+      "predicted": 4574.299,
+      "prob_down": 0.8806
     },
     {
       "date": "2026-05-15",
       "actual": 4038.5,
-      "predicted": 4444.282,
-      "prob_down": 0.8172
+      "predicted": 4453.949,
+      "prob_down": 0.8805
     },
     {
       "date": "2026-05-18",
       "actual": 4082.4,
-      "predicted": 4440.594,
-      "prob_down": 0.8171
+      "predicted": 4450.244,
+      "prob_down": 0.8804
     },
     {
       "date": "2026-05-19",
       "actual": 4125.7,
-      "predicted": 4395.154,
-      "prob_down": 0.817
+      "predicted": 4404.714,
+      "prob_down": 0.8803
     },
     {
       "date": "2026-05-20",
       "actual": 4167.5,
-      "predicted": 4418.781,
-      "prob_down": 0.8169
+      "predicted": 4428.382,
+      "prob_down": 0.8802
     },
     {
       "date": "2026-05-21",
       "actual": 4157.4,
-      "predicted": 4425.93,
-      "prob_down": 0.8168
+      "predicted": 4435.533,
+      "prob_down": 0.8801
     },
     {
       "date": "2026-05-22",
       "actual": 4082.4,
-      "predicted": 4407.256,
-      "prob_down": 0.8167
+      "predicted": 4416.823,
+      "prob_down": 0.88
     },
     {
       "date": "2026-05-26",
       "actual": 4140.8,
-      "predicted": 4387.024,
-      "prob_down": 0.8166
+      "predicted": 4396.554,
+      "prob_down": 0.8799
     },
     {
       "date": "2026-05-27",
       "actual": 4113.7,
-      "predicted": 4334.651,
-      "prob_down": 0.8164
+      "predicted": 4344.103,
+      "prob_down": 0.8798
     },
     {
       "date": "2026-05-28",
       "actual": 4005.7,
-      "predicted": 4384.353,
-      "prob_down": 0.8163
+      "predicted": 4393.896,
+      "prob_down": 0.8797
     },
     {
       "date": "2026-05-29",
       "actual": 4069.7,
-      "predicted": 4475.673,
-      "prob_down": 0.8163
+      "predicted": 4485.364,
+      "prob_down": 0.8797
     },
     {
       "date": "2026-06-01",
       "actual": 4051.8,
-      "predicted": 4391.234,
-      "prob_down": 0.8162
+      "predicted": 4400.772,
+      "prob_down": 0.8797
     },
     {
       "date": "2026-06-02",
       "actual": 3992.1,
-      "predicted": 4404.522,
-      "prob_down": 0.8162
+      "predicted": 4414.087,
+      "prob_down": 0.8796
     },
     {
       "date": "2026-06-03",
       "actual": 4018.8,
-      "predicted": 4352.94,
-      "prob_down": 0.8161
+      "predicted": 4362.429,
+      "prob_down": 0.8796
     },
     {
       "date": "2026-06-04",
       "actual": 4015.9,
-      "predicted": 4390.11,
-      "prob_down": 0.816
+      "predicted": 4399.682,
+      "prob_down": 0.8795
     },
     {
       "date": "2026-06-05",
       "actual": 4076.4,
-      "predicted": 4254.141,
-      "prob_down": 0.8158
+      "predicted": 4263.469,
+      "prob_down": 0.8794
     },
     {
       "date": "2026-06-08",
       "actual": 4151.9,
-      "predicted": 4252.468,
-      "prob_down": 0.8157
+      "predicted": 4261.833,
+      "prob_down": 0.8793
     },
     {
       "date": "2026-06-09",
       "actual": 4050.2,
-      "predicted": 4177.668,
-      "prob_down": 0.8155
+      "predicted": 4186.92,
+      "prob_down": 0.8791
     },
     {
       "date": "2026-06-10",
       "actual": 4070.8,
-      "predicted": 4028.806,
-      "prob_down": 0.8151
+      "predicted": 4037.813,
+      "prob_down": 0.8789
     },
     {
       "date": "2026-06-11",
       "actual": 4077.0,
-      "predicted": 4010.361,
-      "prob_down": 0.8148
+      "predicted": 4019.382,
+      "prob_down": 0.8786
     },
     {
       "date": "2026-06-12",
       "actual": 4038.7,
-      "predicted": 4132.293,
-      "prob_down": 0.8146
+      "predicted": 4141.541,
+      "prob_down": 0.8784
     },
     {
       "date": "2026-06-15",
       "actual": 4036.3,
-      "predicted": 4242.409,
-      "prob_down": 0.8145
+      "predicted": 4251.831,
+      "prob_down": 0.8783
     },
     {
       "date": "2026-06-16",
       "actual": 4100.1,
-      "predicted": 4245.223,
-      "prob_down": 0.8144
+      "predicted": 4254.624,
+      "prob_down": 0.8783
     },
     {
       "date": "2026-06-17",
       "actual": 4107.0,
-      "predicted": 4271.586,
-      "prob_down": 0.8144
+      "predicted": 4281.016,
+      "prob_down": 0.8782
     },
     {
       "date": "2026-06-18",
       "actual": 4090.5,
-      "predicted": 4139.58,
-      "prob_down": 0.8142
+      "predicted": 4148.83,
+      "prob_down": 0.8781
     },
     {
       "date": "2026-06-22",
       "actual": 4152.6,
-      "predicted": 4097.611,
-      "prob_down": 0.814
+      "predicted": 4106.835,
+      "prob_down": 0.878
     },
     {
       "date": "2026-06-23",
       "actual": 4305.2,
-      "predicted": 4045.846,
-      "prob_down": 0.8138
+      "predicted": 4055.037,
+      "prob_down": 0.8778
     },
     {
       "date": "2026-06-24",
       "actual": 4299.6,
-      "predicted": 3909.053,
-      "prob_down": 0.8135
+      "predicted": 3918.093,
+      "prob_down": 0.8775
     },
     {
       "date": "2026-06-25",
       "actual": 4399.7,
-      "predicted": 3947.187,
-      "prob_down": 0.8132
+      "predicted": 3956.374,
+      "prob_down": 0.8773
     },
     {
       "date": "2026-06-26",
       "actual": 4419.7,
-      "predicted": 3994.927,
-      "prob_down": 0.813
+      "predicted": 4004.264,
+      "prob_down": 0.8771
     },
     {
       "date": "2026-06-29",
       "actual": 4441.1,
-      "predicted": 3939.199,
-      "prob_down": 0.8128
+      "predicted": 3948.47,
+      "prob_down": 0.8769
     },
     {
       "date": "2026-06-30",
       "actual": 4467.5,
-      "predicted": 3939.037,
-      "prob_down": 0.8125
+      "predicted": 3948.332,
+      "prob_down": 0.8767
     },
     {
       "date": "2026-07-01",
       "actual": 4420.4,
-      "predicted": 3982.033,
-      "prob_down": 0.8123
+      "predicted": 3991.42,
+      "prob_down": 0.8765
     },
     {
       "date": "2026-07-02",
       "actual": 4437.3,
-      "predicted": 4024.384,
-      "prob_down": 0.8122
+      "predicted": 4033.841,
+      "prob_down": 0.8764
     },
     {
       "date": "2026-07-06",
       "actual": 4473.7,
-      "predicted": 4065.208,
-      "prob_down": 0.8121
+      "predicted": 4074.721,
+      "prob_down": 0.8763
     },
     {
       "date": "2026-07-07",
       "actual": 4420.6,
-      "predicted": 4055.392,
-      "prob_down": 0.8121
+      "predicted": 4064.861,
+      "prob_down": 0.8763
     },
     {
       "date": "2026-07-08",
       "actual": 4545.3,
-      "predicted": 3982.317,
-      "prob_down": 0.8119
+      "predicted": 3991.632,
+      "prob_down": 0.8761
     },
     {
       "date": "2026-07-09",
       "actual": 4571.4,
-      "predicted": 4039.328,
-      "prob_down": 0.8118
+      "predicted": 4048.739,
+      "prob_down": 0.8761
     },
     {
       "date": "2026-07-10",
       "actual": 4680.6,
-      "predicted": 4012.94,
-      "prob_down": 0.8117
+      "predicted": 4022.285,
+      "prob_down": 0.876
     },
     {
       "date": "2026-07-13",
       "actual": 4697.8,
-      "predicted": 3907.726,
-      "prob_down": 0.8115
+      "predicted": 3916.85,
+      "prob_down": 0.8758
     },
     {
       "date": "2026-07-14",
       "actual": 4694.5,
-      "predicted": 3970.27,
-      "prob_down": 0.8114
+      "predicted": 3979.5,
+      "prob_down": 0.8757
     },
     {
       "date": "2026-07-15",
       "actual": 4653.3,
-      "predicted": 3952.909,
-      "prob_down": 0.8113
+      "predicted": 3962.078,
+      "prob_down": 0.8756
     },
     {
       "date": "2026-07-16",
       "actual": 4664.0,
-      "predicted": 3894.812,
-      "prob_down": 0.8111
+      "predicted": 3903.844,
+      "prob_down": 0.8755
     },
     {
       "date": "2026-07-17",
       "actual": 4529.9,
-      "predicted": 3921.006,
-      "prob_down": 0.811
+      "predicted": 3930.057,
+      "prob_down": 0.8754
     },
     {
       "date": "2026-07-20",
       "actual": 4481.5,
-      "predicted": 3918.321,
-      "prob_down": 0.8108
+      "predicted": 3927.341,
+      "prob_down": 0.8753
     },
     {
       "date": "2026-07-21",
       "actual": 4396.4,
-      "predicted": 3977.442,
-      "prob_down": 0.8107
+      "predicted": 3986.549,
+      "prob_down": 0.8752
     },
     {
       "date": "2026-07-22",
       "actual": 4414.6,
-      "predicted": 4051.123,
-      "prob_down": 0.8107
+      "predicted": 4060.327,
+      "prob_down": 0.8752
     },
     {
       "date": "2026-07-23",
       "actual": 4539.9,
-      "predicted": 3951.97,
-      "prob_down": 0.8106
+      "predicted": 3960.958,
+      "prob_down": 0.8751
     },
     {
       "date": "2026-07-24",
       "actual": 4476.6,
-      "predicted": 3972.144,
-      "prob_down": 0.8105
+      "predicted": 3981.161,
+      "prob_down": 0.875
     },
     {
       "date": "2026-07-27",
       "actual": 4439.0,
-      "predicted": 3978.261,
-      "prob_down": 0.8104
+      "predicted": 3987.288,
+      "prob_down": 0.8749
     },
     {
       "date": "2026-07-28",
       "actual": 4460.7,
-      "predicted": 3940.973,
-      "prob_down": 0.8103
+      "predicted": 3949.94,
+      "prob_down": 0.8749
     },
     {
       "date": "2026-07-29",
       "actual": 4407.3,
-      "predicted": 3938.732,
-      "prob_down": 0.8102
+      "predicted": 3947.667,
+      "prob_down": 0.8748
     },
     {
       "date": "2026-07-30",
       "actual": 4408.9,
-      "predicted": 4001.007,
-      "prob_down": 0.8102
+      "predicted": 4010.026,
+      "prob_down": 0.8748
     },
     {
       "date": "2026-07-31",
       "actual": 4351.9,
-      "predicted": 4007.726,
-      "prob_down": 0.8102
+      "predicted": 4016.692,
+      "prob_down": 0.8747
     },
     {
       "date": "2026-08-03",
       "actual": 4332.8,
-      "predicted": 3991.608,
-      "prob_down": 0.8102
+      "predicted": 4000.484,
+      "prob_down": 0.8747
     },
     {
       "date": "2026-08-04",
       "actual": 4387.5,
-      "predicted": 4052.142,
-      "prob_down": 0.8102
+      "predicted": 4061.047,
+      "prob_down": 0.8748
     },
     {
       "date": "2026-08-05",
       "actual": 4399.7,
-      "predicted": 4200.834,
-      "prob_down": 0.8104
+      "predicted": 4209.91,
+      "prob_down": 0.875
     },
     {
       "date": "2026-08-06",
       "actual": 4424.9,
-      "predicted": 4195.119,
-      "prob_down": 0.8105
+      "predicted": 4204.107,
+      "prob_down": 0.8751
     },
     {
       "date": "2026-08-07",
       "actual": 4383.9,
-      "predicted": 4292.438,
-      "prob_down": 0.8108
+      "predicted": 4301.525,
+      "prob_down": 0.8754
     },
     {
       "date": "2026-08-10",
       "actual": 4376.4,
-      "predicted": 4311.58,
-      "prob_down": 0.8111
+      "predicted": 4320.629,
+      "prob_down": 0.8756
     },
     {
       "date": "2026-08-11",
       "actual": 4318.4,
-      "predicted": 4332.073,
-      "prob_down": 0.8114
+      "predicted": 4341.121,
+      "prob_down": 0.8759
     },
     {
       "date": "2026-08-12",
       "actual": 4298.0,
-      "predicted": 4357.438,
-      "prob_down": 0.8117
+      "predicted": 4366.517,
+      "prob_down": 0.8761
     },
     {
       "date": "2026-08-13",
       "actual": 4321.2,
-      "predicted": 4311.175,
-      "prob_down": 0.812
+      "predicted": 4320.182,
+      "prob_down": 0.8764
     },
     {
       "date": "2026-08-14",
       "actual": 4168.4,
-      "predicted": 4327.356,
-      "prob_down": 0.8122
+      "predicted": 4336.385,
+      "prob_down": 0.8766
     },
     {
       "date": "2026-08-17",
       "actual": 4179.7,
-      "predicted": 4362.561,
-      "prob_down": 0.8125
+      "predicted": 4371.629,
+      "prob_down": 0.8768
     },
     {
       "date": "2026-08-18",
       "actual": 4186.7,
-      "predicted": 4310.562,
-      "prob_down": 0.8127
+      "predicted": 4319.537,
+      "prob_down": 0.877
     },
     {
       "date": "2026-08-19",
       "actual": 4202.3,
-      "predicted": 4431.868,
-      "prob_down": 0.813
+      "predicted": 4441.027,
+      "prob_down": 0.8772
     },
     {
       "date": "2026-08-20",
       "actual": 4162.3,
-      "predicted": 4457.021,
-      "prob_down": 0.8133
+      "predicted": 4466.184,
+      "prob_down": 0.8775
     },
     {
       "date": "2026-08-21",
       "actual": 4156.8,
-      "predicted": 4563.117,
-      "prob_down": 0.8136
+      "predicted": 4572.416,
+      "prob_down": 0.8777
     },
     {
       "date": "2026-08-24",
       "actual": 4187.1,
-      "predicted": 4579.512,
-      "prob_down": 0.814
+      "predicted": 4588.816,
+      "prob_down": 0.878
     },
     {
       "date": "2026-08-25",
       "actual": 4140.7,
-      "predicted": 4575.945,
-      "prob_down": 0.8143
+      "predicted": 4585.249,
+      "prob_down": 0.8783
     },
     {
       "date": "2026-08-26",
       "actual": 4157.0,
-      "predicted": 4535.497,
-      "prob_down": 0.8145
+      "predicted": 4544.752,
+      "prob_down": 0.8785
     },
     {
       "date": "2026-08-27",
       "actual": 4216.3,
-      "predicted": 4545.665,
-      "prob_down": 0.8147
+      "predicted": 4554.958,
+      "prob_down": 0.8787
     },
     {
       "date": "2026-08-28",
       "actual": 4190.6,
-      "predicted": 4414.842,
-      "prob_down": 0.8148
+      "predicted": 4423.952,
+      "prob_down": 0.8788
     },
     {
       "date": "2026-08-31",
       "actual": 4177.3,
-      "predicted": 4367.637,
-      "prob_down": 0.8149
+      "predicted": 4376.693,
+      "prob_down": 0.8788
     },
     {
       "date": "2026-09-01",
       "actual": 4107.9,
-      "predicted": 4284.773,
-      "prob_down": 0.8149
+      "predicted": 4293.702,
+      "prob_down": 0.8787
     },
     {
       "date": "2026-09-02",
       "actual": 4170.1,
-      "predicted": 4302.609,
-      "prob_down": 0.8149
+      "predicted": 4311.574,
+      "prob_down": 0.8787
     },
     {
       "date": "2026-09-03",
       "actual": 4181.1,
-      "predicted": 4424.751,
-      "prob_down": 0.815
+      "predicted": 4433.882,
+      "prob_down": 0.8787
     },
     {
       "date": "2026-09-04",
       "actual": 4160.1,
-      "predicted": 4363.101,
-      "prob_down": 0.815
+      "predicted": 4372.093,
+      "prob_down": 0.8787
     },
     {
       "date": "2026-09-08",
       "actual": 4142.6,
-      "predicted": 4326.531,
-      "prob_down": 0.8149
+      "predicted": 4335.421,
+      "prob_down": 0.8787
     },
     {
       "date": "2026-09-09",
       "actual": 4150.0,
-      "predicted": 4347.748,
-      "prob_down": 0.8149
+      "predicted": 4356.628,
+      "prob_down": 0.8786
     },
     {
       "date": "2026-09-10",
       "actual": 4060.4,
-      "predicted": 4295.815,
-      "prob_down": 0.8148
+      "predicted": 4304.558,
+      "prob_down": 0.8785
     },
     {
       "date": "2026-09-11",
       "actual": 4007.9,
-      "predicted": 4297.49,
-      "prob_down": 0.8148
+      "predicted": 4306.207,
+      "prob_down": 0.8784
     },
     {
       "date": "2026-09-14",
       "actual": 4038.4,
-      "predicted": 4242.1,
-      "prob_down": 0.8147
+      "predicted": 4250.692,
+      "prob_down": 0.8783
     },
     {
       "date": "2026-09-15",
       "actual": 4074.6,
-      "predicted": 4223.676,
-      "prob_down": 0.8145
+      "predicted": 4232.218,
+      "prob_down": 0.8782
     },
     {
       "date": "2026-09-16",
       "actual": 4051.6,
-      "predicted": 4277.166,
-      "prob_down": 0.8144
+      "predicted": 4285.78,
+      "prob_down": 0.878
     },
     {
       "date": "2026-09-17",
       "actual": 4031.4,
-      "predicted": 4289.19,
-      "prob_down": 0.8144
+      "predicted": 4297.843,
+      "prob_down": 0.8779
     },
     {
       "date": "2026-09-18",
       "actual": 3898.9,
-      "predicted": 4313.848,
-      "prob_down": 0.8143
+      "predicted": 4322.541,
+      "prob_down": 0.8778
     },
     {
       "date": "2026-09-21",
       "actual": 3969.6,
-      "predicted": 4273.973,
-      "prob_down": 0.8142
+      "predicted": 4282.617,
+      "prob_down": 0.8777
     },
     {
       "date": "2026-09-22",
       "actual": 3940.4,
-      "predicted": 4266.748,
-      "prob_down": 0.8141
+      "predicted": 4275.407,
+      "prob_down": 0.8776
     },
     {
       "date": "2026-09-23",
       "actual": 4073.0,
-      "predicted": 4210.333,
-      "prob_down": 0.814
+      "predicted": 4218.916,
+      "prob_down": 0.8775
     },
     {
       "date": "2026-09-24",
       "actual": 4113.5,
-      "predicted": 4190.606,
-      "prob_down": 0.8139
+      "predicted": 4199.173,
+      "prob_down": 0.8773
     },
     {
       "date": "2026-09-25",
       "actual": 4074.9,
-      "predicted": 4213.376,
-      "prob_down": 0.8138
+      "predicted": 4221.987,
+      "prob_down": 0.8771
     },
     {
       "date": "2026-09-28",
       "actual": 4114.5,
-      "predicted": 4064.648,
-      "prob_down": 0.8135
+      "predicted": 4073.014,
+      "prob_down": 0.8768
     },
     {
       "date": "2026-09-29",
       "actual": 4030.2,
-      "predicted": 4075.945,
-      "prob_down": 0.8133
+      "predicted": 4084.335,
+      "prob_down": 0.8766
     },
     {
       "date": "2026-09-30",
       "actual": 4000.5,
-      "predicted": 4083.052,
-      "prob_down": 0.813
+      "predicted": 4091.447,
+      "prob_down": 0.8763
     },
     {
       "date": "2026-10-01",
       "actual": 3885.3,
-      "predicted": 4098.533,
-      "prob_down": 0.8128
+      "predicted": 4106.963,
+      "prob_down": 0.8761
     },
     {
       "date": "2026-10-02",
       "actual": 3886.3,
-      "predicted": 4059.797,
-      "prob_down": 0.8126
+      "predicted": 4068.171,
+      "prob_down": 0.8758
     },
     {
       "date": "2026-10-05",
       "actual": 3853.0,
-      "predicted": 4054.702,
-      "prob_down": 0.8123
+      "predicted": 4063.065,
+      "prob_down": 0.8756
     },
     {
       "date": "2026-10-06",
       "actual": 3864.2,
-      "predicted": 4084.483,
-      "prob_down": 0.8121
+      "predicted": 4092.887,
+      "prob_down": 0.8753
     },
     {
       "date": "2026-10-07",
       "actual": 3741.9,
-      "predicted": 4039.452,
-      "prob_down": 0.8118
+      "predicted": 4047.781,
+      "prob_down": 0.8751
     },
     {
       "date": "2026-10-08",
       "actual": 3685.5,
-      "predicted": 4055.558,
-      "prob_down": 0.8116
+      "predicted": 4063.926,
+      "prob_down": 0.8749
     },
     {
       "date": "2026-10-09",
       "actual": 3515.4,
-      "predicted": 4113.548,
-      "prob_down": 0.8115
+      "predicted": 4122.015,
+      "prob_down": 0.8748
     },
     {
       "date": "2026-10-12",
       "actual": 3651.4,
-      "predicted": 4088.603,
-      "prob_down": 0.8113
+      "predicted": 4097.04,
+      "prob_down": 0.8746
     },
     {
       "date": "2026-10-13",
       "actual": 3561.9,
-      "predicted": 4075.745,
-      "prob_down": 0.8111
+      "predicted": 4084.173,
+      "prob_down": 0.8745
     },
     {
       "date": "2026-10-14",
       "actual": 3535.8,
-      "predicted": 4008.197,
-      "prob_down": 0.8109
+      "predicted": 4016.537,
+      "prob_down": 0.8744
     },
     {
       "date": "2026-10-15",
       "actual": 3639.6,
-      "predicted": 4069.007,
-      "prob_down": 0.8108
+      "predicted": 4077.471,
+      "prob_down": 0.8743
     },
     {
       "date": "2026-10-16",
       "actual": 3665.8,
-      "predicted": 4079.852,
-      "prob_down": 0.8107
+      "predicted": 4088.305,
+      "prob_down": 0.8743
     },
     {
       "date": "2026-10-19",
       "actual": 3627.7,
-      "predicted": 4059.46,
-      "prob_down": 0.8105
+      "predicted": 4067.874,
+      "prob_down": 0.8742
     },
     {
       "date": "2026-10-20",
       "actual": 3679.5,
-      "predicted": 4042.479,
-      "prob_down": 0.8104
+      "predicted": 4050.861,
+      "prob_down": 0.8741
     },
     {
       "date": "2026-10-21",
       "actual": 3770.9,
-      "predicted": 4049.776,
-      "prob_down": 0.8103
+      "predicted": 4058.158,
+      "prob_down": 0.8741
     },
     {
       "date": "2026-10-22",
       "actual": 3783.3,
-      "predicted": 3962.477,
-      "prob_down": 0.8101
+      "predicted": 3970.715,
+      "prob_down": 0.874
     },
     {
       "date": "2026-10-23",
       "actual": 3784.8,
-      "predicted": 3911.43,
-      "prob_down": 0.8098
+      "predicted": 3919.592,
+      "prob_down": 0.8739
     },
     {
       "date": "2026-10-26",
       "actual": 3797.1,
-      "predicted": 3941.362,
-      "prob_down": 0.8097
+      "predicted": 3949.588,
+      "prob_down": 0.8738
     },
     {
       "date": "2026-10-27",
-      "actual": 3850.6,
-      "predicted": 3976.82,
-      "prob_down": 0.8095
+      "actual": 3801.8,
+      "predicted": 3985.114,
+      "prob_down": 0.8737
+    },
+    {
+      "date": "2026-10-28",
+      "actual": 3674.0,
+      "predicted": 3962.746,
+      "prob_down": 0.8736
     }
   ],
   "future": {
-    "current_date": "2026-12-09",
-    "current_price": 3850.6,
+    "current_date": "2026-12-10",
+    "current_price": 3674.0,
     "horizon_days": 30,
-    "future_date": "2027-01-20",
-    "predicted_price": 3848.807,
-    "predicted_return": -0.00047,
-    "prob_down": 0.666
+    "future_date": "2027-01-21",
+    "predicted_price": 3705.253,
+    "predicted_return": 0.00851,
+    "prob_down": 0.5171
   },
   "recommendation": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "horizon_days": 30,
-    "prob_down": 0.666,
-    "recommended_hedge_ratio": 0.332,
-    "exposure_ratio": 0.668,
-    "signal": "hedge",
-    "signal_label": "建議避險（下跌風險偏高）",
+    "prob_down": 0.5171,
+    "recommended_hedge_ratio": 0.0342,
+    "exposure_ratio": 0.9658,
+    "signal": "light_hedge",
+    "signal_label": "偏空，建議輕度避險",
     "threshold": 0.5
   },
   "factors": [
     {
       "key": "GOLD",
       "name": "黃金 ($/oz)",
-      "latest": 3850.6,
-      "change_1y": -0.087,
+      "latest": 3674.0,
+      "change_1y": -0.1327,
       "corr_with_gold": 1.0
     },
     {
       "key": "DGS10",
       "name": "10年期殖利率 (DGS10)",
-      "latest": 5.01,
-      "change_1y": 0.2014,
+      "latest": 4.92,
+      "change_1y": 0.177,
       "corr_with_gold": -0.145
     },
     {
@@ -28398,23 +28408,23 @@
     {
       "key": "DXY",
       "name": "美元指數 (DXY)",
-      "latest": 104.583,
-      "change_1y": 0.0554,
+      "latest": 105.602,
+      "change_1y": 0.0643,
       "corr_with_gold": -0.377
     },
     {
       "key": "SP500",
       "name": "S&P 500",
-      "latest": 7258.07,
-      "change_1y": 0.0601,
-      "corr_with_gold": 0.047
+      "latest": 7046.57,
+      "change_1y": 0.0301,
+      "corr_with_gold": 0.048
     },
     {
       "key": "VIX",
       "name": "恐慌指數 (VIX)",
-      "latest": 20.73,
-      "change_1y": 0.2443,
-      "corr_with_gold": -0.025
+      "latest": 26.23,
+      "change_1y": 0.5493,
+      "corr_with_gold": -0.026
     }
   ]
 }
