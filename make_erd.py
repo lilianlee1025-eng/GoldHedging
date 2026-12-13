@@ -6,8 +6,22 @@ GitHub 上的 Mermaid 圖是瀏覽器即時渲染的向量圖，無法直接右�
 """
 from PIL import Image, ImageDraw, ImageFont
 
-FONT = "/home/lilian/GoldHedging/data/fonts/NotoSansCJKtc-Regular.otf"
-W, H = 2100, 1500
+import os
+
+# 中文字型：專案內建的那份有 16MB、沒進版控，換一台電腦就會找不到，
+# 所以依序嘗試幾個常見位置，全都沒有才報錯。
+_FONT_CANDIDATES = [
+    os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                 "data", "fonts", "NotoSansCJKtc-Regular.otf"),
+    "/mnt/c/Windows/Fonts/msjh.ttc",                       # WSL 可直接用 Windows 的微軟正黑體
+    "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+    "/usr/share/fonts/truetype/noto/NotoSansCJK-Regular.ttc",
+    "C:/Windows/Fonts/msjh.ttc",
+]
+FONT = next((f for f in _FONT_CANDIDATES if os.path.exists(f)), None)
+if FONT is None:
+    raise SystemExit("找不到中文字型，請確認下列任一路徑存在：\n  " + "\n  ".join(_FONT_CANDIDATES))
+W, H = 2600, 1560
 BG, INK, GREY = "#FFFFFF", "#1B211E", "#6B736E"
 HDR, HDR_HI = "#2F3A34", "#8A6D1F"      # 一般表頭 / 重點表(positions)表頭
 ROW_A, ROW_B = "#FFFFFF", "#F5F6F5"
@@ -36,7 +50,8 @@ def table(x, y, w, name, note, cols, hi=False):
     for i, (c, kind) in enumerate(cols):
         ry = y + head_h + i * ROW_H
         d.rectangle([x + 1, ry, x + w - 1, ry + ROW_H], fill=ROW_A if i % 2 == 0 else ROW_B)
-        tag = {"PK": "PK", "FK": "FK", "PKFK": "PK,FK"}.get(kind, "")
+        # 查不到就原樣輸出，之後要加新標記（例如 UQ）不必再改這裡
+        tag = {"PK": "PK", "FK": "FK", "PKFK": "PK,FK", "UQ": "UQ"}.get(kind, kind)
         d.text((x + PAD, ry + 8), c, font=f_col, fill=INK)
         if tag:
             twd = d.textlength(tag, font=f_col)
@@ -52,27 +67,32 @@ d.text((62, 104), "PostgreSQL / Supabase　·　auth schema 由平台管理，pu
        font=f_sub, fill=GREY)
 
 # ---- 父表 ----
-users = table(760, 170, 580, "auth.users", "Supabase 內建", [
+users = table(1010, 170, 580, "auth.users", "Supabase 內建", [
     ("id", "PK"), ("email", ""), ("encrypted_password", ""),
     ("last_sign_in_at", ""), ("created_at", ""),
 ])
-sess = table(1560, 170, 480, "auth.sessions", "Supabase 內建", [
+sess = table(2060, 170, 480, "auth.sessions", "Supabase 內建", [
     ("id", "PK"), ("user_id", "FK"), ("not_after", ""),
 ])
 
 # ---- 子表 ----
-prof = table(70, 800, 560, "profiles", "風險偏好", [
+prof = table(50, 800, 540, "profiles", "風險偏好 · 1:1", [
     ("user_id", "PKFK"), ("risk_profile", ""), ("hedge_months", ""),
     ("hedge_vol", ""), ("hedge_rate", ""), ("updated_at", ""),
 ])
-pos = table(710, 800, 660, "positions", "持有部位 ★", [
-    ("id", "PK"), ("user_id", "FK"), ("label", ""), ("kind", ""),
-    ("qty", ""), ("unit", ""), ("cost_per_oz", ""), ("updated_at", ""),
-], hi=True)
-uip = table(1450, 800, 580, "ui_prefs", "介面偏好", [
+uip = table(640, 800, 520, "ui_prefs", "介面偏好 · 1:1", [
     ("user_id", "PKFK"), ("price_unit", ""), ("timeframe", ""),
     ("chart_type", ""), ("qty_unit", ""),
 ])
+pos = table(1210, 800, 600, "positions", "持有部位 ★", [
+    ("id", "PK"), ("user_id", "FK"), ("label", ""), ("kind", ""),
+    ("qty", ""), ("unit", ""), ("cost_per_oz", ""), ("bought_at", ""),
+], hi=True)
+plog = table(1870, 800, 680, "prediction_log", "預測紀錄 ★", [
+    ("id", "PK"), ("user_id", "FK"), ("logged_on", "UQ"), ("horizon", ""),
+    ("price_at_log", ""), ("pred_return", ""), ("prob_down", ""),
+    ("hedge_ratio", ""), ("capital", ""), ("note", ""),
+], hi=True)
 
 # ---- 關聯線 ----
 BUS = 700
@@ -88,7 +108,8 @@ def crow(x, y, many):
     else:
         d.line([x - 18, y - 20, x + 18, y - 20], fill=INK, width=3)
 
-for box, many, label in ((prof, False, "1 : 1"), (pos, True, "1 : N"), (uip, False, "1 : 1")):
+for box, many, label in ((prof, False, "1 : 1"), (uip, False, "1 : 1"),
+                         (pos, True, "1 : N"), (plog, True, "1 : N")):
     cx = (box[0] + box[2]) // 2
     d.line([ucx, BUS, cx, BUS], fill=INK, width=3)
     d.line([cx, BUS, cx, box[1]], fill=INK, width=3)
@@ -107,9 +128,10 @@ d.text((users[2] + 24, 206), "1 : N", font=f_rel, fill=GREY)
 y0 = 1290
 d.line([60, y0 - 22, W - 60, y0 - 22], fill="#D8DCD9", width=2)
 for i, t in enumerate([
-    "★ positions 是唯一的一對多：一位使用者可同時持有金條（台錢）、黃金存摺（公克）、ETF（股）、金幣（盎司），各自有數量與成本。",
+    "★ positions 與 prediction_log 為一對多：前者因為一人可同時持有金條（台錢）、存摺（公克）、ETF（股），各有數量與成本；後者因為一人可記錄多筆預測。",
     "所有 user_id 皆為 references auth.users(id) on delete cascade —— 刪除帳號時相關資料自動清除。",
-    "三張 public 表均啟用 Row Level Security，各有 4 條政策（SELECT/INSERT/UPDATE/DELETE），條件為 auth.uid() = user_id。",
+    "四張 public 表均啟用 Row Level Security，條件為 auth.uid() = user_id；prediction_log 刻意不開放 UPDATE，紀錄寫入後不可修改，到期驗證才有意義。",
+    "UQ：prediction_log 有唯一索引 (user_id, logged_on)，同一位使用者同一天只會保留一筆。",
 ]):
     d.text((60, y0 + i * 36), t, font=f_note, fill=GREY if i else INK)
 
