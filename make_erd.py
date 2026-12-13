@@ -7,6 +7,10 @@ GitHub 上的 Mermaid 圖是瀏覽器即時渲染的向量圖，無法直接右�
 from PIL import Image, ImageDraw, ImageFont
 
 import os
+import sys
+
+# --clean：給簡報用的乾淨版，只留標題與圖，不畫下方說明
+CLEAN = "--clean" in sys.argv
 
 # 中文字型：專案內建的那份有 16MB、沒進版控，換一台電腦就會找不到，
 # 所以依序嘗試幾個常見位置，全都沒有才報錯。
@@ -21,7 +25,7 @@ _FONT_CANDIDATES = [
 FONT = next((f for f in _FONT_CANDIDATES if os.path.exists(f)), None)
 if FONT is None:
     raise SystemExit("找不到中文字型，請確認下列任一路徑存在：\n  " + "\n  ".join(_FONT_CANDIDATES))
-W, H = 2600, 1560
+W, H = 2600, (1330 if CLEAN else 1560)
 BG, INK, GREY = "#FFFFFF", "#1B211E", "#6B736E"
 HDR, HDR_HI = "#2F3A34", "#8A6D1F"      # 一般表頭 / 重點表(positions)表頭
 ROW_A, ROW_B = "#FFFFFF", "#F5F6F5"
@@ -45,8 +49,9 @@ def table(x, y, w, name, note, cols, hi=False):
     d.rectangle([x, y, x + w, y + h], fill="#FFFFFF", outline=INK, width=3)
     d.rectangle([x, y, x + w, y + head_h], fill=HDR_HI if hi else HDR)
     d.text((x + PAD, y + 12), name, font=f_tbl, fill="#FFFFFF")
-    tw = d.textlength(note, font=f_note)
-    d.text((x + w - PAD - tw, y + 22), note, font=f_note, fill="#D8DCD9")
+    if not CLEAN:
+        tw = d.textlength(note, font=f_note)
+        d.text((x + w - PAD - tw, y + 22), note, font=f_note, fill="#D8DCD9")
     for i, (c, kind) in enumerate(cols):
         ry = y + head_h + i * ROW_H
         d.rectangle([x + 1, ry, x + w - 1, ry + ROW_H], fill=ROW_A if i % 2 == 0 else ROW_B)
@@ -64,7 +69,7 @@ def table(x, y, w, name, note, cols, hi=False):
 # ---- 標題 ----
 d.text((60, 44), "黃金避險決策系統 — 資料庫關聯圖（ERD）", font=f_title, fill=INK)
 d.text((62, 104), "PostgreSQL / Supabase　·　auth schema 由平台管理，public schema 為本系統自建",
-       font=f_sub, fill=GREY)
+       font=f_sub, fill=GREY) if not CLEAN else None
 
 # ---- 父表 ----
 users = table(1010, 170, 580, "auth.users", "Supabase 內建", [
@@ -124,17 +129,20 @@ d.line([sess[0], 250, sess[0] - 22, 250 - 20], fill=GREY, width=3)
 d.line([sess[0], 250, sess[0] - 22, 250 + 20], fill=GREY, width=3)
 d.text((users[2] + 24, 206), "1 : N", font=f_rel, fill=GREY)
 
-# ---- 說明 ----
+# ---- 說明（乾淨版不畫）----
 y0 = 1290
-d.line([60, y0 - 22, W - 60, y0 - 22], fill="#D8DCD9", width=2)
-for i, t in enumerate([
-    "★ positions 與 prediction_log 為一對多：前者因為一人可同時持有金條（台錢）、存摺（公克）、ETF（股），各有數量與成本；後者因為一人可記錄多筆預測。",
-    "所有 user_id 皆為 references auth.users(id) on delete cascade —— 刪除帳號時相關資料自動清除。",
-    "四張 public 表均啟用 Row Level Security，條件為 auth.uid() = user_id；prediction_log 刻意不開放 UPDATE，紀錄寫入後不可修改，到期驗證才有意義。",
-    "UQ：prediction_log 有唯一索引 (user_id, logged_on)，同一位使用者同一天只會保留一筆。",
-]):
-    d.text((60, y0 + i * 36), t, font=f_note, fill=GREY if i else INK)
+if not CLEAN:
+    d.line([60, y0 - 22, W - 60, y0 - 22], fill="#D8DCD9", width=2)
+    for i, t in enumerate([
+        "★ positions 與 prediction_log 為一對多：前者因為一人可同時持有金條（台錢）、存摺（公克）、ETF（股），各有數量與成本；後者因為一人可記錄多筆預測。",
+        "所有 user_id 皆為 references auth.users(id) on delete cascade —— 刪除帳號時相關資料自動清除。",
+        "四張 public 表均啟用 Row Level Security，條件為 auth.uid() = user_id；prediction_log 刻意不開放 UPDATE，紀錄寫入後不可修改，到期驗證才有意義。",
+        "UQ：prediction_log 有唯一索引 (user_id, logged_on)，同一位使用者同一天只會保留一筆。",
+    ]):
+        d.text((60, y0 + i * 36), t, font=f_note, fill=GREY if i else INK)
 
-img.save("docs/ERD.png")          # 放 docs/ 才會進版控（.gitignore 排除 outputs/*.png）
-img.resize((W // 2, H // 2), Image.LANCZOS).save("outputs/ERD_small.png")
-print("已產生 docs/ERD.png (%dx%d)" % (W, H))
+out = "docs/ERD_clean.png" if CLEAN else "docs/ERD.png"
+img.save(out)                     # 放 docs/ 才會進版控（.gitignore 排除 outputs/*.png）
+if not CLEAN:
+    img.resize((W // 2, H // 2), Image.LANCZOS).save("outputs/ERD_small.png")
+print("已產生 %s (%dx%d)" % (out, W, H))
