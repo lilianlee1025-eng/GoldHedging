@@ -27,7 +27,9 @@ import pandas as pd
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import config
 from src.preprocessing import prepare_data, inverse_return
-from src.model import build_lstm_model, train_model, set_seed, pos_weight_from
+
+# 同 backtest.py：模型相關的 import 延後到 forecast_future() 裡，
+# 這樣只要輸出 JSON、不需要重新預測的情境，沒裝 TensorFlow 也能跑。
 from src.backtest import cost_sweep
 
 
@@ -47,6 +49,8 @@ def _to_native(obj):
 # ---------------------------------------------------------------------------
 def forecast_future(df: pd.DataFrame) -> dict:
     """訓練一個用『全部資料』的最終模型，輸出未來 HORIZON 天的預測。"""
+    from src.model import build_lstm_model, train_model, set_seed, pos_weight_from
+
     set_seed()
     # train_ratio=1.0 → 全部資料都拿來 fit scaler 與訓練（這是要對未來預測的最終模型）
     data = prepare_data(df, feature_cols=config.FEATURE_COLS, train_ratio=0.999)

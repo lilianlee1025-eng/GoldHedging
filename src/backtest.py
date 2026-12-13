@@ -34,9 +34,12 @@ os.environ.setdefault("TF_CPP_MIN_LOG_LEVEL", "3")
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import config
 from src.preprocessing import _build_sequences
-from src.model import build_lstm_model, set_seed, pos_weight_from
 from sklearn.preprocessing import MinMaxScaler, StandardScaler
-import tensorflow as tf
+
+# TensorFlow 只有 walk_forward() 訓練模型時才用得到，所以延後到函式裡才 import。
+# 寫在檔案最上面的話，連「讀快取訊號算回測、算成本、跑統計檢定」這些完全
+# 不需要訓練的功能，也會因為環境沒裝 TensorFlow 而整個 import 失敗
+# （例如 Python 版本太新、TensorFlow 還沒支援的時候）。
 
 
 def walk_forward(df: pd.DataFrame,
@@ -58,6 +61,10 @@ def walk_forward(df: pd.DataFrame,
     initial_train = initial_train or config.WF_INITIAL_TRAIN
     step = step or config.WF_STEP
     epochs = epochs or config.WF_EPOCHS
+
+    # 真正要訓練模型了，這時候才載入 TensorFlow
+    import tensorflow as tf
+    from src.model import build_lstm_model, set_seed, pos_weight_from
 
     set_seed()
     prices = df[config.TARGET_COL].values.astype("float32")

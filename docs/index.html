@@ -992,9 +992,11 @@
           <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:flex-end;">
             <label style="flex:1;min-width:170px;"><span style="display:block;font-size:11.5px;color:#7A847E;margin-bottom:6px;">自訂起始日（最晚 {{ vfMax }}）</span>
               <input type="date" value="{{ vfStart }}" onChange="{{ onVfStart }}" min="{{ vfMin }}" max="{{ vfMax }}" style="width:100%;background:#F2F3F2;border:1px solid #E4E7E5;color:#26302B;padding:9px 11px;border-radius:6px;font-family:'JetBrains Mono',monospace;font-size:13.5px;"></label>
+            <label style="flex:1;min-width:170px;"><span style="display:block;font-size:11.5px;color:#7A847E;margin-bottom:6px;">自訂截止日</span>
+              <input type="date" value="{{ vfEnd }}" onChange="{{ onVfEnd }}" min="{{ vfMin }}" max="{{ vfMax }}" style="width:100%;background:#F2F3F2;border:1px solid #E4E7E5;color:#26302B;padding:9px 11px;border-radius:6px;font-family:'JetBrains Mono',monospace;font-size:13.5px;"></label>
             <label style="flex:1;min-width:170px;"><span style="display:block;font-size:11.5px;color:#7A847E;margin-bottom:6px;">投資本金（美元）</span>
               <input type="number" value="{{ vfCapital }}" onChange="{{ onVfCapital }}" style="width:100%;background:#F2F3F2;border:1px solid #E4E7E5;color:#26302B;padding:9px 11px;border-radius:6px;font-family:'JetBrains Mono',monospace;font-size:13.5px;"></label>
-            <div style="flex:1.4;min-width:230px;"><span style="display:block;font-size:11.5px;color:#7A847E;margin-bottom:6px;">持有期間</span>
+            <div style="flex:1.4;min-width:230px;"><span style="display:block;font-size:11.5px;color:#7A847E;margin-bottom:6px;">持有期間（快捷）</span>
               <div style="display:flex;gap:7px;flex-wrap:wrap;">
                 <sc-for list="{{ vfHoldBtns }}" as="hb" hint-placeholder-count="4">
                   <span onClick="{{ hb.onClick }}" style="cursor:pointer;background:{{ hb.bg }};color:{{ hb.fg }};border:1px solid {{ hb.bd }};border-radius:6px;padding:8px 14px;font-size:12.5px;">{{ hb.label }}</span>
@@ -1765,7 +1767,13 @@ class Component extends DCLogic {
     }
 
     const cap=Math.max(1,q.capital||0);
+    /* 訊號快取（walk-forward）更新頻率比價格低，所以會有一段期間只有價格、沒有訊號。
+       這時整頁的預測、避險比例、準確度都會是空的——要明講，不能讓使用者以為壞掉。*/
+    let sigLast=-1;
+    for(let k=(V.prob||[]).length-1;k>=0;k--){ if(V.prob[k]!=null){ sigLast=k; break; } }
+    const noSignal = sigLast>=0 && i0>sigLast;
     return { i0:i0,i1:i1, start:d[i0], end:d[i1], days:i1-i0, clamped:clamped,
+      noSignal:noSignal, sigEnd:(sigLast>=0?d[sigLast]:''),
       wanted:q.start||'', dataEnd:d[d.length-1], truncated:(i0+q.hold)>(d.length-1),
       priceStart:px[i0], priceEnd:px[i1], priceChg:(px[i1]/px[i0]-1)*100,
       finalH:cap*eqH, finalU:cap*eqU, pnlH:cap*(eqH-1), pnlU:cap*(eqU-1),
@@ -2354,13 +2362,21 @@ class Component extends DCLogic {
                      this.savePrefs({vq:nq}); this.setState({vq:nq}); };
     let vfRows=[], vfPresets=[], vfHoldBtns=[], vf=null;
     if(V && V.dates && V.dates.length){
-      // 起始日快捷鍵：三個具代表性的歷史事件 + 三個相對時點
-      const lastIdx=V.dates.length-1;
-      const back=n=>V.dates[Math.max(0,lastIdx-n)];
+      /* 起始日快捷鍵：三個具代表性的歷史事件 + 三個相對時點。
+         相對時點一定要以「最後一個有訊號的日期」回推，不能用價格的最後一天——
+         價格每天更新，但 walk-forward 訊號是重跑 main.py 才會更新的快取，
+         兩者會差好幾十個交易日。用價格回推會讓按鈕指到沒有訊號的日期，
+         畫面上就變成一片「—」。 */
+      const lastSig=(function(){
+        for(let k=(V.prob||[]).length-1;k>=0;k--) if(V.prob[k]!=null) return k;
+        return V.dates.length-1;
+      })();
+      const back=n=>V.dates[Math.max(0,lastSig-n)];
+      const hasSig=dt=>{ const k=V.dates.indexOf(dt); return k>=0 && V.prob && V.prob[k]!=null; };
       const presets=[
         ['2020-02-20','新冠股災'], ['2022-03-08','Fed 升息'], ['2025-01-02','黃金大行情'],
         [back(252),'一年前'], [back(126),'半年前'], [back(63),'三個月前']
-      ].filter(x=>x[0] && x[0]>=V.dates[0]);
+      ].filter(x=>x[0] && x[0]>=V.dates[0] && hasSig(x[0]));
       const cur=st.vq.start||presets[presets.length-1][0];
       vfPresets=presets.map(([dt,lb])=>({ key:dt, label:lb, dateStr:dt,
         onClick:()=>setVQ({start:dt}),
@@ -2402,9 +2418,13 @@ class Component extends DCLogic {
         +'這正是保險的本質：漲的時候是成本，跌的時候才是保障。';
 
       vfView={
+        endRaw:vf.end,
         rangeStr:vf.start+' ~ '+vf.end+'（'+vf.days+' 個交易日）',
-        hasWarn:!!(vf.clamped||vf.truncated),
-        warnStr: vf.clamped==='after'
+        hasWarn:!!(vf.clamped||vf.truncated||vf.noSignal),
+        warnStr: vf.noSignal
+          ? ('這段期間還沒有模型訊號（訊號最新到 '+vf.sigEnd+'）。訊號要重新執行 walk-forward 才會更新，'
+             +'與每日更新的價格資料不同步。請改選 '+vf.sigEnd+' 以前的起始日。')
+          : vf.clamped==='after'
           ? ('你選的 '+vf.wanted+' 還沒有資料（最新到 '+vf.dataEnd+'）。這頁是用真實結果做事後驗證，'
              +'起始日必須往回選才有答案可比對，已自動改用最近一段區間。')
           : (vf.truncated
@@ -2829,6 +2849,18 @@ class Component extends DCLogic {
       logBtnLabel:st.plogBusy?'記錄中…':'📌 記錄這次預測',
       vfCapital:st.vq.capital, onVfCapital:e=>setVQ({capital:Number(e.target.value)||0}),
       vfStart:(st.vq.start||''), onVfStart:e=>setVQ({start:e.target.value}),
+      /* 截止日與「持有期間」是同一件事的兩種說法：內部一律存成交易日數（hold），
+         使用者選了截止日就換算回天數。不另外存一個 end，避免兩個狀態互相打架。 */
+      vfEnd:(vfView&&vfView.endRaw)||'',
+      onVfEnd:e=>{
+        const d=(V&&V.dates)||[], v=e.target.value;
+        if(!d.length||!v) return;
+        const si=(vf&&vf.i0!=null)?vf.i0:0;
+        // 選到非交易日就取「不超過該日的最後一個交易日」
+        let ei=-1; for(let k=0;k<d.length;k++){ if(d[k]<=v) ei=k; else break; }
+        if(ei<0) return;
+        setVQ({hold:Math.max(1, ei-si)});
+      },
       vfMin:(V&&V.dates?V.dates[0]:''), vfMax:(V&&V.dates?V.dates[V.dates.length-1]:''),
       v:(vfView||{})
     };

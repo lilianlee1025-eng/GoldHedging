@@ -1,0 +1,77 @@
+# 重新產生 walk-forward 訊號（手動觸發）
+#
+# 為什麼需要這一支：
+#   daily-update.yml 每天會重訓「預測未來」用的模型，但不會重跑 walk-forward。
+#   walk-forward 要把 2008 年至今每隔 60 個交易日重訓一次、總共約 78 次，
+#   跑一趟要一小時以上，不適合每天做。
+#   結果就是「成效驗證」頁用的訊號會停在上一次執行的時間點，
+#   價格資料每天更新、訊號卻不動，兩者會越差越遠。
+#
+# 什麼時候該按：
+#   想讓「歷史情境驗證」可以選到比較近的日期時。
+#   跑完之後，可選範圍會推進到「資料最後一天往前 30 個交易日」左右
+#   （walk-forward 需要未來 30 天的答案才能產生訊號，所以尾端一定會留一段空白）。
+#
+# 怎麼按：
+#   GitHub → Actions → Rebuild walk-forward signals → Run workflow
+name: Rebuild walk-forward signals
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rebuild-signals
+  cancel-in-progress: false      # 跑很久，不要被後來的請求砍掉
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"   # TensorFlow 目前最高支援到 3.13，不要用更新的
+          cache: pip
+
+      - name: 安裝套件
+        run: pip install -r requirements-ci.txt
+
+      - name: 重抓資料
+        run: python -c "from src.data_collection import build_dataset; build_dataset(save=True)"
+
+      - name: 重跑 walk-forward（約 1～2 小時）
+        run: |
+          python - <<'PY'
+          from src.data_collection import load_dataset
+          from src.backtest import walk_forward, run_strategy
+          from src.output_json import save_backtest_json
+          from src.design_export import export as export_design
+          from src.verify import export as export_verification
+          from src.significance import save as save_significance
+
+          df = load_dataset()
+          sig = walk_forward(df, verbose=True)        # 會寫出 data/wf_signals.csv
+          strategy = run_strategy(sig)
+          print(save_backtest_json(sig, strategy))
+          print(export_design())
+          print(export_verification())                # 成效驗證頁的每日序列
+          print(save_significance())                  # 顯著性檢定要跟著一起更新
+          PY
+
+      - name: commit 並 push
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/wf_signals.csv docs/ outputs/ || true
+          if git diff --cached --quiet; then
+            echo "沒有變動，略過。"
+          else
+            git commit -m "重新產生 walk-forward 訊號 ($(TZ=Asia/Taipei date +%Y-%m-%d))"
+            git pull --rebase
+            git push
+          fi
