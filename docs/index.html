@@ -928,7 +928,7 @@
             <div style="display:flex;align-items:center;gap:20px;flex:none;">
               <sc-if value="{{ hasPlogStats }}" hint-placeholder-val="{{ true }}">
               <div style="text-align:right;">
-                <div style="font-size:10.5px;color:#7A847E;font-family:'JetBrains Mono',monospace;text-transform:uppercase;">方向命中率</div>
+                <div style="font-size:10.5px;color:#7A847E;font-family:'JetBrains Mono',monospace;text-transform:uppercase;">方向命中率<span style="text-transform:none;"> · 僅即時紀錄</span></div>
                 <div style="font-family:'JetBrains Mono',monospace;font-size:26px;font-weight:600;color:{{ plogStats.rateColor }};">{{ plogStats.rateStr }}</div>
                 <div style="font-size:11px;color:#7A847E;font-family:'JetBrains Mono',monospace;">{{ plogStats.hit }} / {{ plogStats.done }} 已到期</div>
               </div>
@@ -951,6 +951,7 @@
               <div style="border:1px solid #E4E7E5;border-radius:9px;padding:15px 17px;">
                 <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
                   <span style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+                    <span style="font-size:10.5px;color:{{ pl.kindFg }};background:{{ pl.kindBg }};padding:2px 9px;border-radius:4px;font-weight:600;">{{ pl.kindStr }}</span>
                     <span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#26302B;">{{ pl.loggedOn }}</span>
                     <span style="font-size:10.5px;color:#fff;background:{{ pl.statusColor }};padding:2px 9px;border-radius:4px;">{{ pl.statusStr }}</span>
                     <span style="font-size:11.5px;color:#7A847E;">{{ pl.detailStr }}</span>
@@ -960,12 +961,23 @@
                     <span onClick="{{ pl.onDel }}" title="刪除這筆" style="font-size:14px;color:#C0473E;cursor:pointer;padding:0 4px;">×</span>
                   </span>
                 </div>
-                <div style="margin-top:12px;display:grid;grid-template-columns:repeat(5,1fr);gap:10px;font-family:'JetBrains Mono',monospace;">
-                  <span><span style="display:block;font-size:10px;color:#9AA39D;margin-bottom:3px;">當時金價</span><span style="font-size:12.5px;color:#26302B;">{{ pl.priceStr }}</span></span>
-                  <span><span style="display:block;font-size:10px;color:#9AA39D;margin-bottom:3px;">預測漲跌</span><span style="font-size:12.5px;color:#26302B;">{{ pl.predStr }}</span></span>
-                  <span><span style="display:block;font-size:10px;color:#9AA39D;margin-bottom:3px;">實際漲跌</span><span style="font-size:12.5px;color:#26302B;">{{ pl.actualStr }}</span></span>
-                  <span><span style="display:block;font-size:10px;color:#9AA39D;margin-bottom:3px;">誤差</span><span style="font-size:12.5px;color:#26302B;">{{ pl.errStr }}</span></span>
-                  <span><span style="display:block;font-size:10px;color:#9AA39D;margin-bottom:3px;">下跌機率 / 避險</span><span style="font-size:12.5px;color:#26302B;">{{ pl.probStr }} / {{ pl.hedgeStr }}</span></span>
+                <!-- 左右對照：左邊是「當時說了什麼」、右邊是「後來發生什麼」，
+                     比一排五欄更容易看出模型猜的跟實際差在哪 -->
+                <div style="margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+                  <div style="background:#F7F8F7;border-radius:8px;padding:12px 14px;">
+                    <div style="font-size:10px;color:#9AA39D;font-family:'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:9px;">當時系統說了什麼</div>
+                    <div style="display:flex;justify-content:space-between;font-size:12.5px;padding:3px 0;"><span style="color:#7A847E;">當時金價</span><span style="font-family:'JetBrains Mono',monospace;color:#26302B;">{{ pl.priceStr }}</span></div>
+                    <div style="display:flex;justify-content:space-between;font-size:12.5px;padding:3px 0;"><span style="color:#7A847E;">預測漲跌</span><span style="font-family:'JetBrains Mono',monospace;color:#26302B;">{{ pl.predStr }}</span></div>
+                    <div style="display:flex;justify-content:space-between;font-size:12.5px;padding:3px 0;"><span style="color:#7A847E;">下跌機率</span><span style="font-family:'JetBrains Mono',monospace;color:#C8A951;">{{ pl.probStr }}</span></div>
+                    <div style="display:flex;justify-content:space-between;font-size:12.5px;padding:3px 0;"><span style="color:#7A847E;">建議避險</span><span style="font-family:'JetBrains Mono',monospace;color:#26302B;">{{ pl.hedgeStr }}</span></div>
+                  </div>
+                  <div style="background:#F7F8F7;border-radius:8px;padding:12px 14px;">
+                    <div style="font-size:10px;color:#9AA39D;font-family:'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:9px;">到期後的真實結果</div>
+                    <div style="display:flex;justify-content:space-between;font-size:12.5px;padding:3px 0;"><span style="color:#7A847E;">到期日</span><span style="font-family:'JetBrains Mono',monospace;color:#26302B;">{{ pl.dueOn }}</span></div>
+                    <div style="display:flex;justify-content:space-between;font-size:12.5px;padding:3px 0;"><span style="color:#7A847E;">實際漲跌</span><span style="font-family:'JetBrains Mono',monospace;color:#26302B;">{{ pl.actualStr }}</span></div>
+                    <div style="display:flex;justify-content:space-between;font-size:12.5px;padding:3px 0;"><span style="color:#7A847E;">預測誤差</span><span style="font-family:'JetBrains Mono',monospace;color:#26302B;">{{ pl.errStr }}</span></div>
+                    <div style="display:flex;justify-content:space-between;font-size:12.5px;padding:3px 0;"><span style="color:#7A847E;">本金</span><span style="font-family:'JetBrains Mono',monospace;color:#26302B;">{{ pl.capStr }}</span></div>
+                  </div>
                 </div>
               </div>
             </sc-for>
@@ -1032,6 +1044,10 @@
               <div style="display:flex;justify-content:space-between;"><span style="color:#7A847E;">預測誤差</span><span style="font-family:'JetBrains Mono',monospace;color:#26302B;">{{ v.verErrStr }}</span></div>
             </div>
             <div style="margin-top:15px;padding:11px 14px;border-radius:8px;background:{{ v.verDirBg }};font-size:13px;font-weight:600;color:{{ v.verDirColor }};text-align:center;">{{ v.verDirStr }}</div>
+            <!-- 把這個情境存進預測紀錄。會標示成「情境研究」並排除在命中率之外，
+                 因為日期是事後挑的，跟當天記下來的即時紀錄性質不同。 -->
+            <div onClick="{{ onLogScen }}" style="margin-top:10px;text-align:center;background:#F2F3F2;border:1px solid #E4E7E5;border-radius:7px;padding:9px;cursor:pointer;font-size:12.5px;color:#4A544E;">{{ scenBtnLabel }}</div>
+            <div style="font-size:10.5px;color:#9AA39D;margin-top:7px;line-height:1.6;text-align:center;">會標示為「情境研究」，不計入方向命中率</div>
           </div>
         </div>
 
@@ -1297,6 +1313,46 @@ class Component extends DCLogic {
         throw new Error(dup?('今天（'+loggedOn+'）已經記錄過了，同一天只會保留一筆。'):r.error.message);
       }
       this.setState({plogMsg:'已記錄 '+loggedOn+' 的預測，到期後會自動驗證。'});
+      await this.loadPredLog();
+    }catch(e){ this.setState({plogMsg:(e.message||String(e))}); }
+    finally{ this.setState({plogBusy:false}); }
+  }
+
+  /* 把「歷史情境驗證」當下的設定存成一筆紀錄。
+     跟 logPrediction() 的差別只有資料來源與 note 標記：
+       即時紀錄  logged_on = 今天，記的當下不知道答案
+       情境研究  logged_on = 使用者挑的歷史日期，答案其實已經揭曉
+     兩者混在一起會讓「方向命中率」失去意義——可以一直換日期挑到好看的，
+     所以用 note='scenario' 標記，統計時只算即時紀錄。*/
+  async logScenario(){
+    const sb=this.sb(), user=this.state.user, V=this.state.vf;
+    if(!sb||!user||!V){ this.setState({plogMsg:'請先登入才能保存情境。'}); return; }
+    if(this.state.plogBusy) return;
+    const vf=this.vfSim(V, this.state.vq, this.prof().threshold);
+    if(!vf || vf.noSignal){ this.setState({plogMsg:'這個區間沒有模型訊號，無法保存。'}); return; }
+    const i0=vf.i0, hz=V.meta.horizon;
+    if(V.prob[i0]==null){ this.setState({plogMsg:'這一天沒有模型訊號，無法保存。'}); return; }
+    this.setState({plogBusy:true, plogMsg:''});
+    try{
+      const th=this.prof().threshold, prob=V.prob[i0];
+      const hedge=Math.max(0,Math.min(1,(prob-th)/(1-th)));
+      const loggedOn=V.dates[i0];
+      const due=V.dates[Math.min(V.dates.length-1, i0+hz)];
+      const r=await sb.from('prediction_log').insert({
+        user_id:user.id, logged_on:loggedOn, horizon:hz, due_on:due,
+        price_at_log:Number(V.price[i0].toFixed(2)),
+        pred_return:(V.pred[i0]==null?null:Number(V.pred[i0].toFixed(6))),
+        prob_down:Number(prob.toFixed(4)),
+        hedge_ratio:Number(hedge.toFixed(4)),
+        capital:Math.max(1,Math.round(this.state.vq.capital||1000000)),
+        risk_profile:this.state.profile,
+        note:'scenario'
+      }).select();
+      if(r.error){
+        const dup=(r.error.code==='23505')||/duplicate|unique/i.test(r.error.message||'');
+        throw new Error(dup?(loggedOn+' 已經存過了，同一天只會保留一筆。'):r.error.message);
+      }
+      this.setState({plogMsg:'已把 '+loggedOn+' 的情境存進紀錄（標示為「情境研究」，不計入命中率）。'});
       await this.loadPredLog();
     }catch(e){ this.setState({plogMsg:(e.message||String(e))}); }
     finally{ this.setState({plogBusy:false}); }
@@ -2496,6 +2552,11 @@ class Component extends DCLogic {
           probStr:(Number(row.prob_down)*100).toFixed(0)+'%',
           hedgeStr:(Number(row.hedge_ratio)*100).toFixed(0)+'%',
           capStr:'$'+Math.round(Number(row.capital||0)).toLocaleString('en-US'),
+          // note='scenario' 是事後挑日期存進來的，跟當天記的即時紀錄要分清楚
+          isScen:(row.note==='scenario'),
+          kindStr:(row.note==='scenario'?'情境研究':'即時紀錄'),
+          kindFg:(row.note==='scenario'?'#A98F3E':'#1E8C66'),
+          kindBg:(row.note==='scenario'?'#FBF7EC':'#E2F0EA'),
           onDel:()=>this.delPredLog(row.id) };
         if(!ready){
           const left=(i0>=0)?(row.horizon-(d.length-1-i0)):row.horizon;
@@ -2506,7 +2567,9 @@ class Component extends DCLogic {
         }
         const S1=px[iH], actual=S1/S0-1;
         const ok=((pr<0)===(actual<0));
-        done++; if(ok) hit++;
+        // 命中率只計入即時紀錄：情境研究可以一直換日期挑到好看的，
+        // 混進來統計就沒有意義了
+        if(row.note!=='scenario'){ done++; if(ok) hit++; }
         // 損益：以記錄當下的避險比例固定持有到期（靜態避險），扣持有成本
         const h=Number(row.hedge_ratio), cap=Number(row.capital||0);
         const cost=h*ca*(row.horizon/252);
@@ -2846,6 +2909,8 @@ class Component extends DCLogic {
       plogStats:(plogStats||{}), hasPlogStats:!!plogStats,
       plogMsg:st.plogMsg, hasPlogMsg:!!st.plogMsg,
       onLogPred:()=>this.logPrediction(),
+      onLogScen:()=>this.logScenario(),
+      scenBtnLabel:st.plogBusy?'儲存中…':'📎 把這個情境存進紀錄',
       logBtnLabel:st.plogBusy?'記錄中…':'📌 記錄這次預測',
       vfCapital:st.vq.capital, onVfCapital:e=>setVQ({capital:Number(e.target.value)||0}),
       vfStart:(st.vq.start||''), onVfStart:e=>setVQ({start:e.target.value}),
